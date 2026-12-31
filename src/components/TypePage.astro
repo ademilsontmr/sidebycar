@@ -24,15 +24,17 @@ const facts: [string, Car[], string][] = [
   truck ? ['Which truck can tow the most?', room.who, `${many(room.who, 'is', 'are')} rated for up to ${lb(room.best)} lb, with the right engine and tow package.`] : [`Which ${one} has the most cargo space?`, room.who, `${many(room.who, 'has', 'have')} up to ${room.best} cubic feet.`],
   [`Which ${one} is the most powerful?`, power.who, `${many(power.who, 'makes', 'make')} ${power.best} hp.`],
 ];
+const anchor = (g: string) => g.toLowerCase().replace(/\W+/g, '-');
 const sorts = [['price', 'Lowest price'], ['mpg', ev ? 'Longest range' : 'Best mpg'], truck ? ['tow', 'Most towing'] : ['cargo', 'Most cargo'], ['hp', 'Most power']];
 ---
 <Base title={t.title} description={`${t.intro} ${list.length} popular models with prices, specs and photos.`} image={byId(t.face).photo} page={{ '@type': 'CollectionPage', mainEntity: listSchema(t.name, list.map((c) => [name(c), `/cars/${c.id}/`])) }} crumbs={[[t.name, t.path]]}>
   <div class="wrap"><h1 style="margin-top:1rem">Compare {say}</h1><p class="lead">{t.intro}</p>
   <div class="slide"><div class="sort" role="group" aria-label="Sort cars">{sorts.map(([k, l]) => <button class="chip" type="button" data-sort={k} aria-pressed="false">{l}</button>)}</div><button type="button" class="next" aria-label="Show more sorting options" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>
-  {t.groups.map((g) => <section class="block" style={t.groups.length < 2 ? 'padding-top:.25rem' : 'padding-top:1.25rem'}><h2 class={t.groups.length > 1 ? undefined : 'sr'}>{g}</h2><div class="cars">{list.filter((c) => c.group === g).map((c) => <CarCard c={c} />)}</div></section>)}
-  {mine.length > 0 && <section class="block"><h2>{t.name} compared</h2><div class="grid">{mine.map((p) => <PairCard p={p} />)}</div></section>}
+  {t.groups.length > 1 && <nav class="jump" aria-label="On this page">Jump to {t.groups.map((g) => <a href={`#${anchor(g)}`}>{g}</a>)}<a href="#compared">Comparisons</a></nav>}
+  {t.groups.map((g) => <section id={anchor(g)} class="block" style={t.groups.length < 2 ? 'padding-top:.25rem' : 'padding-top:1.25rem'}><h2 class={t.groups.length > 1 ? undefined : 'sr'}>{g}</h2><div class="cars">{list.filter((c) => c.group === g).map((c) => <CarCard c={c} />)}</div></section>)}
+  {mine.length > 0 && <section class="block" id="compared"><h2>{t.name} compared</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
   <section class="block"><h2>Quick answers</h2><div class="picks">{facts.map(([q, who, rest]) => <div class="card"><h3>{q}</h3><p>The {and(who.map(name))} {rest}</p></div>)}</div><p class="credit">Among the {list.length} {one === 'car' ? 'cars' : say} on this page, in the version we compare. <a href="/methodology/">Where the data comes from</a></p></section>
-  {reads.length > 0 && <section class="block"><h2>Guides for {say}</h2><div class="grid">{reads.map((a) => <ArticleCard a={a} />)}</div></section>}
+  {reads.length > 0 && <section class="block"><h2>Guides for {say}</h2><div class="grid rail">{reads.map((a) => <ArticleCard a={a} />)}</div></section>}
   <p class="credit" style="margin-top:1.5rem">Photos: manufacturers. The version pictured can differ from the one compared.</p></div>
 </Base>
 <script>

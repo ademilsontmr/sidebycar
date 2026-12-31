@@ -34,6 +34,7 @@ const cur = (u: string) => (here === u || (['/compare/', '/news/', '/guides/'].i
 <link rel="preload" href={head} as="font" type="font/woff2" crossorigin><link rel="preload" href={text} as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#0b2d5b">
 {!noindex && <script is:inline type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')} />}
+<script is:inline type="speculationrules" set:html={JSON.stringify({ prefetch: [{ where: { and: [{ href_matches: '/*' }, { not: { href_matches: '/*\\?*' } }] }, eagerness: 'moderate' }] })} />
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -55,4 +56,10 @@ const cur = (u: string) => (here === u || (['/compare/', '/news/', '/guides/'].i
 <nav class="legal" aria-label="Legal"><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/advertising-disclosure/">Ad disclosure</a><a href="#main">Back to top</a></nav>
 </div></footer>
 <nav class="tabs" aria-label="Quick links"><a href="/compare/" aria-current={cur('/compare/')}><Icon name="compare" />Compare</a>{TYPES.slice(0, 4).map((t) => <a href={t.path} aria-current={cur(t.path)}><Icon name={t.icon} />{t.short}</a>)}</nav>
+<script>
+// The phone menu closes on a tap outside it or on Escape.
+const menu = document.querySelector<HTMLDetailsElement>('.menu')!;
+document.addEventListener('click', (e) => { if (menu.open && !menu.contains(e.target as Node)) menu.open = false; });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary')!.focus(); } });
+</script>
 </body></html>

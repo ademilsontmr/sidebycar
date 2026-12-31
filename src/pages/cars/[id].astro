@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Share from '../../components/Share.astro';
 import Photo from '../../components/Photo.astro';
 import PairCard from '../../components/PairCard.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
@@ -26,10 +27,10 @@ const labels: Record<string, string> = { price: 'Price', specs: 'Specs', mpg: 'F
 <Base title={`${c.year} ${name(c)}: Price, ${kind} and Specs`} description={about} image={c.photo} share={c.id} schema={[carSchema(c, line)]} page={{ mainEntity: { '@id': `https://sidebycar.com/cars/${c.id}/#car` } }} crumbs={[[t.name, t.path], [name(c), `/cars/${c.id}/`]]}>
   <div class="wrap">
   <div class="car-top"><figure><Photo car={c} eager /><figcaption>{c.photo ? `Photo: ${c.make}.${c.photoYear && c.photoYear !== c.year ? ` ${c.photoYear} model shown.` : ''} Trim and color can differ.` : `${c.make} no longer publishes a photo of the ${c.year} model.`}</figcaption></figure>
-  <div><h1 set:html={unbroken(`${c.year} ${name(c)}`)} /><p class="lead">{line}</p><dl class="tiles">{tiles.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl><form class="against" action="/compare/" method="get"><input type="hidden" name="a" value={c.id}><label for="rival">Compare the {c.model} with</label><select id="rival" name="b"><optgroup label="Closest rivals">{close.map((r) => <option value={r.id} data-page={page(r)}>{name(r)}</option>)}</optgroup>{GROUPS.map((g) => { const l = cars.filter((x) => x.group === g && x !== c && !close.includes(x)); return l.length > 0 && <optgroup label={g}>{l.map((r) => <option value={r.id} data-page={page(r)}>{name(r)}</option>)}</optgroup>; })}</select><button class="btn">Compare</button></form></div></div>
-  {mine.length > 0 && <section class="block"><h2>{c.model} against its rivals</h2><div class="grid">{mine.map((p) => <PairCard p={p} />)}</div></section>}
+  <div><h1 set:html={unbroken(`${c.year} ${name(c)}`)} /><p class="lead">{line}</p><Share title={`${c.year} ${name(c)}`} /><dl class="tiles">{tiles.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl><form class="against" action="/compare/" method="get"><input type="hidden" name="a" value={c.id}><label for="rival">Compare the {c.model} with</label><select id="rival" name="b"><optgroup label="Closest rivals">{close.map((r) => <option value={r.id} data-page={page(r)}>{name(r)}</option>)}</optgroup>{GROUPS.map((g) => { const l = cars.filter((x) => x.group === g && x !== c && !close.includes(x)); return l.length > 0 && <optgroup label={g}>{l.map((r) => <option value={r.id} data-page={page(r)}>{name(r)}</option>)}</optgroup>; })}</select><button class="btn">Compare</button></form></div></div>
+  {c.notes.length > 0 && <section class="block"><div class="short"><h2>Worth knowing</h2><ul>{c.notes.map((n) => <li>{n}</li>)}</ul></div></section>}
+  {mine.length > 0 && <section class="block"><h2>{c.model} against its rivals</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
   {news.length > 0 && <section class="block"><h2>{c.model} news</h2><div class="grid">{news.map((a) => <ArticleCard a={a} />)}</div></section>}
-  {c.notes.length > 0 && <section class="block"><h2>Worth knowing</h2><ul class="notes">{c.notes.map((n) => <li>{n}</li>)}</ul></section>}
   <section class="block"><h2>Specs</h2><Table cars={[c]} /></section>
   {rivals.length > 0 && <section class="block"><h2>Compare the {c.model} with</h2><div class="sort" style="margin:0">{rivals.map((r) => <a class="chip" href={`/compare/?cars=${c.id},${r.id}`} rel="nofollow">{name(r)}</a>)}</div></section>}
   <section class="block"><h2>Sources</h2><ul class="src">{Object.entries(c.sources).map(([k, u]) => <li>{labels[k] ?? k}: <a href={u} rel="nofollow noopener">{new URL(u).hostname.replace('www.', '')}</a></li>)}</ul></section>

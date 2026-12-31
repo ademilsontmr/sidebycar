@@ -26,6 +26,6 @@ const schema = { '@type': k.schema, '@id': `${url}#article`, headline: d.title, 
   <h2>Sources</h2><ul class="src">{d.sources.map((s) => <li><a href={s.url} rel="noopener">{s.name}</a></li>)}</ul>
   </article>
   <section class="block"><h2>{about.length > 1 ? 'Cars mentioned' : 'Car mentioned'}</h2><div class="cars">{about.map((x) => <CarCard c={x} />)}</div></section>
-  <aside class="more-reads block" aria-label={`More ${k.name.toLowerCase()}`}><h2>More {k.name.toLowerCase()}</h2><div class="grid">{more.map((x) => <ArticleCard a={x} />)}</div></aside>
+  <aside class="more-reads block" aria-label={`More ${k.name.toLowerCase()}`}><h2>More {k.name.toLowerCase()}</h2><div class="grid rail">{more.map((x) => <ArticleCard a={x} />)}</div></aside>
   </div>
 </Base>

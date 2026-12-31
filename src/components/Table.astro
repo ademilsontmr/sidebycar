@@ -1,6 +1,11 @@
 ---
-import { tableHtml, type Car } from '../lib/specs.ts';
+import { namesHtml, tableHtml, type Car } from '../lib/specs.ts';
 const { cars } = Astro.props as { cars: Car[] };
+const many = cars.length > 1;
 ---
-<div class="cmpbox">{cars.length > 1 && <div class="tools"><label><input type="checkbox" role="switch" class="only"> Hide similarities</label><span class="legend">Better value</span></div>}<div class="scroll" tabindex="0" role="region" aria-label="Specs table" set:html={tableHtml(cars, cars.length > 1)} /></div>
-<script>document.addEventListener('change', (e) => { const t = e.target as HTMLInputElement; if (t.matches('.only')) t.closest('.cmpbox')!.classList.toggle('diff', t.checked); });</script>
+<div class="cmpbox">{many && <div class="tools"><label><input type="checkbox" role="switch" class="only"> Hide similarities</label><span class="legend">Better number</span></div>}{many && <div class="names" aria-hidden="true" set:html={namesHtml(cars)} />}<div class="scroll" tabindex="0" role="region" aria-label="Specs table" set:html={tableHtml(cars, many)} /></div>
+<script>
+import { follow } from '../lib/table.ts';
+document.querySelectorAll<HTMLElement>('.cmpbox').forEach((b) => b.querySelector('.names') && follow(b));
+document.addEventListener('change', (e) => { const t = e.target as HTMLInputElement; if (t.matches('.only')) t.closest('.cmpbox')!.classList.toggle('diff', t.checked); });
+</script>

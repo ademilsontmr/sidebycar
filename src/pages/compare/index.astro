@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Share from '../../components/Share.astro';
 import PairCard from '../../components/PairCard.astro';
 import { cars, GROUPS, pairs, byId } from '../../lib/data.ts';
 import { name } from '../../lib/specs.ts';
@@ -9,14 +10,17 @@ const makes = [...new Set(cars.map((c) => c.make))].sort();
   <div class="wrap"><h1 style="margin-top:1rem">Compare up to four cars</h1>
   <form class="slots" id="tool">{[0, 1, 2, 3].map((i) => <div class="slot empty"><button type="button" class="x" aria-label={`Remove car ${i + 1}`}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="face"><div class="plus"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div></div><label for={`s${i}`}>Car {i + 1}</label><select id={`s${i}`}><option value="">Add a car</option>{makes.map((m) => <optgroup label={m}>{cars.filter((c) => c.make === m).map((c) => <option value={c.id}>{name(c)}</option>)}</optgroup>)}</select></div>)}</form>
   <p id="full" hidden></p>
-  <div class="cmpbox" id="result" hidden><div class="tools"><label><input type="checkbox" role="switch" class="only"> Hide similarities</label><span class="legend">Better value</span></div><div class="scroll" tabindex="0" role="region" aria-label="Specs table"></div></div>
+  <div id="send"><Share title="Compare cars side by side" /></div>
+  <div class="cmpbox" id="result" hidden><div class="tools"><label><input type="checkbox" role="switch" class="only"> Hide similarities</label><span class="legend">Better number</span></div><div class="names" aria-hidden="true"></div><div class="scroll" tabindex="0" role="region" aria-label="Specs table"></div></div>
   <noscript><p>This tool needs JavaScript. The comparisons below work without it.</p></noscript>
-  <div id="ready">{GROUPS.map((g) => { const l = pairs.filter((p) => byId(p.a).group === g); return l.length > 0 && <section class="block"><h2>{g}</h2><div class="grid few">{l.map((p) => <PairCard p={p} />)}</div>{l.length > 2 && <button type="button" class={`more${l.length > 3 ? '' : ' small'}`}>Show all {l.length}<span class="sr"> comparisons in {g}</span></button>}</section>; })}</div>
+  <div id="ready"><h2>Popular comparisons</h2><p>Two cars, with our take on which one suits whom.</p>{GROUPS.map((g) => { const l = pairs.filter((p) => byId(p.a).group === g); return l.length > 0 && <section class="block"><h3>{g}</h3><div class="grid few">{l.map((p) => <PairCard p={p} />)}</div>{l.length > 2 && <button type="button" class={`more${l.length > 3 ? '' : ' small'}`}>Show all {l.length}<span class="sr"> comparisons in {g}</span></button>}</section>; })}</div>
   </div>
 </Base>
 <script>
 import { cars, pairs, slug, title } from '../../lib/data.ts';
-import { photoHtml, tableHtml, type Car } from '../../lib/specs.ts';
+import { follow } from '../../lib/table.ts';
+import { aim } from '../../lib/share.ts';
+import { name, namesHtml, photoHtml, tableHtml, type Car } from '../../lib/specs.ts';
 const slots = [...document.querySelectorAll<HTMLElement>('.slot')], sel = slots.map((s) => s.querySelector('select')!), plus = slots[0].querySelector('.face')!.innerHTML;
 const box = document.getElementById('result')!, full = document.getElementById('full')!;
 const q = new URLSearchParams(location.search);
@@ -27,6 +31,9 @@ function render(save: boolean) {
   slots.forEach((s, i) => { const c = cars.find((x) => x.id === sel[i].value); s.classList.toggle('empty', !c); s.querySelector('.face')!.innerHTML = c ? photoHtml(c, true) : plus; [...sel[i].options].forEach((o) => (o.disabled = !!o.value && o.value !== sel[i].value && list.some((x) => x.id === o.value))); });
   box.hidden = !list.length;
   box.querySelector('.scroll')!.innerHTML = list.length ? tableHtml(list) : '';
+  box.querySelector('.names')!.innerHTML = list.length > 1 ? namesHtml(list) : '';
+  const share = document.querySelector<HTMLElement>('#send .share')!; share.parentElement!.hidden = list.length < 2;
+  aim(share, `https://sidebycar.com/compare/?cars=${list.map((c) => c.id).join(',')}`, list.map(name).join(' vs '));
   const p = list.length === 2 && pairs.find((x) => list.every((c) => c.id === x.a || c.id === x.b));
   full.hidden = !p && list.length !== 1;
   if (list.length === 1) full.textContent = 'Choose a second car to see them side by side.';
@@ -37,6 +44,6 @@ sel.forEach((s) => s.addEventListener('change', () => render(true)));
 slots.forEach((s, i) => s.querySelector('.x')!.addEventListener('click', () => { sel[i].value = ''; render(true); sel[i].focus(); }));
 document.getElementById('tool')!.addEventListener('submit', (e) => e.preventDefault());
 document.addEventListener('change', (e) => { const t = e.target as HTMLInputElement; if (t.matches('.only')) t.closest('.cmpbox')!.classList.toggle('diff', t.checked); });
-render(false);
+render(false); follow(box);
 document.querySelectorAll<HTMLButtonElement>('.more').forEach((b) => b.addEventListener('click', () => { const g = b.previousElementSibling!, next = [...g.children].find((x) => !x.getClientRects().length) as HTMLElement | undefined; g.classList.remove('few'); b.remove(); next?.focus({ preventScroll: true }); }));
 </script>

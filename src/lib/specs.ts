@@ -115,6 +115,11 @@ export function fit(box: number[] | null): string {
   return `width:${pct(width)};height:${pct(height)};left:${pct(0.5 - width * ((x0 + x1) / 2))};top:${pct(0.94 - height * y1)}`;
 }
 
+/** The names bar that stays in view above a long table. */
+export const namesHtml = (cars: Car[]) => `<div class="row"><div class="cols c${cars.length}"><span></span>${cars.map((c) => `<span>${photoHtml(c)}<b>${esc(name(c))}</b></span>`).join('')}</div></div>`;
+
+const starsHtml = (n: number) => `<span class="stars" aria-hidden="true">${'★'.repeat(n)}<i>${'★'.repeat(5 - n)}</i></span><span class="sr">${stars(n)}</span>`;
+
 export function tableHtml(cars: Car[], link = true): string {
   const head = cars.map((c, i) => `<th scope="col" class="c${i}">${cars.length > 1 ? photoHtml(c) : ''}${link ? `<a href="/cars/${c.id}/">${esc(name(c))}</a>` : esc(name(c))}<small>${c.year} ${esc(c.version)}</small></th>`).join('');
   const body = SECTIONS.map((s) => {
@@ -123,9 +128,9 @@ export function tableHtml(cars: Car[], link = true): string {
       if (t.every((x) => x == null)) return '';
       const w = winners(r, cars);
       const same = cars.length > 1 && t.every((x) => x === t[0]);
-      return `<tr${same ? ' class="same"' : ''}><th scope="row">${r.label}</th>${t.map((x, i) => `<td class="c${i}${w.includes(i) ? ' win' : ''}">${x == null ? '<span class="na">Not published</span>' : esc(x)}${w.includes(i) ? '<span class="sr"> (better)</span>' : ''}</td>`).join('')}</tr>`;
+      return `<tr${same ? ' class="same"' : ''}><th scope="row">${r.label}</th>${t.map((x, i) => `<td class="c${i}${w.includes(i) ? ' win' : ''}">${x == null ? '<span class="na">Not published</span>' : r.key.startsWith('s-') ? starsHtml(r.get(cars[i]) as number) : esc(x)}${w.includes(i) ? '<span class="sr"> (better)</span>' : ''}</td>`).join('')}</tr>`;
     }).join('');
-    return rows ? `<tbody id="${s.id}"><tr class="sec"><th colspan="${cars.length + 1}" scope="rowgroup">${s.title}</th></tr>${rows}</tbody>` : '';
+    return rows ? `<tbody id="${s.id}"><tr class="sec"><th colspan="${cars.length + 1}" scope="rowgroup"><span>${s.title}</span></th></tr>${rows}</tbody>` : '';
   }).join('');
   return `<table class="cmp n${cars.length}"><thead><tr><th scope="col"><span class="sr">Spec</span></th>${head}</tr></thead>${body}</table>`;
 }
