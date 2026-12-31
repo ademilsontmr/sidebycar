@@ -1,27 +1,37 @@
 ---
 import Base from '../../layouts/Base.astro';
 import CarGrid from '../../components/CarGrid.astro';
-import { cars, GROUPS } from '../../lib/data.ts';
+import { cars, GROUPS, TYPES } from '../../lib/data.ts';
 import { listSchema } from '../../lib/schema.ts';
-import { name } from '../../lib/specs.ts';
+import { and, lead, name, usd, type Car } from '../../lib/specs.ts';
 import { wordsOf } from '../../lib/words.ts';
 const words = Object.fromEntries(cars.map((c) => [c.id, wordsOf(c)]));
+type Top = ReturnType<typeof lead>;
+const who = (x: Top) => (x.who.length > 3 ? `${x.who.length} cars` : and(x.who.map(name)));
+const COLS: [string, (l: Car[]) => Top, (v: number) => string][] = [
+  ['Highest gas mileage', (l) => lead(l, (c) => (c.powertrain === 'electric' ? null : c.mpgCombined)), (v) => `${v} mpg combined`],
+  ['Longest electric range', (l) => lead(l, (c) => (c.powertrain === 'electric' ? c.evRange : null)), (v) => `${v} miles`],
+  ['Most cargo space', (l) => lead(l, (c) => c.cargoMax ?? c.cargo), (v) => `${v} cu ft`],
+  ['Most power', (l) => lead(l, (c) => c.hp), (v) => `${v} hp`],
+];
+const rows = GROUPS.map((g) => ({ g, type: TYPES.find((t) => t.groups.includes(g))!, list: cars.filter((c) => c.group === g) })).map((r) => { const { list } = r; return { ...r, lo: lead(list, (c) => c.msrp, true), hi: lead(list, (c) => c.msrp) }; });
 const anchor = (g: string) => g.toLowerCase().replace(/\W+/g, '-');
 ---
 <Base title={`${cars.length} Popular New Cars, SUVs and Trucks: Specs and Prices`} description={`Photos, starting prices, fuel economy and specs for ${cars.length} popular new cars, SUVs, trucks and minivans sold in the United States.`} page={{ '@type': 'CollectionPage', mainEntity: listSchema('All cars', GROUPS.flatMap((g) => cars.filter((c) => c.group === g)).map((c) => [name(c), `/cars/${c.id}/`])) }} crumbs={[['All cars', '/cars/']]}>
   <div class="wrap"><h1 style="margin-top:1rem">All the cars we compare</h1><p class="lead">{cars.length} popular models, with the starting price of the version we compare.</p>
   <div class="find"><label for="find">Find a car</label><input type="search" id="find" data-words={JSON.stringify(words)} placeholder="Try Toyota, CR-V or hybrid" autocomplete="off" spellcheck="false"><p id="none" role="status"></p></div>
   <nav class="jump" aria-label="On this page">{GROUPS.map((g) => <a href={`#${anchor(g)}`}>{g}</a>)}</nav>
-  {GROUPS.map((g) => <section class="block" id={anchor(g)}><h2>{g}</h2><CarGrid cars={cars.filter((c) => c.group === g)} /></section>)}
+  {rows.map(({ g, type, list, lo, hi }) => <section class="block" id={anchor(g)}><h2>{g}</h2><p class="about-type">{list.length} models. Starting prices run from {usd(lo.best)} for the {who(lo)} to {usd(hi.best)} for the {who(hi)}, before the destination fee. <a href={type.path}>Compare {type.name === 'SUVs' ? 'SUVs' : type.name.toLowerCase()}</a></p><CarGrid cars={list} /></section>)}
+  <section class="block" id="numbers"><h2>Every type in numbers</h2><div class="scroll rules" tabindex="0" role="region" aria-label="Every type in numbers"><table style="min-width:46rem"><thead><tr><th scope="col">Type</th>{COLS.map(([h]) => <th scope="col">{h}</th>)}</tr></thead><tbody>{rows.map(({ g, type, list }) => <tr><th scope="row"><a href={type.path}>{g}</a></th>{COLS.map(([, get, say]) => { const x = get(list); return <td>{x.of && x.best ? <><b>{say(x.best)}</b><br />{who(x)}</> : '–'}</td>; })}</tr>)}</tbody></table></div><p class="credit">Among the {cars.length} cars on this page, in the version we compare. Gas mileage and range are EPA estimates. A dash means that no car of the type has the number. <a href="/methodology/">Where the data comes from</a></p></section>
   <p class="credit" style="margin-top:1.5rem">Photos: manufacturers. The version pictured can differ from the one compared.</p></div>
-</Base>
 <script>
 import { match } from '../../lib/words.ts';
-const box = document.querySelector<HTMLInputElement>('#find')!, words = JSON.parse(box.dataset.words!) as Record<string, string>, none = document.getElementById('none')!, jump = document.querySelector<HTMLElement>('.jump')!;
+const box = document.querySelector<HTMLInputElement>('#find')!, words = JSON.parse(box.dataset.words!) as Record<string, string>, none = document.getElementById('none')!, jump = document.querySelector<HTMLElement>('.jump')!, numbers = document.getElementById('numbers')!;
 const run = () => {
   const q = box.value.trim(); let n = 0;
   document.querySelectorAll<HTMLElement>('.cars').forEach((g) => { let any = 0; g.querySelectorAll<HTMLElement>('.carcard').forEach((c) => { const ok = match(words[c.dataset.id!], q) >= 0; c.hidden = !ok; any += +ok; }); g.toggleAttribute('data-all', q.length > 0); g.dispatchEvent(new Event('relist')); g.parentElement!.hidden = !any; n += any; });
-  jump.hidden = q.length > 0; none.textContent = !q.length ? '' : n ? `${n} ${n === 1 ? 'car' : 'cars'} found` : 'No car matches. Try a brand or a shorter name.';
+  jump.hidden = numbers.hidden = q.length > 0; none.textContent = !q.length ? '' : n ? `${n} ${n === 1 ? 'car' : 'cars'} found` : 'No car matches. Try a brand or a shorter name.';
 };
 box.addEventListener('input', run); addEventListener('pageshow', run);
 </script>
+</Base>
