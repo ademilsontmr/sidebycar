@@ -20,8 +20,8 @@
   "date": "2026-12-30"
  },
  "/cars/chevrolet-trax/": {
-  "hash": "524e681991ee",
-  "date": "2026-12-30"
+  "hash": "58c3ccb08787",
+  "date": "2026-12-31"
  },
  "/cars/ford-bronco/": {
   "hash": "34e66010bc15",
@@ -52,8 +52,8 @@
   "date": "2026-12-30"
  },
  "/cars/honda-cr-v/": {
-  "hash": "4db98be975f0",
-  "date": "2026-12-30"
+  "hash": "465d39e55729",
+  "date": "2026-12-31"
  },
  "/cars/honda-hr-v/": {
   "hash": "9df79523dfc9",
@@ -112,8 +112,8 @@
   "date": "2026-12-30"
  },
  "/cars/kia-seltos/": {
-  "hash": "5c95c7b59008",
-  "date": "2026-12-30"
+  "hash": "cdd7b94c4692",
+  "date": "2026-12-31"
  },
  "/cars/kia-sorento/": {
   "hash": "871260a2c770",
@@ -144,8 +144,8 @@
   "date": "2026-12-30"
  },
  "/cars/ram-1500/": {
-  "hash": "7077c56d6cf9",
-  "date": "2026-12-30"
+  "hash": "5b399dba3f40",
+  "date": "2026-12-31"
  },
  "/cars/subaru-crosstrek/": {
   "hash": "a8a880405461",
@@ -156,8 +156,8 @@
   "date": "2026-12-30"
  },
  "/cars/subaru-outback/": {
-  "hash": "53f92e6cd333",
-  "date": "2026-12-30"
+  "hash": "7dda4ef59a3a",
+  "date": "2026-12-31"
  },
  "/cars/tesla-model-3/": {
   "hash": "91e9d2924deb",
@@ -320,19 +320,71 @@
   "date": "2026-12-30"
  },
  "/electric/": {
-  "hash": "745afd20c611",
+  "hash": "a949953708c3",
+  "date": "2026-12-31"
+ },
+ "/guides/charge-an-ev-at-home/": {
+  "hash": "c4ffe41a7a6e",
+  "date": "2026-12-31"
+ },
+ "/guides/ev-range-in-winter/": {
+  "hash": "1dbb5544bc2c",
+  "date": "2026-12-31"
+ },
+ "/guides/hybrid-vs-plug-in-vs-electric/": {
+  "hash": "6960457aa237",
+  "date": "2026-12-31"
+ },
+ "/guides/improve-gas-mileage/": {
+  "hash": "db12dcb7b079",
+  "date": "2026-12-31"
+ },
+ "/guides/": {
+  "hash": "d28a0bb17623",
+  "date": "2026-12-31"
+ },
+ "/guides/make-ev-battery-last-longer/": {
+  "hash": "472a6479b84e",
+  "date": "2026-12-31"
+ },
+ "/guides/what-a-new-car-really-costs/": {
+  "hash": "af22d675101b",
   "date": "2026-12-31"
  },
  "/": {
-  "hash": "5aa3ee1f29c6",
-  "date": "2026-12-30"
+  "hash": "4e088c07ee58",
+  "date": "2026-12-31"
  },
  "/methodology/": {
-  "hash": "a163f69ae2eb",
-  "date": "2026-12-30"
+  "hash": "4b5db4c0e309",
+  "date": "2026-12-31"
  },
  "/minivans/": {
   "hash": "6a750dd90155",
+  "date": "2026-12-31"
+ },
+ "/news/2027-chevrolet-trax-changes/": {
+  "hash": "1b5141a95c2a",
+  "date": "2026-12-31"
+ },
+ "/news/2027-kia-seltos-hybrid-price/": {
+  "hash": "993a2763f954",
+  "date": "2026-12-31"
+ },
+ "/news/2027-subaru-outback-price-cut/": {
+  "hash": "22da6b375e53",
+  "date": "2026-12-31"
+ },
+ "/news/average-new-car-price-november-2026/": {
+  "hash": "cc15c6e803f4",
+  "date": "2026-12-31"
+ },
+ "/news/": {
+  "hash": "a66a573b51b4",
+  "date": "2026-12-31"
+ },
+ "/news/new-car-inventory-november-2026/": {
+  "hash": "9f6329feb294",
   "date": "2026-12-31"
  },
  "/privacy/": {
@@ -340,11 +392,11 @@
   "date": "2026-12-30"
  },
  "/sedans/": {
-  "hash": "8cf92282c6b4",
+  "hash": "332f966d56bb",
   "date": "2026-12-31"
  },
  "/suvs/": {
-  "hash": "2cdf8b5b9435",
+  "hash": "40abdd2f2daf",
   "date": "2026-12-31"
  },
  "/terms/": {
@@ -352,7 +404,7 @@
   "date": "2026-12-30"
  },
  "/trucks/": {
-  "hash": "ec3c41921d2d",
+  "hash": "d62eafe6d370",
   "date": "2026-12-31"
  }
 }

@@ -1,0 +1,10 @@
+---
+import Base from '../../layouts/Base.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { list, path } from '../../lib/articles.ts';
+import { listSchema } from '../../lib/schema.ts';
+const all = await list('guides');
+---
+<Base title="Car Guides: EV Battery, Range, MPG and Buying" description="Plain guides to owning and buying a car: EV battery care, winter range, home charging, better gas mileage and what a new car really costs." page={{ '@type': 'CollectionPage', mainEntity: listSchema('Guides', all.map((a) => [a.data.title, path(a)])) }} crumbs={[['Guides', '/guides/']]}>
+  <div class="wrap"><h1 style="margin-top:1rem">Car guides</h1><p class="lead">How to look after an EV battery, use less fuel and buy without surprises.</p><h2 class="sr">Latest</h2><div class="grid" style="margin-top:1.5rem">{all.map((a) => <ArticleCard a={a} />)}</div><p class="credit" style="margin-top:1.5rem">Photos: manufacturers.</p></div>
+</Base>

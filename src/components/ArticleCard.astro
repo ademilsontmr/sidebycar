@@ -1,0 +1,6 @@
+---
+import Photo from './Photo.astro';
+import { day, face, KINDS, path, type Article } from '../lib/articles.ts';
+const { a } = Astro.props as { a: Article };
+---
+<a class="card story" href={path(a)}><Photo car={face(a)} /><small>{KINDS[a.collection].one} · <time datetime={a.data.date}>{day(a.data.date)}</time></small><h3>{a.data.title}</h3><p>{a.data.description}</p></a>

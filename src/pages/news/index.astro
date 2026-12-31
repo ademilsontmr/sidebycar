@@ -1,0 +1,10 @@
+---
+import Base from '../../layouts/Base.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { list, path } from '../../lib/articles.ts';
+import { listSchema } from '../../lib/schema.ts';
+const all = await list('news');
+---
+<Base title="New Car News: Launches, Prices and Sales" description="New car launches, price changes and US sales figures, checked against the automaker or the original report." page={{ '@type': 'CollectionPage', mainEntity: listSchema('News', all.map((a) => [a.data.title, path(a)])) }} crumbs={[['News', '/news/']]}>
+  <div class="wrap"><h1 style="margin-top:1rem">Car news</h1><p class="lead">Launches, price changes and what is happening in the US car market.</p><h2 class="sr">Latest</h2><div class="grid" style="margin-top:1.5rem">{all.map((a) => <ArticleCard a={a} />)}</div><p class="credit" style="margin-top:1.5rem">Photos: manufacturers.</p></div>
+</Base>
