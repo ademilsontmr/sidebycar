@@ -6,7 +6,7 @@ import Share from '../components/Share.astro';
 import PairCard from '../components/PairCard.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import Reads from '../components/Reads.astro';
-import { list as articles } from '../lib/articles.ts';
+import { list as articles, PHONE_NEWS } from '../lib/articles.ts';
 import { byId, MAKES, pairs, TYPES, typeOf, unbroken, type Make } from '../lib/data.ts';
 import { listSchema } from '../lib/schema.ts';
 import { and, lead, name, usd, type Car } from '../lib/specs.ts';
@@ -14,7 +14,7 @@ export const getStaticPaths = () => MAKES.map((m) => ({ params: { make: m.path.s
 const { m } = Astro.props as { m: Make };
 const { make, cars } = m, low = cars[0], high = cars.at(-1)!, one = cars.length === 1;
 const mine = pairs.filter((p) => [p.a, p.b].some((i) => byId(i).make === make));
-const news = (await articles('news')).filter((a) => !a.data.photo && byId(a.data.cars[0]).make === make).slice(0, 6);
+const news = (await articles('news')).filter((a) => !a.data.photo && byId(a.data.cars[0]).make === make).slice(0, 3);
 const types = TYPES.filter((t) => cars.some((c) => typeOf(c) === t));
 const intro = one ? `The ${low.year} ${name(low)} starts at ${usd(low.msrp!)} before the destination fee.` : `We compare ${cars.length} ${make} models, from the ${low.model} at ${usd(low.msrp!)} to the ${high.model} at ${usd(high.msrp!)}, before the destination fee.`;
 const ev = cars.every((c) => c.powertrain === 'electric'), many = (l: Car[], s: string, p: string) => (l.length > 1 ? p : s);
@@ -33,7 +33,7 @@ const facts = ([
   <section class="block" style="padding-top:1.25rem"><h2 class="sr">{make} models by price</h2><CarGrid cars={cars} /></section>
   {mine.length > 0 && <section class="block"><h2>{make} against its rivals</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
   {facts.length > 0 && <section class="block"><h2>Quick answers</h2><div class="picks">{facts.map(([q, l, rest]) => <div class="card"><h3>{q}</h3><p>The {and(l.who.map(name))} {rest}</p></div>)}</div><p class="credit">Among the {cars.length} {make} models on this page, in the version we compare. <a href="/methodology/">Where the data comes from</a></p></section>}
-  {news.length > 0 && <section class="block"><h2>{make} news</h2><div class="grid rail">{news.map((a) => <ArticleCard a={a} />)}</div></section>}
+  {news.length > 0 && <section class="block"><div class="sec-h"><h2>{make} news</h2><a href="/news/">All news</a></div><div class={`grid rail phone-${PHONE_NEWS}`}>{news.map((a) => <ArticleCard a={a} />)}</div></section>}
   <section class="block"><h2>Compare with other brands</h2><div class="sort" style="margin:0">{types.map((t) => <a class="chip" href={t.path}>All {t.name === 'SUVs' ? 'SUVs' : t.name.toLowerCase()}</a>)}<a class="chip" href="/compare/">Compare any cars</a></div></section>
   <p class="credit" style="margin-top:1.5rem">Photos: manufacturers. The version pictured can differ from the one compared. SideByCar is not affiliated with {make}.</p></div>
   <Reads cars={cars} skip={news} />

@@ -65,7 +65,7 @@
   "version": "LE FWD",
   "powertrain": "hybrid",
   "msrp": 31900,
-  "destination": 1450,
+  "destination": 1595,
   "hp": 226,
   "torque": null,
   "engine": "2.5L 4-cylinder hybrid",
@@ -214,8 +214,8 @@
   "warrantyPowertrain": "5 yr / 60,000 mi",
   "sources": {
    "price": "https://media.subaru.com/pressrelease/2421/1/subaru-focuses-consumer-affordability-excellent-value-updated-pricing",
-   "specs": "https://media.subaru.com/view-spec.do?bFileId=46972",
-   "mpg": "https://cars.com/articles/whats-the-2026-subaru-foresters-mpg-522657/",
+   "specs": "https://s3.amazonaws.com/subarumedia.iconicweb.com/mediasite/attachments/2026_Subaru_Forester_Specs_-_FINAL.pdf",
+   "mpg": "https://www.subaru.com/services/vehicles/pdf/trimComparison/2026/FOR",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Subaru",
@@ -240,7 +240,8 @@
    0.855,
    0.882,
    1.896
-  ]
+  ],
+  "nhtsaId": 21696
  },
  {
   "id": "hyundai-tucson",
@@ -480,7 +481,8 @@
    0.848,
    0.995,
    2
-  ]
+  ],
+  "nhtsaId": 21822
  },
  {
   "id": "subaru-crosstrek",
@@ -607,8 +609,8 @@
   "year": 2026,
   "version": "L FWD",
   "powertrain": "gas",
-  "msrp": 24635,
-  "destination": 1495,
+  "msrp": 25335,
+  "destination": 1595,
   "hp": 169,
   "torque": 151,
   "engine": "2.0L 4-cylinder",
@@ -634,9 +636,9 @@
   "warrantyBasic": "3 yr / 36,000 mi",
   "warrantyPowertrain": "5 yr / 60,000 mi",
   "sources": {
-   "price": "https://pressroom.toyota.com/?generate_pdf=109603",
-   "specs": "https://www.iseecars.com/car/2026-toyota-corolla_cross-dimensions",
-   "mpg": "https://pressroom.toyota.com/?generate_pdf=109603",
+   "price": "https://www.toyota.com/corollacross/2026/",
+   "specs": "https://www.toyota.com/corollacross/2026/compare/",
+   "mpg": "https://www.toyota.com/content/dam/toyota/toyota-fleet-vehicles/pdf/2026_Fleet_Guide.pdf",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Toyota",
@@ -661,7 +663,8 @@
    0.843,
    0.818,
    2.353
-  ]
+  ],
+  "nhtsaId": 21647
  },
  {
   "id": "hyundai-kona",
@@ -691,13 +694,13 @@
   "height": 62.2,
   "wheelbase": 104.7,
   "curbWeight": 3005,
-  "otherPowertrains": "1.6L turbo, 190 hp, 28 mpg combined (FWD); electric version",
+  "otherPowertrains": "1.6L turbo, 190 hp, 28 mpg combined (FWD); electric version sold as a 2025 model",
   "warrantyBasic": "5 yr / 60,000 mi",
   "warrantyPowertrain": "10 yr / 100,000 mi",
   "sources": {
-   "price": "https://www.iseecars.com/car/2026-hyundai-kona-price",
-   "specs": "https://www.iseecars.com/car/2026-hyundai-kona-dimensions",
-   "mpg": "https://www.cars.com/research/hyundai-kona-2026/specs/473269",
+   "price": "https://www.hyundainews.com/assets/applications/original/69881-26my-kona-pricing-19-dec-2025a.pdf",
+   "specs": "https://www.hyundaiusa.com/us/en/vehicles/2026-kona/compare-specs",
+   "mpg": "https://www.hyundaiusa.com/us/en/vehicles/2026-kona/se",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Hyundai",
@@ -722,7 +725,8 @@
    0.945,
    0.624,
    1.6
-  ]
+  ],
+  "nhtsaId": 21146
  },
  {
   "id": "kia-seltos",
@@ -756,9 +760,9 @@
   "warrantyBasic": "5 yr / 60,000 mi",
   "warrantyPowertrain": "10 yr / 100,000 mi",
   "sources": {
-   "price": "https://www.carscoops.com/2026/06/2027-kia-seltos-pricing/",
-   "specs": "https://www.kia.com/us/en/seltos/specs",
-   "mpg": "https://www.kia.com/us/en/seltos/specs",
+   "price": "https://www.kiamedia.com/us/en/models/seltos/2027/pricing",
+   "specs": "https://www.kiamedia.com/us/en/models/seltos/2027/specifications",
+   "mpg": "https://www.kiamedia.com/us/en/models/seltos/2027/specifications",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Kia",
@@ -840,7 +844,8 @@
    0.868,
    0.98,
    2
-  ]
+  ],
+  "nhtsaId": 21870
  },
  {
   "id": "subaru-outback",
@@ -874,9 +879,9 @@
   "warrantyBasic": "3 yr / 36,000 mi",
   "warrantyPowertrain": "5 yr / 60,000 mi",
   "sources": {
-   "price": "https://www.subaru.com/services/vehicles/pdf/trimComparison/2026/OBK",
-   "specs": "https://www.iseecars.com/car/2026-subaru-outback-dimensions",
-   "mpg": "https://www.cars.com/articles/whats-the-2026-subaru-outbacks-mpg-523549/",
+   "price": "https://media.subaru.com/pressrelease/2353/1/subaru-announces-pricing-all-new-2026-outback-suv",
+   "specs": "https://s3.amazonaws.com/subarumedia.iconicweb.com/mediasite/attachments/2026_Subaru_Outback_Specs_-_FINAL_v2.pdf",
+   "mpg": "https://www.subaru.com/services/vehicles/pdf/trimComparison/2026/OBK",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Subaru",
@@ -901,15 +906,16 @@
    0.855,
    0.886,
    1.896
-  ]
+  ],
+  "nhtsaId": 21689
  },
  {
   "id": "toyota-4runner",
   "year": 2026,
   "version": "SR5 RWD",
   "powertrain": "gas",
-  "msrp": 41570,
-  "destination": 1450,
+  "msrp": 42270,
+  "destination": 1595,
   "hp": 278,
   "torque": 317,
   "engine": "2.4L turbo 4-cylinder",
@@ -935,9 +941,9 @@
   "warrantyBasic": "3 yr / 36,000 mi",
   "warrantyPowertrain": "5 yr / 60,000 mi",
   "sources": {
-   "price": "https://pressroom.toyota.com/?generate_pdf=110691",
-   "specs": "https://www.iseecars.com/car/2026-toyota-4runner-dimensions",
-   "mpg": "https://fueleconomy.gov/feg/byMake/Toyota2026.shtml",
+   "price": "https://www.toyota.com/4runner/2026/",
+   "specs": "https://www.toyota.com/4runner/2026/features/",
+   "mpg": "https://www.toyota.com/content/dam/toyota/toyota-fleet-vehicles/pdf/2026_Fleet_Guide.pdf",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Toyota",
@@ -962,7 +968,8 @@
    0.935,
    0.924,
    2.353
-  ]
+  ],
+  "nhtsaId": 21653
  },
  {
   "id": "jeep-grand-cherokee",
@@ -988,7 +995,7 @@
   "groundClearance": 8.4,
   "towing": 6200,
   "length": 193.5,
-  "width": 77.6,
+  "width": 77.5,
   "height": 70.8,
   "wheelbase": 116.7,
   "curbWeight": 4238,
@@ -997,7 +1004,7 @@
   "warrantyPowertrain": "5 yr / 60,000 mi",
   "sources": {
    "price": "https://www.iseecars.com/car/2026-jeep-grand_cherokee-price",
-   "specs": "https://www.iseecars.com/car/2026-jeep-grand_cherokee-dimensions",
+   "specs": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2026_JP_Grand_Cherokee_4xe_SP2l5eu6r1koqdd6rfppmec77l78.pdf",
    "mpg": "https://www.jeep.com/new-grand-cherokee/capability.html",
    "safety": "https://www.nhtsa.gov/ratings"
   },
@@ -1023,7 +1030,8 @@
    0.892,
    0.936,
    1.818
-  ]
+  ],
+  "nhtsaId": 22106
  },
  {
   "id": "jeep-wrangler",
@@ -1083,7 +1091,8 @@
    0.89,
    0.895,
    1.818
-  ]
+  ],
+  "nhtsaId": 20936
  },
  {
   "id": "ford-bronco",
@@ -1109,16 +1118,16 @@
   "groundClearance": 8.4,
   "towing": 3500,
   "length": 189.4,
-  "width": 79.5,
+  "width": 75.9,
   "height": 73,
   "wheelbase": 116.1,
-  "curbWeight": 4339,
+  "curbWeight": 4504,
   "otherPowertrains": "2.7L V6, 330 hp; 3.0L V6, 418 hp (Raptor)",
   "warrantyBasic": "3 yr / 36,000 mi",
   "warrantyPowertrain": "5 yr / 60,000 mi",
   "sources": {
-   "price": "https://www.iseecars.com/car/2026-ford-bronco-price",
-   "specs": "https://www.ford.com/suvs/bronco/models/base/",
+   "price": "https://www.ford.com/build-price/bronco/choose-model",
+   "specs": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Ford_Bronco_Technical_Specifications.pdf",
    "mpg": "https://www.jdpower.com/cars/2026/ford/bronco/base-4-door-4x4/specs",
    "safety": "https://www.nhtsa.gov/ratings"
   },
@@ -1144,7 +1153,8 @@
    0.902,
    0.951,
    1.778
-  ]
+  ],
+  "nhtsaId": 21393
  },
  {
   "id": "toyota-highlander",
@@ -1274,7 +1284,7 @@
   "version": "XLE FWD",
   "powertrain": "gas",
   "msrp": 45030,
-  "destination": 1495,
+  "destination": 1595,
   "hp": 265,
   "torque": 310,
   "engine": "2.4L turbo 4-cylinder",
@@ -1301,8 +1311,8 @@
   "warrantyPowertrain": "5 yr / 60,000 mi",
   "sources": {
    "price": "https://www.toyota.com/grandhighlander/2026/",
-   "specs": "https://carbuzz.com/cars/toyota/grand-highlander/2026/specs-and-trims/",
-   "mpg": "https://www.edmunds.com/toyota/grand-highlander/2026/mpg/",
+   "specs": "https://www.toyota.com/grandhighlander/2026/features/",
+   "mpg": "https://www.toyota.com/content/dam/toyota/toyota-fleet-vehicles/pdf/2026_Fleet_Guide.pdf",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Toyota",
@@ -1326,7 +1336,8 @@
    0.9,
    0.935,
    2.353
-  ]
+  ],
+  "nhtsaId": 21682
  },
  {
   "id": "kia-telluride",
@@ -1396,8 +1407,8 @@
   "drive": "FWD",
   "awd": "optional",
   "mpgCity": 19,
-  "mpgHwy": 26,
-  "mpgCombined": 22,
+  "mpgHwy": 25,
+  "mpgCombined": 21,
   "evRange": null,
   "seats": 8,
   "cargo": 19.1,
@@ -1414,9 +1425,9 @@
   "warrantyBasic": "5 yr / 60,000 mi",
   "warrantyPowertrain": "10 yr / 100,000 mi",
   "sources": {
-   "price": "https://www.kbb.com/hyundai/palisade/2026/se/",
-   "specs": "https://www.hyundaiusa.com/us/en/vehicles/palisade/compare-specs",
-   "mpg": "https://www.hyundaiusa.com/us/en/vehicles/palisade/compare-specs",
+   "price": "https://www.hyundainews.com/assets/documents/original/68409-26MYPalisadePricing01Oct2025.pdf",
+   "specs": "https://www.hyundaiusa.com/us/en/vehicles/2026-palisade/compare-specs",
+   "mpg": "https://www.hyundainews.com/assets/documents/original/67179-2026PalisadeSpecsFeaures20260706.pdf",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Hyundai",
@@ -1439,7 +1450,8 @@
    0.995,
    0.632,
    1.6
-  ]
+  ],
+  "nhtsaId": 21137
  },
  {
   "id": "hyundai-santa-fe",
@@ -1469,13 +1481,13 @@
   "height": 67.7,
   "wheelbase": 110.8,
   "curbWeight": 4343,
-  "otherPowertrains": "Hybrid, 231 hp, about 35-36 mpg combined",
+  "otherPowertrains": "Hybrid, 231 hp, 34-36 mpg combined",
   "warrantyBasic": "5 yr / 60,000 mi",
   "warrantyPowertrain": "10 yr / 100,000 mi",
   "sources": {
-   "price": "https://www.cars.com/articles/how-much-is-the-2026-hyundai-santa-fe-517518",
-   "specs": "https://www.hyundaiusa.com/us/en/vehicles/santa-fe/compare-specs",
-   "mpg": "https://www.hyundaiusa.com/us/en/vehicles/santa-fe/compare-specs",
+   "price": "https://www.hyundainews.com/assets/applications/original/69884-26my-santa-fe-pricing-sheet-19-dec-2025a.pdf",
+   "specs": "https://www.hyundaiusa.com/us/en/vehicles/2026-santa-fe/compare-specs",
+   "mpg": "https://www.hyundaiusa.com/us/en/vehicles/2026-santa-fe/compare-specs",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Hyundai",
@@ -1499,7 +1511,8 @@
    1,
    0.903,
    1.389
-  ]
+  ],
+  "nhtsaId": 21132
  },
  {
   "id": "kia-sorento",
@@ -1533,9 +1546,9 @@
   "warrantyBasic": "5 yr / 60,000 mi",
   "warrantyPowertrain": "10 yr / 100,000 mi",
   "sources": {
-   "price": "https://www.morningstar.com/news/pr-newswire/20261001la61518/kia-america-announces-2027-sorento-pricing",
-   "specs": "https://www.kbb.com/kia/sorento/2026/specs/",
-   "mpg": "https://www.kbb.com/kia/sorento/2026/specs/",
+   "price": "https://www.kiamedia.com/us/en/models/sorento/2026/pricing",
+   "specs": "https://www.kiamedia.com/us/en/models/sorento/2026/specifications",
+   "mpg": "https://www.kiamedia.com/us/en/models/sorento/2026/specifications",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Kia",
@@ -1558,7 +1571,8 @@
    0.87,
    0.847,
    2.26
-  ]
+  ],
+  "nhtsaId": 21181
  },
  {
   "id": "ford-explorer",
@@ -1574,27 +1588,27 @@
   "drive": "RWD",
   "awd": "optional",
   "mpgCity": 20,
-  "mpgHwy": 27,
-  "mpgCombined": 23,
+  "mpgHwy": 29,
+  "mpgCombined": 24,
   "evRange": null,
   "seats": 7,
   "cargo": 16.3,
   "cargoMax": 85.8,
-  "legroomRear": 39,
+  "legroomRear": 37.5,
   "groundClearance": 7.6,
-  "towing": 5300,
-  "length": 198.8,
+  "towing": 5000,
+  "length": 198.7,
   "width": 78.9,
   "height": 69.6,
   "wheelbase": 119.1,
-  "curbWeight": 4344,
-  "otherPowertrains": "ST with 3.0L turbo V6 (385-400 hp)",
+  "curbWeight": 4248,
+  "otherPowertrains": "3.0L twin-turbo V6, 385 hp (ST, available on Tremor)",
   "warrantyBasic": "3 yr / 36,000 mi",
   "warrantyPowertrain": "5 yr / 60,000 mi",
   "sources": {
-   "price": "https://www.ford.com/suvs/explorer/2026/models/active/",
-   "specs": "https://carbuzz.com/cars/ford/explorer/2026/specs-and-trims/",
-   "mpg": "https://www.kbb.com/ford/explorer/2026/",
+   "price": "https://www.ford.com/build-price/explorer/2026/choose-model",
+   "specs": "https://www.ford.com/suvs/explorer/2026/",
+   "mpg": "https://www.ford.com/suvs/explorer/2026/models/active-100a/",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Ford",
@@ -1607,7 +1621,8 @@
    "rollover": 4
   },
   "notes": [
-   "Rear-wheel drive is standard; 4WD costs $2,000.",
+   "Rear-wheel drive is standard; 4WD is optional.",
+   "Six seats are standard; the seventh comes with the optional second-row bench.",
    "The ST is the V6 performance version."
   ],
   "photo": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/explorer/2027/jellybeans/27_frd_epr_actv_agbl_ps34_mw.png",
@@ -1618,7 +1633,8 @@
    0.897,
    0.924,
    1.778
-  ]
+  ],
+  "nhtsaId": 21404
  },
  {
   "id": "volkswagen-atlas",
@@ -1641,7 +1657,7 @@
   "cargo": 20.6,
   "cargoMax": 96.6,
   "legroomRear": 37.6,
-  "groundClearance": null,
+  "groundClearance": 6.3,
   "towing": 5000,
   "length": 200.7,
   "width": 78.3,
@@ -1652,9 +1668,9 @@
   "warrantyBasic": "4 yr / 50,000 mi",
   "warrantyPowertrain": "4 yr / 50,000 mi",
   "sources": {
-   "price": "https://media.vw.com/assets/applications/original/19465-2026-atlas-release-final.pdf",
-   "specs": "https://www.kbb.com/volkswagen/atlas/2026/specs/",
-   "mpg": "https://www.kbb.com/volkswagen/atlas/2026/specs/",
+   "price": "https://media.vw.com/assets/applications/original/19466-2026-atlas-pricing-final.pdf",
+   "specs": "https://media.vw.com/assets/applications/original/19808-2026-atlas-tech-specs-final-towing-update.pdf",
+   "mpg": "https://media.vw.com/assets/applications/original/19465-2026-atlas-release-final.pdf",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Volkswagen",
@@ -1669,7 +1685,8 @@
   "notes": [
    "Four-cylinder is the only engine.",
    "4-year/50,000-mile bumper-to-bumper warranty, longer than Honda, Toyota or Ford.",
-   "The 2027 Atlas starts higher ($41,610 FWD)."
+   "The 2027 Atlas starts higher ($41,610 FWD).",
+   "The SE shown here tows 2,000 lb. The 5,000 lb rating starts with the SE with Technology."
   ],
   "photo": "https://media.vw.mediaservice.avp.tech/media/fast/v3_x2TbWhbZRTHn_t77vNE9mF1M22H7dZ0JlnbLE1y89Y4gts6cchkBaW-jJndJLdJurx5c5PqNmV-EMRZ2Jci6Ic5UBG2OTZUsKDssw78oJ8EQWFDEab4wqZMwdudL-f84fzP__zhnIu3hOq7giP7L_45-re-76kfEOLFrhDyhFBe3y13DCHEApsaLbvmJJa7Tm10fLAStwfdhO017V7CSlr5-L0yXqkMrCER8AlCChE47adrG0Bs3tx3m13btVuzVafcr22ZSs3lKulMLjtXziez5cpSyq6k7GQ1n8qWnXQhWc44hYxVyee2-uzPhOz3bDFUzbU6S7aVXnI7ba9bEYHqciq90ksLc2MHMRT23Eat5rillluqd1Mkw8TfJ1zDOI7xGpFLTD0PrzP9CTO7mZkn1mf2ZxI3MdcxPyczgZpFpVGHUEdR7zBXI7CTQJJgm22jyG8xH2f8DcwLqIMYtyFA7DHMo-gp9FuIrYhZQnvQI4QuEVpHHEGcgOvIZ5DHUO-iJXoLejfaZ52EG8gzmI-i_kKvotcJX2ZqiI3owZtMn0IH0TvIR-BZWENOMmlgnEXeRd5hbDvmGdRJ1PdMfMrEDdQtQgX0NnQL7TLpy11AHCL2FfIPEkHMNOYezAOoXWQcspvI3iT3G7l_0YcJXEWOID_E1Iw_iYqz_VV2_APfEPsJ6dv_CONXuIO-zEO3EYrwPJGXMc4Rvcuu30m8QmINFUEfQ59GPEIwSPBrjCsMw_Behr9j5GFYBl9rlAd9ubeR72EKzDBmDvMg5mHGrjH2JaqIslBniUSYnmDmCnIVeR75C4m9mOfI-GafQ_1I6CozO4mdIns_ugEfwBfIEuYqqoy6jvqPSBvjY_-q1pz2oOFfUstpe8XFp0vz84tWaX-nWY2uNKpevZgqWMlo3WnU6l6xkEtG7Wa3bhc9t-9EK3bLce3ivsUF60BpX8kqJZNW1G77L-I1Ou1eMdrqVJ2m6wwaPR8Xn1hIRWvNTtluuvbKceelnvNC32lXnKIVbTmeXbU9e-C491qtB6Q_9X_isEcLlQMAAA.webp?width=800",
   "photoYear": null,
@@ -1679,7 +1696,8 @@
    0.907,
    0.885,
    2
-  ]
+  ],
+  "nhtsaId": 21031
  },
  {
   "id": "honda-civic",
@@ -1747,7 +1765,7 @@
   "version": "LE Sedan",
   "powertrain": "gas",
   "msrp": 23125,
-  "destination": 1195,
+  "destination": 1295,
   "hp": 169,
   "torque": 151,
   "engine": "2.0L 4-cylinder",
@@ -1764,7 +1782,7 @@
   "legroomRear": 34.8,
   "groundClearance": 5.3,
   "towing": null,
-  "length": 182.3,
+  "length": 182.5,
   "width": 70.1,
   "height": 56.5,
   "wheelbase": 106.3,
@@ -1773,9 +1791,9 @@
   "warrantyBasic": "3 yr / 36,000 mi",
   "warrantyPowertrain": "5 yr / 60,000 mi",
   "sources": {
-   "price": "https://www.cars.com/research/toyota-corolla-2026/specs/477268/",
-   "specs": "https://www.iseecars.com/car/2026-toyota-corolla-dimensions",
-   "mpg": "https://pressroom.toyota.com/vehicle/2026-toyota-corolla/",
+   "price": "https://www.toyota.com/corolla/2026/",
+   "specs": "https://www.toyota.com/corolla/2026/compare/",
+   "mpg": "https://www.toyota.com/content/dam/toyota/toyota-fleet-vehicles/pdf/2026_Fleet_Guide.pdf",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Toyota",
@@ -1800,7 +1818,8 @@
    0.86,
    0.918,
    2.353
-  ]
+  ],
+  "nhtsaId": 21642
  },
  {
   "id": "toyota-camry",
@@ -1808,15 +1827,15 @@
   "version": "LE FWD",
   "powertrain": "hybrid",
   "msrp": 29600,
-  "destination": 1195,
+  "destination": 1295,
   "hp": 225,
   "torque": null,
   "engine": "2.5L 4-cylinder hybrid",
   "transmission": "eCVT",
   "drive": "FWD",
   "awd": "optional",
-  "mpgCity": 53,
-  "mpgHwy": 50,
+  "mpgCity": 52,
+  "mpgHwy": 49,
   "mpgCombined": 51,
   "evRange": null,
   "seats": 5,
@@ -1834,9 +1853,9 @@
   "warrantyBasic": "3 yr / 36,000 mi",
   "warrantyPowertrain": "5 yr / 60,000 mi",
   "sources": {
-   "price": "https://www.edmunds.com/toyota/camry/2026/",
-   "specs": "https://www.kbb.com/toyota/camry/2026/le",
-   "mpg": "https://apps.des.wa.gov/cars/VehicleSpecifications.aspx?id=3017",
+   "price": "https://www.toyota.com/camry/2026/",
+   "specs": "https://www.toyota.com/camry/2026/compare/",
+   "mpg": "https://www.toyota.com/content/dam/toyota/toyota-fleet-vehicles/pdf/2026_Fleet_Guide.pdf",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Toyota",
@@ -1861,7 +1880,8 @@
    0.877,
    0.871,
    2.353
-  ]
+  ],
+  "nhtsaId": 21640
  },
  {
   "id": "honda-accord",
@@ -1929,7 +1949,7 @@
   "year": 2026,
   "version": "SE",
   "powertrain": "gas",
-  "msrp": 22625,
+  "msrp": 22825,
   "destination": 1245,
   "hp": 147,
   "torque": 132,
@@ -1956,9 +1976,9 @@
   "warrantyBasic": "5 yr / 60,000 mi",
   "warrantyPowertrain": "10 yr / 100,000 mi",
   "sources": {
-   "price": "https://www.hyundainews.com/assets/applications/original/71561-26my-elantra-series-pricing-22-jun-2026.pdf",
+   "price": "https://www.hyundaiusa.com/us/en/vehicles/elantra/se",
    "specs": "https://www.hyundainews.com/assets/documents/original/67686-2026ElantraSpecsFeatures20250702.pdf",
-   "mpg": "https://www.kbb.com/hyundai/elantra/2026/se",
+   "mpg": "https://www.hyundaiusa.com/us/en/vehicles/elantra/compare-specs",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Hyundai",
@@ -1983,7 +2003,8 @@
    0.995,
    0.885,
    1.389
-  ]
+  ],
+  "nhtsaId": 21149
  },
  {
   "id": "hyundai-sonata",
@@ -2017,9 +2038,9 @@
   "warrantyBasic": "5 yr / 60,000 mi",
   "warrantyPowertrain": "10 yr / 100,000 mi",
   "sources": {
-   "price": "https://www.kbb.com/hyundai/sonata/2026/se",
+   "price": "https://www.hyundaiusa.com/us/en/vehicles/2026-sonata/se",
    "specs": "https://www.hyundainews.com/assets/documents/original/68169-2026SonataSpecsFeatures20250722A.pdf",
-   "mpg": "https://www.kbb.com/hyundai/sonata/2026/se",
+   "mpg": "https://www.hyundaiusa.com/us/en/vehicles/2026-sonata/compare-specs",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Hyundai",
@@ -2044,7 +2065,8 @@
    1,
    0.903,
    1.389
-  ]
+  ],
+  "nhtsaId": 21160
  },
  {
   "id": "kia-k4",
@@ -2173,7 +2195,7 @@
   "year": 2026,
   "version": "2.5 S Sedan FWD",
   "powertrain": "gas",
-  "msrp": 24550,
+  "msrp": 24650,
   "destination": 1315,
   "hp": 186,
   "torque": 186,
@@ -2201,7 +2223,7 @@
   "warrantyPowertrain": "5 yr / 60,000 mi",
   "sources": {
    "price": "https://news.mazdausa.com/2026-Mazda3",
-   "specs": "https://www.kbb.com/mazda/mazda3/2026/25-s",
+   "specs": "https://news.mazdausa.com/download/2026+Mazda3+Spec+Deck.pdf",
    "mpg": "https://www.mazdausa.com/vehicles/mazda3-sedan",
    "safety": "https://www.nhtsa.gov/ratings"
   },
@@ -2227,7 +2249,8 @@
    0.93,
    0.729,
    1.778
-  ]
+  ],
+  "nhtsaId": 21108
  },
  {
   "id": "toyota-prius",
@@ -2235,7 +2258,7 @@
   "version": "LE FWD",
   "powertrain": "hybrid",
   "msrp": 28550,
-  "destination": 1195,
+  "destination": 1295,
   "hp": 194,
   "torque": null,
   "engine": "2.0L 4-cylinder hybrid",
@@ -2261,9 +2284,9 @@
   "warrantyBasic": "3 yr / 36,000 mi",
   "warrantyPowertrain": "5 yr / 60,000 mi",
   "sources": {
-   "price": "https://www.toyota.com/prius/",
-   "specs": "https://www.iseecars.com/car/2026-toyota-prius-dimensions",
-   "mpg": "https://www.kbb.com/toyota/prius/2026/",
+   "price": "https://www.toyota.com/content/dam/toyota/toyota-fleet-vehicles/pdf/2026_Fleet_Guide.pdf",
+   "specs": "https://www.toyota.com/content/dam/toyota/brochures/pdf/2024/prius_ebrochure.pdf",
+   "mpg": "https://www.toyota.com/content/dam/toyota/toyota-fleet-vehicles/pdf/2026_Fleet_Guide.pdf",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Toyota",
@@ -2288,14 +2311,15 @@
    0.875,
    0.882,
    2.353
-  ]
+  ],
+  "nhtsaId": 21650
  },
  {
   "id": "ford-f-150",
   "year": 2026,
   "version": "XLT SuperCrew 5.5 ft box 4x2, 2.7L",
   "powertrain": "gas",
-  "msrp": 48055,
+  "msrp": 47055,
   "destination": 2795,
   "hp": 325,
   "torque": 400,
@@ -2311,20 +2335,20 @@
   "cargo": null,
   "cargoMax": null,
   "legroomRear": 43.6,
-  "groundClearance": 8.5,
+  "groundClearance": 8.2,
   "towing": 13500,
-  "length": 231.7,
+  "length": 232,
   "width": 79.9,
-  "height": 75.6,
+  "height": 75.4,
   "wheelbase": 145.4,
   "curbWeight": 4687,
   "otherPowertrains": "5.0L V8; 3.5L EcoBoost V6; 3.5L PowerBoost hybrid",
   "warrantyBasic": "3 yr / 36,000 mi",
   "warrantyPowertrain": "5 yr / 60,000 mi",
   "sources": {
-   "price": "https://carcompass.com/vehicle/2026-ford-f-150-2026-ford-f-150-xlt-2wd-supercrew-55-box",
-   "specs": "https://carcompass.com/vehicle/2026-ford-f-150-2026-ford-f-150-xlt-2wd-supercrew-55-box",
-   "mpg": "https://www.kbb.com/ford/f150-supercrew-cab/2026/",
+   "price": "https://www.ford.com/build-price/f150/2026/choose-model/build?configId=USAF-1502026&config=-7266460319499360488&trimConfig=-7188697163622276864&complex=true&vehicleTrim=xlt&intcmp=nfbcChooseModel-cta-style-f-150",
+   "specs": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Ford_F150_Specs.pdf",
+   "mpg": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/order-guides/2026_Ford_F-150_Order_Guide.pdf",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "bedLength": 67.1,
@@ -2339,9 +2363,9 @@
    "rollover": 4
   },
   "notes": [
-   "Max towing of 13,500 lb needs the 3.5L V6 and tow package; the 2.7L is rated far lower.",
+   "Max towing of 13,500 lb needs a 4x4 SuperCrew with the 3.5L V6 and the max tow package; a 4x2 with the 2.7L is rated up to 8,400 lb.",
    "Max payload of 2,440 lb is not available with this cab and engine.",
-   "4x4 SuperCrew XLT starts at $51,915 and is rated 18/23 mpg."
+   "The 4x4 with this engine is rated 18/23 mpg."
   ],
   "photo": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/f-150/2027/jellybeans/27_frd_f150_xlt_sc6_4x4_ps34_bsnd_v2.png",
   "photoYear": 2027,
@@ -2351,7 +2375,8 @@
    0.895,
    0.92,
    1.778
-  ]
+  ],
+  "nhtsaId": 21410
  },
  {
   "id": "chevrolet-silverado-1500",
@@ -2413,7 +2438,8 @@
    0.935,
    0.985,
    2
-  ]
+  ],
+  "nhtsaId": 21856
  },
  {
   "id": "ram-1500",
@@ -2474,7 +2500,8 @@
    0.917,
    0.9,
    1.818
-  ]
+  ],
+  "nhtsaId": 20941
  },
  {
   "id": "toyota-tacoma",
@@ -2508,9 +2535,9 @@
   "warrantyBasic": "3 yr / 36,000 mi",
   "warrantyPowertrain": "5 yr / 60,000 mi",
   "sources": {
-   "price": "https://www.cars.com/research/toyota-tacoma-2026/",
-   "specs": "https://carcompass.com/vehicle/2026-toyota-tacoma-2wd-2026-toyota-tacoma-2wd-sr5-double-cab-5-bed-at-natl",
-   "mpg": "https://carcompass.com/vehicle/2026-toyota-tacoma-2wd-2026-toyota-tacoma-2wd-sr5-double-cab-5-bed-at-natl",
+   "price": "https://www.toyota.com/tacoma/2026/features/",
+   "specs": "https://www.toyota.com/tacoma/2026/features/",
+   "mpg": "https://www.toyota.com/content/dam/toyota/toyota-fleet-vehicles/pdf/2026_Fleet_Guide.pdf",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "bedLength": 60.3,
@@ -2537,14 +2564,15 @@
    0.953,
    0.894,
    2.353
-  ]
+  ],
+  "nhtsaId": 21674
  },
  {
   "id": "ford-ranger",
   "year": 2026,
   "version": "XLT SuperCrew 5 ft box 4x2, 2.3L",
   "powertrain": "gas",
-  "msrp": 35875,
+  "msrp": 35575,
   "destination": 1895,
   "hp": 270,
   "torque": 310,
@@ -2560,24 +2588,24 @@
   "cargo": null,
   "cargoMax": null,
   "legroomRear": 34.6,
-  "groundClearance": 8.8,
+  "groundClearance": 9.3,
   "towing": 7500,
   "length": 210.6,
   "width": 75.5,
-  "height": 73.9,
+  "height": 74.4,
   "wheelbase": 128.7,
-  "curbWeight": 4203,
+  "curbWeight": 4240,
   "otherPowertrains": "2.7L twin-turbo V6; Raptor 3.0L V6",
   "warrantyBasic": "3 yr / 36,000 mi",
   "warrantyPowertrain": "5 yr / 60,000 mi",
   "sources": {
-   "price": "https://carcompass.com/vehicle/2026-ford-ranger-2026-ford-ranger-xlt-2wd-supercrew-5-box",
-   "specs": "https://carcompass.com/vehicle/2026-ford-ranger-2026-ford-ranger-xlt-2wd-supercrew-5-box",
-   "mpg": "https://carcompass.com/vehicle/2026-ford-ranger-2026-ford-ranger-xlt-2wd-supercrew-5-box",
+   "price": "https://www.ford.com/build-price/ranger/choose-model",
+   "specs": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Ford_Ranger%20Technical_Specs.pdf",
+   "mpg": "https://www.ford.com/trucks/ranger/",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "bedLength": 59.6,
-  "maxPayload": 1788,
+  "maxPayload": 1767,
   "make": "Ford",
   "model": "Ranger",
   "group": "Pickup trucks",
@@ -2589,7 +2617,7 @@
   },
   "notes": [
    "7,500 lb towing requires the Trailer Tow Package.",
-   "4x4 XLT adds roughly $3,500."
+   "4WD is optional on the XLT and costs more."
   ],
   "photo": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/ranger/2026/jellybeans/26_frd_rgr_xlt_scc5_4x2_vctb_ps34.png",
   "photoYear": 2026,
@@ -2599,7 +2627,8 @@
    0.9,
    0.929,
    1.778
-  ]
+  ],
+  "nhtsaId": 21430
  },
  {
   "id": "ford-maverick",
@@ -2608,7 +2637,7 @@
   "powertrain": "hybrid",
   "msrp": 30645,
   "destination": 1845,
-  "hp": 191,
+  "hp": 184,
   "torque": null,
   "engine": "2.5L 4-cylinder hybrid",
   "transmission": "CVT",
@@ -2628,13 +2657,13 @@
   "width": 72.6,
   "height": 68.8,
   "wheelbase": 121.1,
-  "curbWeight": 3674,
+  "curbWeight": 3667,
   "otherPowertrains": "2.0L EcoBoost, 250 hp, 280 lb-ft, AWD available",
   "warrantyBasic": "3 yr / 36,000 mi",
   "warrantyPowertrain": "5 yr / 60,000 mi",
   "sources": {
-   "price": "https://carcompass.com/vehicle/2026-ford-maverick-2026-ford-maverick-xlt-fwd-supercrew",
-   "specs": "https://carcompass.com/vehicle/2026-ford-maverick-2026-ford-maverick-xlt-fwd-supercrew",
+   "price": "https://www.ford.com/build-price/maverick/2026/choose-model",
+   "specs": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Ford_Maverick_Specs.pdf",
    "mpg": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Ford_Maverick_Specs.pdf",
    "safety": "https://www.nhtsa.gov/ratings"
   },
@@ -2650,7 +2679,7 @@
    "rollover": 4
   },
   "notes": [
-   "4,000 lb towing requires the EcoBoost engine with 4K tow package; standard rating is 2,000 lb.",
+   "4,000 lb towing requires all-wheel drive and the 4K Tow Package, with either engine; this front-wheel-drive hybrid is rated 2,000 lb.",
    "Hybrid FWD payload is 1,500 lb."
   ],
   "photo": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/maverick/2027/jellybeans/27_frd_mvk_xlt_glag_ps34.png",
@@ -2661,7 +2690,8 @@
    0.895,
    0.938,
    1.778
-  ]
+  ],
+  "nhtsaId": 21422
  },
  {
   "id": "tesla-model-y",
@@ -2695,9 +2725,9 @@
   "warrantyBasic": "4 yr / 50,000 mi",
   "warrantyPowertrain": "8 yr / 100,000 mi",
   "sources": {
-   "price": "https://carcompass.com/vehicle/2026-tesla-model-y-2026-tesla-model-y-standard-rwd",
+   "price": "https://prices.tesla.com/share/US/my/price/US",
    "specs": "https://bev-database.com/cars-list-usa/tesla-model-y-standard-rwd-2026",
-   "mpg": "https://bev-database.com/cars-list-usa/tesla-model-y-standard-rwd-2026",
+   "mpg": "https://www.energystar.gov/products/ev_chargers/electric-vehicles-and-hybrids/details/50040",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Tesla",
@@ -2720,7 +2750,8 @@
    0.963,
    0.994,
    2.41
-  ]
+  ],
+  "nhtsaId": 22141
  },
  {
   "id": "tesla-model-3",
@@ -2754,9 +2785,9 @@
   "warrantyBasic": "4 yr / 50,000 mi",
   "warrantyPowertrain": "8 yr / 100,000 mi",
   "sources": {
-   "price": "https://carcompass.com/vehicle/2026-tesla-model-3-2026-tesla-model-3-rwd",
+   "price": "https://prices.tesla.com/share/US/m3/price/US",
    "specs": "https://bev-database.com/cars-list-usa/tesla-model-3-standard-rwd-2026",
-   "mpg": "https://bev-database.com/cars-list-usa/tesla-model-3-standard-rwd-2026",
+   "mpg": "https://www.energystar.gov/products/ev_chargers/electric-vehicles-and-hybrids/details/50251",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Tesla",
@@ -2779,7 +2810,8 @@
    0.953,
    0.967,
    2.198
-  ]
+  ],
+  "nhtsaId": 22553
  },
  {
   "id": "hyundai-ioniq-5",
@@ -2794,13 +2826,13 @@
   "transmission": "single-speed",
   "drive": "RWD",
   "awd": "optional",
-  "mpgCity": null,
-  "mpgHwy": null,
-  "mpgCombined": null,
+  "mpgCity": 129,
+  "mpgHwy": 100,
+  "mpgCombined": 114,
   "evRange": 318,
   "seats": 5,
   "cargo": 26.3,
-  "cargoMax": 59.3,
+  "cargoMax": 58.5,
   "legroomRear": 39.4,
   "groundClearance": 6.1,
   "towing": 2700,
@@ -2814,8 +2846,8 @@
   "warrantyPowertrain": "10 yr / 100,000 mi",
   "sources": {
    "price": "https://www.hyundainews.com/assets/documents/original/68391-26MYIONIQ5Pricing01Oct2025.pdf",
-   "specs": "https://carcompass.com/vehicle/2026-hyundai-ioniq-5-2026-hyundai-ioniq-5-se-rwd",
-   "mpg": "https://carcompass.com/vehicle/2026-hyundai-ioniq-5-2026-hyundai-ioniq-5-se-rwd",
+   "specs": "https://www.hyundaiusa.com/us/en/vehicles/2026-ioniq-5/compare-specs",
+   "mpg": "https://www.hyundaiusa.com/us/en/vehicles/2026-ioniq-5/compare-specs",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Hyundai",
@@ -2829,7 +2861,7 @@
   },
   "notes": [
    "DC fast charge 10-80% about 20 min on a charger above 250 kW.",
-   "2,700 lb towing is the XRT figure; SE is not rated that high."
+   "2,700 lb towing is only for the XRT with a tow hitch; Hyundai does not recommend towing with the SE."
   ],
   "photo": "https://s7d1.scene7.com/is/image/hyundai/2027-ioniq-5-limited-awd-ecotronic-gray-matte-global-nav?wid=800&fmt=webp-alpha",
   "photoYear": 2027,
@@ -2839,7 +2871,8 @@
    0.968,
    0.624,
    1.6
-  ]
+  ],
+  "nhtsaId": 21152
  },
  {
   "id": "chevrolet-equinox-ev",
@@ -2899,7 +2932,8 @@
    0.86,
    0.99,
    2
-  ]
+  ],
+  "nhtsaId": 21824
  },
  {
   "id": "toyota-sienna",
@@ -2907,7 +2941,7 @@
   "version": "LE FWD 8-passenger",
   "powertrain": "hybrid",
   "msrp": 41320,
-  "destination": 1495,
+  "destination": 1595,
   "hp": 245,
   "torque": null,
   "engine": "2.5L 4-cylinder hybrid",
@@ -2922,7 +2956,7 @@
   "cargo": 33.5,
   "cargoMax": 101,
   "legroomRear": 39.9,
-  "groundClearance": 6.3,
+  "groundClearance": 6.4,
   "towing": 3500,
   "length": 203.7,
   "width": 78.5,
@@ -2934,8 +2968,8 @@
   "warrantyPowertrain": "5 yr / 60,000 mi",
   "sources": {
    "price": "https://www.toyota.com/sienna/2026/",
-   "specs": "https://www.kbb.com/toyota/sienna/2026/specs/",
-   "mpg": "https://www.toyota.com/sienna/2026/",
+   "specs": "https://www.toyota.com/sienna/2026/compare/",
+   "mpg": "https://www.toyota.com/content/dam/toyota/toyota-fleet-vehicles/pdf/2026_Fleet_Guide.pdf",
    "safety": "https://www.nhtsa.gov/ratings"
   },
   "make": "Toyota",
@@ -2960,7 +2994,8 @@
    0.882,
    0.912,
    2.353
-  ]
+  ],
+  "nhtsaId": 21660
  },
  {
   "id": "honda-odyssey",

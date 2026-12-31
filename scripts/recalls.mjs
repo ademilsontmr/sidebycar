@@ -1,0 +1,30 @@
+// The recalls of every car on the site, from the government (NHTSA). Runs every week in .github/workflows/recalls.yml.
+// Two files: the one NHTSA publishes every day with each recall by make, model and year, and the Department of Transportation's, which has a short title for each.
+import { execFileSync, spawn } from 'node:child_process';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { createInterface } from 'node:readline';
+const FILE = 'https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip';
+/** The names one of our cars can have there. A hybrid has a name of its own, so a gas car does not get the hybrid's recalls. */
+export const names = (c) => [c.model, ...(/gas|electric/.test(c.powertrain) ? [] : [`${c.model} Hybrid`])].flatMap((m) => ['', ' Sedan', ' 4DR', ' Gas', ' Crew Cab'].map((x) => (m + x).toUpperCase()));
+export const plain = (s) => s.replace(/\s*\/?\s*FMVSS.*$/i, '').replace(/^do not drive:\s*/i, '').trim().toLowerCase().replace(/^./, (x) => x.toUpperCase());
+if (import.meta.main) {
+  const cars = JSON.parse(readFileSync(new URL('../src/data/cars.json', import.meta.url))), dir = mkdtempSync(`${tmpdir()}/recalls-`), ids = Object.fromEntries(cars.map((c) => [c.id, new Set()]));
+  try {
+    execFileSync('curl', ['-sSfL', '--retry', '3', '--max-time', '240', '-o', `${dir}/r.zip`, FILE]);
+    const mine = new Map(); for (const c of cars) for (const m of names(c)) mine.set(`${c.make.toUpperCase()}|${m}|${c.year}`, c.id);
+    let lines = 0; const zip = spawn('unzip', ['-p', `${dir}/r.zip`]);
+    for await (const l of createInterface({ input: zip.stdout })) { lines++; const f = l.split('\t'), id = mine.get(`${f[2]}|${f[3]}|${f[4]}`); if (id && /^\d\dV/.test(f[1])) ids[id].add(f[1]); }
+    if (lines < 200000) throw new Error(`The file has only ${lines} lines`);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+  const wanted = [...new Set(Object.values(ids).flatMap((s) => [...s]))];
+  if (wanted.length < 30) throw new Error(`Only ${wanted.length} recalls for all cars: the file must have changed`);
+  const where = encodeURIComponent(`nhtsa_id in (${wanted.map((x) => `'${x}'`).join(',')})`);
+  const r = await fetch(`https://data.transportation.gov/resource/6axg-epim.json?$limit=5000&$where=${where}`, { signal: AbortSignal.timeout(60000) });
+  if (!r.ok) throw new Error(`Titles: answers ${r.status}`);
+  const info = new Map((await r.json()).map((x) => [x.nhtsa_id, x])), lost = wanted.filter((x) => !info.has(x));
+  if (lost.length) throw new Error(`No title for ${lost.join(', ')}`);
+  const out = Object.fromEntries(cars.map((c) => [c.id, [...ids[c.id]].map((x) => { const i = info.get(x); return { id: x, date: i.report_received_date.slice(0, 10), what: plain(i.subject), risk: i.consequence_summary, ...(i.do_not_drive === 'Yes' && { stop: true }) }; }).sort((a, b) => b.date.localeCompare(a.date))]));
+  writeFileSync(new URL('../src/data/recalls.json', import.meta.url), `${JSON.stringify({ checked: new Date().toISOString().slice(0, 10), cars: out }, null, 1)}\n`);
+  console.log(`recalls: ${wanted.length} for ${cars.length} cars, ${cars.filter((c) => !out[c.id].length).length} cars without one`);
+}

@@ -1,0 +1,26 @@
+{
+  "aaa": {
+    "url": "https://newsroom.aaa.com/wp-content/uploads/2026/09/8-YDC-Brochure_2026-1.pdf", "year": 2026,
+    "classes": {
+      "small-sedan": { "name": "small sedan", "insurance": 1623, "maintenance": 0.111, "taxes": 512 },
+      "medium-sedan-gas": { "name": "gas medium sedan", "insurance": 1704, "maintenance": 0.1218, "taxes": 609 },
+      "medium-sedan-hybrid": { "name": "hybrid medium sedan", "insurance": 1706, "maintenance": 0.1079, "taxes": 689 },
+      "medium-sedan-electric": { "name": "electric medium sedan", "insurance": 2070, "maintenance": 0.1068, "taxes": 1051 },
+      "subcompact-suv": { "name": "subcompact SUV", "insurance": 2169, "maintenance": 0.1162, "taxes": 587 },
+      "compact-suv-gas": { "name": "gas compact SUV", "insurance": 2188, "maintenance": 0.1303, "taxes": 631 },
+      "compact-suv-hybrid": { "name": "hybrid compact SUV", "insurance": 2294, "maintenance": 0.1004, "taxes": 739 },
+      "compact-suv-electric": { "name": "electric compact SUV", "insurance": 2277, "maintenance": 0.0935, "taxes": 931 },
+      "medium-suv-gas": { "name": "gas medium SUV", "insurance": 2423, "maintenance": 0.1219, "taxes": 827 },
+      "medium-suv-hybrid": { "name": "hybrid medium SUV", "insurance": 2534, "maintenance": 0.1268, "taxes": 940 },
+      "medium-suv-electric": { "name": "electric medium SUV", "insurance": 2070, "maintenance": 0.1189, "taxes": 1052 },
+      "midsize-pickup": { "name": "midsize pickup", "insurance": 1867, "maintenance": 0.1126, "taxes": 830 },
+      "half-ton-pickup": { "name": "half-ton pickup", "insurance": 2134, "maintenance": 0.1182, "taxes": 1078 }
+    }
+  },
+  "resale": {
+    "url": "https://www.iseecars.com/cars-that-hold-their-value-study", "year": 2026,
+    "models": { "honda-cr-v": 28.9, "toyota-rav4": 25.2, "subaru-forester": 32.6, "subaru-crosstrek": 29.1, "honda-hr-v": 28.8, "toyota-4runner": 25.5, "jeep-wrangler": 32.4, "ford-bronco": 39.9, "toyota-highlander": 36.0, "honda-civic": 22.9, "toyota-corolla": 27.6, "honda-accord": 30.5, "toyota-prius": 32.1, "ford-f-150": 37.9, "chevrolet-silverado-1500": 39.7, "toyota-tacoma": 19.9, "ford-ranger": 30.2, "tesla-model-y": 57.8, "tesla-model-3": 54.6, "toyota-sienna": 28.5 },
+    "average": { "electric": ["electric car", 57.2], "hybrid": ["hybrid", 35.4], "small-suv": ["small SUV", 41.7], "midsize-suv": ["midsize SUV", 47.0], "truck": ["truck", 34.2], "all": ["vehicle", 41.8] }
+  },
+  "loan": { "url": "https://fred.stlouisfed.org/series/RIFLPBCIANM60NM", "rate": 7.54, "month": "August 2026", "down": 15, "months": 60 }
+}

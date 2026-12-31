@@ -24,7 +24,7 @@
    ],
    [
     "Beds and price",
-    "The Silverado's short bed is 69.9 inches long and the F-150's is 67.1. The F-150 XLT starts at $48,055 and the Silverado LT at $50,300, both before a $2,795 destination charge."
+    "The Silverado's short bed is 69.9 inches long and the F-150's is 67.1. The F-150 XLT starts at $47,055 and the Silverado LT at $50,300, both before a $2,795 destination charge."
    ]
   ]
  },
@@ -74,7 +74,7 @@
   "text": [
    [
     "The RAV4 went all hybrid",
-    "Toyota dropped the gas-only RAV4 for 2026. Even the base LE is a hybrid with 226 hp, rated at 43 mpg combined. The gas CR-V LX makes 190 hp and gets 30 mpg.\n\nWith destination included, the RAV4 costs $1,035 more. At 12,000 miles a year and $3.25 a gallon, it saves about $393 a year in gas, so the gap closes in under three years. Honda also sells a CR-V Hybrid, but it starts higher."
+    "Toyota dropped the gas-only RAV4 for 2026. Even the base LE is a hybrid with 226 hp, rated at 43 mpg combined. The gas CR-V LX makes 190 hp and gets 30 mpg.\n\nWith destination included, the RAV4 costs $1,180 more. At 12,000 miles a year and $3.25 a gallon, it saves about $393 a year in gas, so the gap closes in about three years. Honda also sells a CR-V Hybrid, but it starts higher."
    ],
    [
     "Space goes to the Honda",
@@ -103,7 +103,7 @@
   "text": [
    [
     "Gas against hybrid",
-    "The Rogue has a small turbo engine with 201 hp and gets 32 mpg combined, good for a gas SUV this size. The RAV4 LE is a hybrid with 226 hp and 43 mpg.\n\nWith destination, the RAV4 costs $2,285 more. At 12,000 miles a year and $3.25 a gallon it saves about $312 a year, so it takes a little over seven years to earn the difference back."
+    "The Rogue has a small turbo engine with 201 hp and gets 32 mpg combined, good for a gas SUV this size. The RAV4 LE is a hybrid with 226 hp and 43 mpg.\n\nWith destination, the RAV4 costs $2,430 more. At 12,000 miles a year and $3.25 a gallon it saves about $312 a year, so it takes almost eight years to earn the difference back."
    ],
    [
     "Space",
@@ -240,7 +240,7 @@
   "text": [
    [
     "The Camry earns back its price",
-    "With destination, the Camry LE costs $1,205 more than the Accord LX. It is rated at 51 mpg combined against 32. At 12,000 miles a year and $3.25 a gallon, that saves about $454 a year, so the gap closes in under three years.\n\nThe Accord Hybrid is the closer match for the Camry, but it costs more than the LX."
+    "With destination, the Camry LE costs $1,305 more than the Accord LX. It is rated at 51 mpg combined against 32. If you drive a typical number of miles and pay a little over three dollars a gallon, the fuel you save covers that gap in about three years.\n\nThe Accord Hybrid is the closer match for the Camry, but it costs more than the LX."
    ],
    [
     "The Accord is roomier",
@@ -284,21 +284,21 @@
  {
   "a": "hyundai-elantra",
   "b": "honda-civic",
-  "summary": "The Elantra costs about $2,000 less and has a longer warranty. The Civic holds a bit more in the trunk and gets one more mpg.",
+  "summary": "The Elantra costs $1,870 less and has a longer warranty. The Civic holds a bit more in the trunk and gets one more mpg.",
   "pickA": [
-   "You want the lower price",
+   "The lower price matters most to you",
    "You want the longer warranty",
    "You want a blind-spot warning on the base version"
   ],
   "pickB": [
-   "You want the larger trunk",
-   "You are open to the 200 hp Civic Hybrid",
+   "You need the larger trunk",
+   "You may step up to the 200 hp Civic Hybrid",
    "You want slightly better mileage"
   ],
   "text": [
    [
     "Hyundai gives you more for less",
-    "The Elantra SE starts at $22,625 and the Civic LX at $24,695. The Elantra includes a blind-spot warning, which the Civic LX does not have. Its powertrain warranty lasts 10 years or 100,000 miles for the first owner, against 5 years or 60,000 miles at Honda."
+    "The Elantra SE starts at $22,825 and the Civic LX at $24,695. The Elantra includes a blind-spot warning, which the Civic LX does not have. If you buy it new, the engine and transmission are covered for 10 years or 100,000 miles, against 5 years or 60,000 miles at Honda."
    ],
    [
     "The specs are close",
@@ -346,7 +346,7 @@
   "pickA": [
    "You need the most cargo space",
    "You want the lowest energy use",
-   "You want more rear legroom"
+   "Rear legroom matters to you"
   ],
   "pickB": [
    "You want the lower price",
@@ -360,7 +360,7 @@
    ],
    [
     "The Tesla carries more",
-    "The Model Y lists 29.5 cubic feet of cargo space and 70.8 with the seats folded. The Ioniq 5 has 26.3 and 59.3. Hyundai is 5.4 inches shorter, which helps when parking."
+    "The Model Y lists 29.5 cubic feet of cargo space and 70.8 with the seats folded. The Ioniq 5 has 26.3 and 58.5. Hyundai is 5.4 inches shorter, which helps when parking."
    ],
    [
     "Price and warranty",
@@ -389,11 +389,11 @@
    ],
    [
     "Towing and payload",
-    "Ford lists up to 7,500 lb with the Trailer Tow Package. Toyota lists up to 6,500 lb. Payload limits are close, up to 1,788 lb for the Ranger and 1,705 lb for the Tacoma."
+    "Ford lists up to 7,500 lb with the Trailer Tow Package. Toyota lists up to 6,500 lb. Payload limits are close, up to 1,767 lb for the Ranger and 1,705 lb for the Tacoma."
    ],
    [
     "Price and crash ratings",
-    "The Ranger XLT starts at $35,875 and the Tacoma SR5 at $37,705, before destination. NHTSA gives both four stars overall. In the front crash rating the Ranger gets five stars and the Tacoma three."
+    "The Ranger XLT starts at $35,575 and the Tacoma SR5 at $37,705, before destination. NHTSA gives both four stars overall. In the front crash rating the Ranger gets five stars and the Tacoma three."
    ]
   ]
  },
@@ -443,7 +443,7 @@
   "text": [
    [
     "Price and power",
-    "The Grand Cherokee Laredo starts at $38,920 and the 4Runner SR5 at $41,570, both with rear-wheel drive. Jeep's V6 makes 293 hp and 260 lb-ft. Toyota's turbo four-cylinder makes 278 hp and 317 lb-ft. Both are rated at 22 mpg combined."
+    "The Grand Cherokee Laredo starts at $38,920 and the 4Runner SR5 at $42,270, both with rear-wheel drive. Jeep's V6 makes 293 hp and 260 lb-ft. Toyota's turbo four-cylinder makes 278 hp and 317 lb-ft. Fuel economy does not separate them: each gets 22 mpg combined."
    ],
    [
     "Cargo or legroom",
@@ -461,22 +461,26 @@
   "summary": "The Corolla Cross costs less, uses less gas and has more power. The HR-V has nearly 6 more inches of rear legroom.",
   "pickA": [
    "People ride in the back often",
-   "You want five stars in the front crash rating",
+   "You want the five-star front crash rating",
    "You want a longer, roomier cabin"
   ],
   "pickB": [
    "You want the lower price",
-   "You want better fuel economy",
+   "You prefer the more efficient gas engine",
    "You want a hybrid option"
   ],
   "text": [
    [
     "The Toyota wins on cost",
-    "The Corolla Cross L starts at $24,635 and the HR-V LX at $26,200. Toyota's SUV is rated at 32 mpg combined and Honda's at 28. It also makes more power, 169 hp to 158.\n\nToyota sells a Corolla Cross Hybrid with 196 hp, rated at 42 mpg combined. The HR-V has no hybrid version in the United States."
+    "The Corolla Cross L starts at $25,335 and the HR-V LX at $26,200. Toyota's SUV is rated at 32 mpg combined and Honda's at 28. It also makes more power, 169 hp to 158.\n\nToyota sells a Corolla Cross Hybrid with 196 hp, rated at 42 mpg combined. The HR-V has no hybrid version in the United States."
    ],
    [
     "The back seat decides it",
     "Rear legroom is 37.7 inches in the HR-V and only 32.0 in the Corolla Cross. If you carry adults or a rear-facing child seat, try the back seat before you choose the Toyota. Cargo space is almost equal, 24.4 cubic feet to 24.0."
+   ],
+   [
+    "Size and ground clearance",
+    "The HR-V is 179.8 inches long, and the Corolla Cross is 176.1. The shorter Toyota is easier to fit in a tight parking spot. It also sits higher, with 8.1 inches of ground clearance to the Honda's 7, which helps on a rutted driveway or in light snow."
    ]
   ]
  },
@@ -519,7 +523,7 @@
    "You want the newer model year"
   ],
   "pickB": [
-   "You prefer a V6 without a turbo",
+   "You would rather have a V6 than a turbo engine",
    "You want a 2026 model",
    "You found a better price at a Hyundai dealer"
   ],
@@ -530,11 +534,11 @@
    ],
    [
     "Turbo four against V6",
-    "The Telluride has a 2.5L turbo four-cylinder with 274 hp and 311 lb-ft. The Palisade has a 3.5L V6 with 287 hp and 260 lb-ft. Both are rated at 22 mpg combined, and both offer a 329 hp hybrid."
+    "Under the hood of the Telluride is a 2.5L turbo with four cylinders, 274 hp and 311 lb-ft. The Palisade has a 3.5L V6 with 287 hp and 260 lb-ft. The Telluride is rated at 22 mpg combined and the Palisade at 21, and both offer a 329 hp hybrid."
    ],
    [
-    "Space for eight",
-    "Both seat eight in these versions and list 43.0 inches of second-row legroom. The Telluride holds 22.3 cubic feet behind the third row, against 19.1 in the Palisade."
+    "Eight seats, with a bigger trunk in the Kia",
+    "These versions have eight seats each and list 43.0 inches of second-row legroom. The Telluride holds 22.3 cubic feet behind the third row, against 19.1 in the Palisade."
    ]
   ]
  },
@@ -584,15 +588,15 @@
   "text": [
    [
     "Fuel economy",
-    "The Maverick XLT hybrid is rated at 38 mpg combined and 42 in the city. The Ranger XLT gets 23. At 12,000 miles a year and $3.25 a gallon, the Maverick saves about $669 a year."
+    "The Maverick XLT hybrid is rated at 38 mpg combined and 42 in the city. The Ranger XLT gets 23. That 15 mpg gap adds up quickly if you drive every day."
    ],
    [
     "What each one can do",
-    "A hybrid Maverick tows 2,000 lb. The 4,000 lb limit needs the EcoBoost engine and a tow package. The Ranger tows up to 7,500 lb with its own tow package.\n\nPayload is up to 1,500 lb in the Maverick and 1,788 lb in the Ranger. The Ranger's bed is 59.6 inches long and the Maverick's 54.4."
+    "A front-wheel-drive Maverick hybrid tows 2,000 lb. The 4,000 lb limit needs all-wheel drive and a tow package. The Ranger tows up to 7,500 lb with its own tow package.\n\nPayload is up to 1,500 lb in the Maverick and 1,767 lb in the Ranger. The Ranger's bed is 59.6 inches long and the Maverick's 54.4."
    ],
    [
     "Price",
-    "The Maverick XLT starts at $30,645 and the Ranger XLT at $35,875, before destination. The cabins are closer than you might expect: rear legroom is 35.9 inches in the Maverick and 34.6 in the Ranger."
+    "The Maverick XLT starts at $30,645 and the Ranger XLT at $35,575, before destination. The cabins are closer than you might expect: rear legroom is 35.9 inches in the Maverick and 34.6 in the Ranger."
    ]
   ]
  },
@@ -632,7 +636,7 @@
   "pickA": [
    "You haul bulky things and can remove seats",
    "You want more power",
-   "You want five stars in the front crash rating"
+   "You want the five-star front crash rating"
   ],
   "pickB": [
    "You want to spend much less on gas",
@@ -642,7 +646,7 @@
   "text": [
    [
     "The Sienna costs less to buy and to run",
-    "With destination, the Sienna LE is $1,475 cheaper than the Odyssey EX-L. It is rated at 36 mpg combined against 22. At 12,000 miles a year and $3.25 a gallon, that is about $690 a year in gas.\n\nThe trims are not equal: EX-L is the entry version of the 2026 Odyssey, and the LE is a simpler van."
+    "With destination, the Sienna LE is $1,375 cheaper than the Odyssey EX-L. It is rated at 36 mpg combined against 22. For a family that drives a typical number of miles, that can mean several hundred dollars less in gas each year.\n\nThe trims are not equal: EX-L is the entry version of the 2026 Odyssey, and the LE is a simpler van."
    ],
    [
     "Cargo space with everyone on board",
@@ -679,7 +683,7 @@
    ],
    [
     "Why you might still pick the Kona",
-    "NHTSA gives the Kona four stars overall. It has not rated the redesigned Seltos yet, so there is no government score to compare.\n\nThe Kona is 3.1 inches shorter, which helps in a small garage. The other choice is under the hood: Hyundai sells an electric Kona, while Kia offers the Seltos as a hybrid."
+    "NHTSA gives the Kona four stars overall. It has not rated the redesigned Seltos yet, so there is no government score to compare.\n\nThe Kona is 3.1 inches shorter, which helps in a small garage. The other choice is under the hood: Hyundai sells an electric Kona, for now as a 2025 model, while Kia offers the Seltos as a hybrid."
    ]
   ]
  },

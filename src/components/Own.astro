@@ -1,0 +1,35 @@
+---
+import { lossOf, classOf, OWN, OWN_DEFAULTS, ownHtml } from '../lib/own.ts';
+import { and, type Car } from '../lib/specs.ts';
+const { cars } = Astro.props as { cars: Car[] };
+const D = OWN_DEFAULTS, ev = cars.some((c) => c.powertrain === 'electric'), gas = cars.some((c) => c.powertrain !== 'electric');
+const slim = cars.map(({ id, make, model, group, powertrain, msrp, destination, length, height, mpgCombined }) => ({ id, make, model, group, powertrain, msrp, destination, length, height, mpgCombined }));
+const cls = cars.map((c) => OWN.aaa.classes[classOf(c)]), loss = cars.map(lossOf);
+const own = cars.filter((_, i) => loss[i].own), avg = cars.filter((_, i) => !loss[i].own);
+const names = [...new Set(cls.map((k) => k.name))];
+---
+<div class="fuel owning" data-cars={JSON.stringify(slim)}>
+  <div class="in">
+    <label>Miles per year<input type="number" name="miles" min="1000" max="60000" step="500" value={D.miles} inputmode="numeric"></label>
+    {gas && <label>Gas price per gallon ($)<input type="number" name="gas" min="1" max="12" step="0.05" value={D.gas} inputmode="decimal"></label>}
+    {ev && <label>Electricity per kWh ($)<input type="number" name="kwh" min="0.03" max="1" step="0.01" value={D.kwh} inputmode="decimal"></label>}
+    {cars.map((c, i) => <label>{cars.length > 1 ? `${c.model} insurance per year ($)` : 'Insurance per year ($)'}<input type="number" name={`ins${i}`} min="0" max="20000" step="1" value={cls[i].insurance} inputmode="numeric"></label>)}
+    <label>Down payment (%)<input type="number" name="down" min="0" max="100" step="1" value={D.down} inputmode="numeric"></label>
+    <label>Loan rate (% APR)<input type="number" name="rate" min="0" max="30" step="0.01" value={D.rate} inputmode="decimal"></label>
+  </div>
+  <div class="res" aria-live="polite" set:html={ownHtml(cars, { ...D, insurance: cars.map(() => null) })} />
+</div>
+<details class="how"><summary>Where these numbers come from</summary><ul>
+  <li><b>Lost value:</b> {own.length > 0 && <>{and(own.map((c) => `${loss[cars.indexOf(c)].pct}% for the ${c.model}`))}, the average for five-year-old cars of that model. </>}{avg.map((c) => { const l = loss[cars.indexOf(c)]; return <>The study does not list the {c.model}{l.of === 'vehicle' ? '' : ' in this form'}, so we use {l.pct}%, the average {l.of}. </>; })}Source: <a href={OWN.resale.url} rel="nofollow noopener">iSeeCars, {OWN.resale.year}</a>.</li>
+  <li><b>Insurance, maintenance and taxes:</b> the {names.length > 1 ? 'averages' : 'average'} for a {and(names)}, not for {cars.length > 1 ? 'these exact cars' : 'this exact car'}. {cars.some((c) => c.group === 'Minivans') && 'AAA has no minivan class, so we use the closest one. '}Your quote depends on your age, record and state, so type it in. Source: <a href={OWN.aaa.url} rel="nofollow noopener">AAA, {OWN.aaa.year}</a>.</li>
+  <li><b>Loan:</b> {OWN.loan.months} months on the MSRP plus destination. The starting rate is the average for new cars at banks in {OWN.loan.month}. Source: <a href={OWN.loan.url} rel="nofollow noopener">Federal Reserve</a>.</li>
+  <li><b>Fuel or charging:</b> your miles and the EPA combined rating.</li>
+</ul></details>
+<script>
+import { OWN_DEFAULTS, ownHtml, type OwnCar } from '../lib/own.ts';
+document.querySelectorAll<HTMLElement>('.owning').forEach((box) => {
+  const cars = JSON.parse(box.dataset.cars!) as OwnCar[], res = box.querySelector('.res')!;
+  const v = (k: string, or: number | null, min = 0) => { const e = box.querySelector<HTMLInputElement>(`[name=${k}]`); return e && e.value !== '' && +e.value >= min ? Math.min(+e.value, +e.max) : or; };
+  box.addEventListener('input', () => { const D = OWN_DEFAULTS; res.innerHTML = ownHtml(cars, { miles: v('miles', D.miles, 1)!, gas: v('gas', D.gas, .01)!, kwh: v('kwh', D.kwh, .01)!, down: v('down', D.down)!, rate: v('rate', D.rate)!, insurance: cars.map((_, i) => v(`ins${i}`, null)) }); });
+});
+</script>

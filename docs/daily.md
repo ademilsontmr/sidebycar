@@ -4,6 +4,8 @@ Five publications a day, one per hour in New York time: a new car at 6, a new ca
 
 - Control panel: `monitor/`, a Worker at sidebycar-monitor.siteinstabz.workers.dev. It reads `/status.json`, which the build writes. Publish it with `npx wrangler deploy` inside `monitor/`. The hours are also in `scripts/daily.mjs`, `monitor/src/core.js` and in `src/schedule.js` of the general panel (painel-geral).
 - The two cars at the top of the home page change on each visit. The lists behind them are in `src/data/popular.json`, and the GitHub Action "Popular cars" (`scripts/popular.mjs`) brings them up to date every Monday: sales from CarWhere, and what people in the US look up on Wikipedia, because Google publishes no list by model. A car without a page is skipped until it has one. The daily writer does not touch them.
+- Recalls are in `src/data/recalls.json`. The GitHub Action "Recalls" (`scripts/recalls.mjs`) reads NHTSA's public file every Monday. A car added in between shows its recalls after the next Monday. The daily writer does not touch them.
+- The cost to own for five years is in `src/lib/own.ts`, with its figures in `src/data/owning.json`: AAA (new report every September), iSeeCars (every spring) and the Federal Reserve's loan rate. The questions of a comparison come from `src/lib/faq.ts`, written from the numbers of its two cars. Both update by themselves when a car's numbers change, so the daily writer adds nothing there.
 - To stop: pause the task at claude.ai/code/routines. To undo a publication: `git revert` its commit.
 - IndexNow gets every new and changed page by itself.
 

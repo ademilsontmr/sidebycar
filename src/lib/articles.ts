@@ -8,6 +8,11 @@ export const list = async (k: Kind): Promise<Article[]> => ([...(await getCollec
 export const face = (a: Article) => { const c = byId(a.data.cars[0]); return a.data.photo ? { ...c, photo: a.data.photo.url, photoBox: a.data.photo.box } : c; };
 export const path = (a: Article) => `/${a.collection}/${a.id}/`;
 export const day = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+/** A page that is not News or Guides shows at most six articles, three on a phone, in full rows of three when there are enough. */
+export const some = <T>(l: T[], max = 6) => l.slice(0, l.length < 3 ? l.length : Math.min(max, l.length - (l.length % 3)));
+/** On a phone, a block of news takes two of the three places and "News and guides" the rest. */
+export const PHONE_NEWS = 2;
+export const phoneRest = (news: number) => 3 - Math.min(news, PHONE_NEWS);
 export const PER_PAGE = 9;
 export const pages = (total: number) => Math.max(1, Math.ceil(total / PER_PAGE));
 export const pagePath = (k: Kind, n: number) => (n === 1 ? `/${k}/` : `/${k}/page/${n}/`);

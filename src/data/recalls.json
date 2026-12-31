@@ -1,0 +1,933 @@
+{
+ "checked": "2026-12-31",
+ "cars": {
+  "honda-cr-v": [],
+  "toyota-rav4": [
+   {
+    "id": "26V571000",
+    "date": "2026-09-02",
+    "what": "Incorrect load carrying capacity on label",
+    "risk": "A vehicle with an incorrect maximum capacity weight value may be overloaded, increasing the risk of a crash."
+   }
+  ],
+  "mazda-cx-5": [],
+  "subaru-forester": [
+   {
+    "id": "26V685000",
+    "date": "2026-10-19",
+    "what": "Loss of vehicle control",
+    "risk": "A ball joint that separates from the lower control arm can cause a loss of vehicle control, increasing the risk of a crash.",
+    "stop": true
+   },
+   {
+    "id": "26V436000",
+    "date": "2026-07-07",
+    "what": "Incorrect weight rating on label",
+    "risk": "An incorrect GAWR label may lead to an overloaded vehicle, increasing the risk of a crash."
+   },
+   {
+    "id": "26V346000",
+    "date": "2026-05-28",
+    "what": "Moonroof glass may detach",
+    "risk": "A detached glass panel may become a road hazard, increasing the risk of a crash."
+   },
+   {
+    "id": "25V889000",
+    "date": "2025-12-18",
+    "what": "Rear hatch support bracket may fail",
+    "risk": "A rear hatch support bracket that detaches can allow the rear hatch to fall unexpectedly during use and increase the risk of injury."
+   }
+  ],
+  "hyundai-tucson": [
+   {
+    "id": "26V400000",
+    "date": "2026-06-24",
+    "what": "Instrument panel display failure",
+    "risk": "An instrument panel display that fails to show critical safety information, such as the speedometer or warning lights, increases the risk of a crash."
+   },
+   {
+    "id": "26V316000",
+    "date": "2026-05-19",
+    "what": "Forward collision avoidance system may activate brakes unexpectedly",
+    "risk": "Unexpected braking increases the risk of a crash."
+   },
+   {
+    "id": "26V254000",
+    "date": "2026-04-21",
+    "what": "Misassembled air bag sensors",
+    "risk": "Air bags that do not deploy as intended increase the risk of injury in a crash."
+   },
+   {
+    "id": "26V047000",
+    "date": "2026-01-27",
+    "what": "Instrument panel display failure",
+    "risk": "An instrument panel display that fails to show critical safety information, such as the speedometer or warning lights, increases the risk of a crash."
+   },
+   {
+    "id": "25V549000",
+    "date": "2025-08-26",
+    "what": "Loss of drive power from loose engine bolts",
+    "risk": "A loss of drive power increases the risk of a crash. An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire."
+   }
+  ],
+  "kia-sportage": [
+   {
+    "id": "26V046000",
+    "date": "2026-01-27",
+    "what": "Instrument panel display failure",
+    "risk": "An instrument panel display that fails to show critical safety information, such as the speedometer, tire pressure, or warning lights, increases the risk of a crash."
+   }
+  ],
+  "nissan-rogue": [
+   {
+    "id": "26V823000",
+    "date": "2026-12-16",
+    "what": "Driver air bag may deploy improperly",
+    "risk": "An improper driver-side air bag deployment can increase the risk of injury in a crash."
+   },
+   {
+    "id": "26V419000",
+    "date": "2026-06-30",
+    "what": "Instrument panel may fail to display selected gear",
+    "risk": "A missing gear selection indicator may lead to unintended vehicle movement or a vehicle rollaway, increasing the risk of a crash."
+   },
+   {
+    "id": "25V912000",
+    "date": "2025-12-23",
+    "what": "Incorrect spare tire installed",
+    "risk": "Incorrect spare tire pressure information on the placard may lead to incorrect inflation of the spare tire, increasing the risk of a crash."
+   }
+  ],
+  "chevrolet-equinox": [
+   {
+    "id": "26V114000",
+    "date": "2026-02-26",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   }
+  ],
+  "subaru-crosstrek": [
+   {
+    "id": "26V685000",
+    "date": "2026-10-19",
+    "what": "Loss of vehicle control",
+    "risk": "A ball joint that separates from the lower control arm can cause a loss of vehicle control, increasing the risk of a crash.",
+    "stop": true
+   }
+  ],
+  "honda-hr-v": [],
+  "toyota-corolla-cross": [],
+  "hyundai-kona": [
+   {
+    "id": "26V452000",
+    "date": "2026-07-14",
+    "what": "Seat belt buckle may fail",
+    "risk": "A seat belt buckle that fails to properly restrain an occupant in a crash increases the risk of injury."
+   },
+   {
+    "id": "26V069000",
+    "date": "2026-02-06",
+    "what": "Loss of steering control from cracked steering knuckle assembly",
+    "risk": "A loss of vehicle steering control increases the risk of a crash."
+   },
+   {
+    "id": "26V047000",
+    "date": "2026-01-27",
+    "what": "Instrument panel display failure",
+    "risk": "An instrument panel display that fails to show critical safety information, such as the speedometer or warning lights, increases the risk of a crash."
+   }
+  ],
+  "kia-seltos": [],
+  "chevrolet-trax": [],
+  "subaru-outback": [],
+  "toyota-4runner": [
+   {
+    "id": "26V571000",
+    "date": "2026-09-02",
+    "what": "Incorrect load carrying capacity on label",
+    "risk": "A vehicle with an incorrect maximum capacity weight value may be overloaded, increasing the risk of a crash."
+   },
+   {
+    "id": "26V282000",
+    "date": "2026-05-04",
+    "what": "Incorrect load carrying capacity on label",
+    "risk": "An incorrect load carrying capacity label may lead to improper loading of the vehicle, increasing the risk of a crash."
+   }
+  ],
+  "jeep-grand-cherokee": [
+   {
+    "id": "26V559000",
+    "date": "2026-09-01",
+    "what": "Tire pressure monitor system may fail",
+    "risk": "A TPMS warning light that fails to notify the driver of low tire pressure increases the risk of a crash."
+   },
+   {
+    "id": "26V529000",
+    "date": "2026-08-13",
+    "what": "Windshield wipers may fail",
+    "risk": "Windshield wiper failure can reduce visibility, increasing the risk of a crash."
+   },
+   {
+    "id": "26V531000",
+    "date": "2026-08-13",
+    "what": "Rearview camera image may fail to display",
+    "risk": "A rearview camera image that fails to display reduces the driver's view behind the vehicle, increasing the risk of a crash."
+   },
+   {
+    "id": "26V328000",
+    "date": "2026-05-21",
+    "what": "Side air bags may not deploy properly",
+    "risk": "Delayed air bag deployment during a crash increases the risk of injury."
+   },
+   {
+    "id": "25V741000",
+    "date": "2025-10-30",
+    "what": "High voltage battery may fail and cause fire",
+    "risk": "A vehicle fire can increase the risk of injury."
+   },
+   {
+    "id": "25V576000",
+    "date": "2025-09-04",
+    "what": "Loss of drive power",
+    "risk": "A loss of drive power increases the risk of a crash."
+   }
+  ],
+  "jeep-wrangler": [
+   {
+    "id": "26V531000",
+    "date": "2026-08-13",
+    "what": "Rearview camera image may fail to display",
+    "risk": "A rearview camera image that fails to display reduces the driver's view behind the vehicle, increasing the risk of a crash."
+   },
+   {
+    "id": "26V456000",
+    "date": "2026-07-16",
+    "what": "Steel wheels may crack and separate",
+    "risk": "Loss of vehicle control increases the risk of a crash."
+   },
+   {
+    "id": "26V224000",
+    "date": "2026-04-09",
+    "what": "Insufficient welds on child seat tethers",
+    "risk": "A child that is not properly restrained during a crash can have an increased risk of injury."
+   }
+  ],
+  "ford-bronco": [
+   {
+    "id": "26V725000",
+    "date": "2026-11-02",
+    "what": "Windshield wipers may detach",
+    "risk": "A loss of driver-side wiper function can reduce driver visibility in certain weather conditions, increasing the risk of a crash."
+   },
+   {
+    "id": "26V580000",
+    "date": "2026-09-09",
+    "what": "Bracket may tear side curtain air bag",
+    "risk": "A torn air bag may fail to properly restrain an occupant during a crash, increasing the risk of injury."
+   },
+   {
+    "id": "26V548000",
+    "date": "2026-08-25",
+    "what": "Improperly manufactured pistons may fail",
+    "risk": "An unexpected loss of drive power increases the risk of a crash."
+   },
+   {
+    "id": "26V468000",
+    "date": "2026-07-20",
+    "what": "Engine compartment fire",
+    "risk": "A short circuit in the engine compartment can create heat or spark, increasing the risk of a fire."
+   },
+   {
+    "id": "26V403000",
+    "date": "2026-06-24",
+    "what": "Fender flare may detach",
+    "risk": "A detached fender flare can become a road hazard and increase the risk of a crash."
+   },
+   {
+    "id": "26V343000",
+    "date": "2026-05-27",
+    "what": "Loss of drive power from engine failure",
+    "risk": "A sudden loss of drive power can increase the risk of a crash."
+   },
+   {
+    "id": "26V335000",
+    "date": "2026-05-26",
+    "what": "Incorrect tire and weight capacity information",
+    "risk": "The incorrect tire size, tire pressures, and GAWR listed on the labels can allow the vehicle to be overloaded or have improperly inflated tires, increasing the risk of a crash."
+   },
+   {
+    "id": "26V268000",
+    "date": "2026-04-28",
+    "what": "Loose bolt in front seat frame",
+    "risk": "A seat with a dislodged bolt may not properly restrain an occupant in a crash, increasing the risk of injury."
+   },
+   {
+    "id": "26V124000",
+    "date": "2026-03-03",
+    "what": "Rearview camera image may not display",
+    "risk": "A rearview camera that fails to display an image can reduce the driver’s view behind the vehicle, increasing the risk of a crash."
+   },
+   {
+    "id": "25V788000",
+    "date": "2025-11-14",
+    "what": "Instrument panel display failure",
+    "risk": "An instrument panel display that does not show critical information, such as warning lights or vehicle speed, increases the risk of a crash."
+   }
+  ],
+  "toyota-highlander": [],
+  "honda-pilot": [
+   {
+    "id": "26V424000",
+    "date": "2026-07-01",
+    "what": "Improperly tightened rear subframe bolts",
+    "risk": "Loose rear subframe bolts can lead to a loss of vehicle stability or rear subframe detachment, increasing the risk of a crash or injury."
+   }
+  ],
+  "toyota-grand-highlander": [
+   {
+    "id": "26V598000",
+    "date": "2026-09-17",
+    "what": "Loss of steering control from cracked steering knuckle",
+    "risk": "A loss of vehicle steering control increases the risk of a crash."
+   },
+   {
+    "id": "26V437000",
+    "date": "2026-07-08",
+    "what": "Rear axle carrier may break",
+    "risk": "A broken rear axle carrier can cause a sudden loss of vehicle stability and control, increasing the risk of a crash."
+   },
+   {
+    "id": "25V744000",
+    "date": "2025-10-30",
+    "what": "Rearview camera image may not display",
+    "risk": "A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash."
+   }
+  ],
+  "kia-telluride": [
+   {
+    "id": "26V356000",
+    "date": "2026-06-02",
+    "what": "Driver seat belt strap may not extend",
+    "risk": "A seat belt strap that does not extend can fail to restrain an occupant in a crash, increasing the risk of injury."
+   },
+   {
+    "id": "26V135000",
+    "date": "2026-03-06",
+    "what": "Rear seat belt buckle may not latch",
+    "risk": "A seat belt buckle that is not latched properly can fail to restrain an occupant in a crash, increasing the risk of injury."
+   }
+  ],
+  "hyundai-palisade": [
+   {
+    "id": "26V825000",
+    "date": "2026-12-16",
+    "what": "Loss of vehicle control from control arm fracture",
+    "risk": "A loss of vehicle handling and control increases the risk of a crash."
+   },
+   {
+    "id": "26V169000",
+    "date": "2026-03-20",
+    "what": "Seat belt status indicator malfunction",
+    "risk": "A faulty seat belt status indicator may fail to alert occupants to an unfastened seat belt, increasing the risk of injury."
+   },
+   {
+    "id": "26V160000",
+    "date": "2026-03-17",
+    "what": "Power rear seats may trap a person",
+    "risk": "A person, especially a child, may become trapped by a rear powered seat, increasing the risk of injury or death."
+   },
+   {
+    "id": "26V047000",
+    "date": "2026-01-27",
+    "what": "Instrument panel display failure",
+    "risk": "An instrument panel display that fails to show critical safety information, such as the speedometer or warning lights, increases the risk of a crash."
+   }
+  ],
+  "hyundai-santa-fe": [
+   {
+    "id": "26V218000",
+    "date": "2026-04-06",
+    "what": "Seat belt anchors may detach",
+    "risk": "A detached seat belt anchor will not adequately restrain the seat occupant, increasing the risk of injury in a crash."
+   },
+   {
+    "id": "26V047000",
+    "date": "2026-01-27",
+    "what": "Instrument panel display failure",
+    "risk": "An instrument panel display that fails to show critical safety information, such as the speedometer or warning lights, increases the risk of a crash."
+   },
+   {
+    "id": "25V809000",
+    "date": "2025-11-21",
+    "what": "Side curtain air bags may not deploy properly",
+    "risk": "Side curtain air bags that do not deploy as intended increase the risk of injury in a crash."
+   },
+   {
+    "id": "25V549000",
+    "date": "2025-08-26",
+    "what": "Loss of drive power from loose engine bolts",
+    "risk": "A loss of drive power increases the risk of a crash. An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire."
+   }
+  ],
+  "kia-sorento": [
+   {
+    "id": "26V046000",
+    "date": "2026-01-27",
+    "what": "Instrument panel display failure",
+    "risk": "An instrument panel display that fails to show critical safety information, such as the speedometer, tire pressure, or warning lights, increases the risk of a crash."
+   },
+   {
+    "id": "25V745000",
+    "date": "2025-10-31",
+    "what": "Incorrect spare tire",
+    "risk": "Anti-lock braking or traction control systems that do not function properly can increase the risk of a crash."
+   }
+  ],
+  "ford-explorer": [
+   {
+    "id": "26V774000",
+    "date": "2026-11-24",
+    "what": "Low beam headlight failure",
+    "risk": "An inoperative low beam may reduce the driver's visibility or make the vehicle less visible to other drivers, increasing the risk of a crash."
+   },
+   {
+    "id": "26V781000",
+    "date": "2026-11-24",
+    "what": "Connecting rod may break and cause engine failure",
+    "risk": "Engine oil leaking onto hot engine surfaces can increase the risk of an engine underhood fire. Additionally, a broken connecting rod can cause a loss of drive power, increasing the risk of a crash."
+   },
+   {
+    "id": "26V726000",
+    "date": "2026-11-02",
+    "what": "Map lights may remain illuminated",
+    "risk": "Overhead map lights that illuminate unintentionally and cannot be turned off may distract the driver or cause interior glare, increasing the risk of a crash."
+   },
+   {
+    "id": "26V581000",
+    "date": "2026-09-09",
+    "what": "Passenger air bag may deploy improperly",
+    "risk": "An air bag that does not deploy as intended increases the risk of injury in a crash."
+   },
+   {
+    "id": "26V548000",
+    "date": "2026-08-25",
+    "what": "Improperly manufactured pistons may fail",
+    "risk": "An unexpected loss of drive power increases the risk of a crash."
+   },
+   {
+    "id": "26V532000",
+    "date": "2026-08-13",
+    "what": "Engine rod bearing failure",
+    "risk": "Engine failure can result in a loss of drive power, increasing the risk of a crash.  In addition, bearing failure may cause a breach in the engine block, allowing oil to leak, increasing the risk of a fire."
+   },
+   {
+    "id": "26V470000",
+    "date": "2026-07-21",
+    "what": "Driver's seat may recline unexpectedly",
+    "risk": "Unexpected movement of the driver’s seat back may trap a second-row occupant, increasing the risk of injury."
+   },
+   {
+    "id": "26V451000",
+    "date": "2026-07-14",
+    "what": "Second-row seat may move unexpectedly",
+    "risk": "A seat that moves unexpectedly may not properly restrain an occupant during a crash, increasing the risk of injury."
+   },
+   {
+    "id": "26V343000",
+    "date": "2026-05-27",
+    "what": "Loss of drive power from engine failure",
+    "risk": "A sudden loss of drive power can increase the risk of a crash."
+   },
+   {
+    "id": "26V202000",
+    "date": "2026-03-31",
+    "what": "Inoperative defrosting and defogging system",
+    "risk": "An inoperative windshield defrosting and defogging system may decrease the driver's visibility, increasing the risk of a crash."
+   },
+   {
+    "id": "26V205000",
+    "date": "2026-03-31",
+    "what": "Incorrectly installed piston circlips",
+    "risk": "An unexpected loss of drive power increases the risk of a crash."
+   },
+   {
+    "id": "26V159000",
+    "date": "2026-03-17",
+    "what": "Improperly secured seat belt anchors",
+    "risk": "A loose seat belt buckle may not properly restrain an occupant during a crash, increasing the risk of injury."
+   },
+   {
+    "id": "26V121000",
+    "date": "2026-03-03",
+    "what": "Passenger side headlight malfunction",
+    "risk": "A headlight that turns incorrectly can result in increased glare to other road users, increasing the risk of a crash."
+   },
+   {
+    "id": "26V024000",
+    "date": "2026-01-21",
+    "what": "Inadequate windshield bonding",
+    "risk": "In the event of a crash, windshield detachment can increase the risk of injury."
+   },
+   {
+    "id": "25V828000",
+    "date": "2025-12-01",
+    "what": "Engine oil leak may cause fire",
+    "risk": "An oil leak in the presence of an ignition source such as hot engine or exhaust components increases the risk of a fire. In addition, the loss of oil can result in engine seizure and loss of motive power, increasing the risk of a crash."
+   },
+   {
+    "id": "25V730000",
+    "date": "2025-10-24",
+    "what": "Windshield air bubbles can obscure visibility",
+    "risk": "Reduced visibility while driving can increase the risk of a crash."
+   },
+   {
+    "id": "25V687000",
+    "date": "2025-10-10",
+    "what": "Trailer hitch assembly may detach",
+    "risk": "While towing a trailer, loose trailer hitch bolts can cause a loss of vehicle handling and control, or cause the trailer to detach. Either of these conditions can increase the risk of a crash."
+   }
+  ],
+  "volkswagen-atlas": [
+   {
+    "id": "26V473000",
+    "date": "2026-07-22",
+    "what": "Rearview camera image may not display",
+    "risk": "A rearview camera that fails to display an image can reduce the driver’s view behind the vehicle, increasing the risk of a crash."
+   },
+   {
+    "id": "25V835000",
+    "date": "2025-12-03",
+    "what": "Wheel may detach from vehicle",
+    "risk": "Incorrect wheel bolts can allow a wheel to detach from the vehicle, increasing the risk of a crash.",
+    "stop": true
+   }
+  ],
+  "honda-civic": [],
+  "toyota-corolla": [
+   {
+    "id": "26V110000",
+    "date": "2026-02-25",
+    "what": "Missing aim markings on headlight assembly",
+    "risk": "Incorrectly aimed headlights can reduce driver visibility or create a glare for oncoming traffic, increasing the risk of a crash."
+   }
+  ],
+  "toyota-camry": [
+   {
+    "id": "26V511000",
+    "date": "2026-08-06",
+    "what": "Blank instrument cluster display",
+    "risk": "An instrument cluster that fails to display critical safety information increases the risk of a crash or injury."
+   },
+   {
+    "id": "25V869000",
+    "date": "2025-12-16",
+    "what": "Inverter may lose connection and cause a loss of drive power",
+    "risk": "Incomplete contact can cause a loss of motive power, increasing the risk of a crash.  In addition, a loose bolt can cause an electrical short while the vehicle is powered on, increasing the risk of a fire."
+   },
+   {
+    "id": "25V744000",
+    "date": "2025-10-30",
+    "what": "Rearview camera image may not display",
+    "risk": "A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash."
+   }
+  ],
+  "honda-accord": [],
+  "hyundai-elantra": [
+   {
+    "id": "26V693000",
+    "date": "2026-10-21",
+    "what": "Wheel may detach",
+    "risk": "Wheel detachment can cause a loss of vehicle control or create a road hazard, increasing the risk of a crash or injury."
+   },
+   {
+    "id": "26V692000",
+    "date": "2026-10-20",
+    "what": "Loss of steering control from loose fasteners",
+    "risk": "A loss of vehicle steering control increases the risk of a crash."
+   },
+   {
+    "id": "26V254000",
+    "date": "2026-04-21",
+    "what": "Misassembled air bag sensors",
+    "risk": "Air bags that do not deploy as intended increase the risk of injury in a crash."
+   }
+  ],
+  "hyundai-sonata": [
+   {
+    "id": "26V047000",
+    "date": "2026-01-27",
+    "what": "Instrument panel display failure",
+    "risk": "An instrument panel display that fails to show critical safety information, such as the speedometer or warning lights, increases the risk of a crash."
+   }
+  ],
+  "kia-k4": [
+   {
+    "id": "26V135000",
+    "date": "2026-03-06",
+    "what": "Rear seat belt buckle may not latch",
+    "risk": "A seat belt buckle that is not latched properly can fail to restrain an occupant in a crash, increasing the risk of injury."
+   }
+  ],
+  "nissan-sentra": [
+   {
+    "id": "26V833000",
+    "date": "2026-12-17",
+    "what": "Rearview camera image may not display",
+    "risk": "A rearview image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash."
+   },
+   {
+    "id": "26V145000",
+    "date": "2026-03-13",
+    "what": "Insufficiently welded front seat frames",
+    "risk": "A loose seat may not restrain the occupant as intended, increasing the risk of injury during a crash."
+   }
+  ],
+  "mazda-mazda3": [],
+  "toyota-prius": [
+   {
+    "id": "26V049000",
+    "date": "2026-01-28",
+    "what": "Unlocked rear door may open unexpectedly",
+    "risk": "A door that unexpectedly opens while the vehicle is moving increases the risk of injury."
+   }
+  ],
+  "ford-f-150": [
+   {
+    "id": "26V689000",
+    "date": "2026-10-20",
+    "what": "Tailgate cable may fail",
+    "risk": "Tailgate cable failure may allow the tailgate to drop onto the rear bumper, increasing the risk of injury."
+   },
+   {
+    "id": "26V655000",
+    "date": "2026-10-06",
+    "what": "Front row seats improperly secured",
+    "risk": "An improperly secured seat may not adequately restrain the seat occupant, increasing the risk of injury during a crash."
+   },
+   {
+    "id": "26V653000",
+    "date": "2026-10-06",
+    "what": "Inaccurate speedometer and tachometer display",
+    "risk": "A speedometer that fails to display accurate vehicle speed can increase the risk of a crash."
+   },
+   {
+    "id": "26V576000",
+    "date": "2026-09-09",
+    "what": "Loss of drive power from incorrect rear axle tail bearing",
+    "risk": "Rear wheel lock-up can result in a loss of vehicle control. Driveshaft separation can result in a loss of drive power, or a vehicle rollaway if the vehicle is parked without the parking brake applied. Either of these situations can increase the risk of a crash or injury."
+   },
+   {
+    "id": "26V577000",
+    "date": "2026-09-09",
+    "what": "Loose rear suspension stabilizer rod",
+    "risk": "A misaligned stabilizer rod can cause a loss of vehicle handling and control, which can increase the risk of a crash."
+   },
+   {
+    "id": "26V578000",
+    "date": "2026-09-09",
+    "what": "Fuel tank may leak or detach",
+    "risk": "A detached tank can create a road hazard, increasing the risk of a crash. In addition, a fuel leak can cause an engine stall or increase the risk of a fire."
+   },
+   {
+    "id": "26V550000",
+    "date": "2026-08-25",
+    "what": "Improperly tightened vehicle joints",
+    "risk": "Improperly tightened vehicle joints may lead to a loss of vehicle control, electrical failure, or detached parts, increasing the risk of a crash or fire."
+   },
+   {
+    "id": "26V104000",
+    "date": "2026-02-20",
+    "what": "Trailer lighting and brakes may not function",
+    "risk": "Trailer lights or brakes that do not function can reduce the driver’s ability to control the trailer and decrease the trailers visibility to other road users, increasing the risk of a crash."
+   }
+  ],
+  "chevrolet-silverado-1500": [
+   {
+    "id": "26V289000",
+    "date": "2026-05-07",
+    "what": "Front and/or rear wheels may lock up",
+    "risk": "Front or rear wheel lockup increases the risk of a crash.",
+    "stop": true
+   },
+   {
+    "id": "26V114000",
+    "date": "2026-02-26",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   },
+   {
+    "id": "25V815000",
+    "date": "2025-11-25",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   }
+  ],
+  "ram-1500": [
+   {
+    "id": "26V622000",
+    "date": "2026-09-29",
+    "what": "Driver & front passenger side air bags may not deploy",
+    "risk": "A side air bag that does not deploy as intended increases the risk of injury in a crash."
+   },
+   {
+    "id": "26V623000",
+    "date": "2026-09-29",
+    "what": "Tire pressure monitor system may fail",
+    "risk": "A TPMS warning light that fails to notify the driver of low tire pressure increases the risk of a crash."
+   },
+   {
+    "id": "26V560000",
+    "date": "2026-09-01",
+    "what": "Rearview camera image may not display",
+    "risk": "A rearview image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash."
+   },
+   {
+    "id": "26V531000",
+    "date": "2026-08-13",
+    "what": "Rearview camera image may fail to display",
+    "risk": "A rearview camera image that fails to display reduces the driver's view behind the vehicle, increasing the risk of a crash."
+   },
+   {
+    "id": "26V495000",
+    "date": "2026-07-30",
+    "what": "Improperly installed seat belt buckle anchor",
+    "risk": "An improperly installed seat belt buckle anchor may fail to properly restrain occupants, increasing the risk of injury during a crash."
+   },
+   {
+    "id": "26V421000",
+    "date": "2026-07-01",
+    "what": "Parking & daytime running lights may fail",
+    "risk": "Parking lights and daytime running lights that fail to illuminate properly reduce the vehicle's visibility to other drivers, increasing the risk of a crash."
+   },
+   {
+    "id": "26V225000",
+    "date": "2026-04-09",
+    "what": "Instrument panel display failure",
+    "risk": "An instrument panel display that fails to show critical safety information, such as gear selection and warning lights, increases the risk of a crash."
+   },
+   {
+    "id": "26V059000",
+    "date": "2026-02-02",
+    "what": "Inoperative trailer lighting and trailer brake failure",
+    "risk": "Trailer brake lights and turn signals that do not illuminate reduce visibility to other drivers, increasing the risk of a crash. Additionally, trailer brakes that fail increase the risk of a crash."
+   },
+   {
+    "id": "25V826000",
+    "date": "2025-12-01",
+    "what": "Instrument panel display failure",
+    "risk": "An instrument panel display that does not show critical information, such as warning lights or gear selection, increases the risk of a crash."
+   }
+  ],
+  "toyota-tacoma": [],
+  "ford-ranger": [
+   {
+    "id": "26V605000",
+    "date": "2026-09-22",
+    "what": "Rearview camera image may not display",
+    "risk": "A rearview camera image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash."
+   },
+   {
+    "id": "26V548000",
+    "date": "2026-08-25",
+    "what": "Improperly manufactured pistons may fail",
+    "risk": "An unexpected loss of drive power increases the risk of a crash."
+   },
+   {
+    "id": "26V343000",
+    "date": "2026-05-27",
+    "what": "Loss of drive power from engine failure",
+    "risk": "A sudden loss of drive power can increase the risk of a crash."
+   },
+   {
+    "id": "26V335000",
+    "date": "2026-05-26",
+    "what": "Incorrect tire and weight capacity information",
+    "risk": "The incorrect tire size, tire pressures, and GAWR listed on the labels can allow the vehicle to be overloaded or have improperly inflated tires, increasing the risk of a crash."
+   },
+   {
+    "id": "26V268000",
+    "date": "2026-04-28",
+    "what": "Loose bolt in front seat frame",
+    "risk": "A seat with a dislodged bolt may not properly restrain an occupant in a crash, increasing the risk of injury."
+   },
+   {
+    "id": "26V238000",
+    "date": "2026-04-14",
+    "what": "Sun visor wiring may cause fire",
+    "risk": "Damaged wires can create an electrical short and cause a fire in the A-pillar area, increasing the risk of injury or a crash."
+   },
+   {
+    "id": "26V104000",
+    "date": "2026-02-20",
+    "what": "Trailer lighting and brakes may not function",
+    "risk": "Trailer lights or brakes that do not function can reduce the driver’s ability to control the trailer and decrease the trailers visibility to other road users, increasing the risk of a crash."
+   },
+   {
+    "id": "25V541000",
+    "date": "2025-08-22",
+    "what": "Air bag may tear",
+    "risk": "Air bags that deploy improperly during a crash increase the risk of injury."
+   }
+  ],
+  "ford-maverick": [
+   {
+    "id": "26V550000",
+    "date": "2026-08-25",
+    "what": "Improperly tightened vehicle joints",
+    "risk": "Improperly tightened vehicle joints may lead to a loss of vehicle control, electrical failure, or detached parts, increasing the risk of a crash or fire."
+   },
+   {
+    "id": "26V340000",
+    "date": "2026-05-27",
+    "what": "Loss of control from control arm separation",
+    "risk": "A detached control arm can cause a loss of vehicle control, increasing the risk of a crash.",
+    "stop": true
+   },
+   {
+    "id": "26V201000",
+    "date": "2026-03-31",
+    "what": "Front passenger air bag may not deploy",
+    "risk": "Failure to correctly detect a passenger may result in the air bag not deploying as intended, increasing the risk of injury during a crash."
+   },
+   {
+    "id": "26V157000",
+    "date": "2026-03-17",
+    "what": "Moonroof glass panel may detach",
+    "risk": "A detached glass panel may become a road hazard, increasing the risk of a crash."
+   },
+   {
+    "id": "26V104000",
+    "date": "2026-02-20",
+    "what": "Trailer lighting and brakes may not function",
+    "risk": "Trailer lights or brakes that do not function can reduce the driver’s ability to control the trailer and decrease the trailers visibility to other road users, increasing the risk of a crash."
+   },
+   {
+    "id": "25V884000",
+    "date": "2025-12-18",
+    "what": "Instrument panel cover may detach",
+    "risk": "An instrument panel cover separation can cause pieces of the cover to strike occupants, increasing the risk injury during a crash."
+   },
+   {
+    "id": "25V863000",
+    "date": "2025-12-12",
+    "what": "Vehicle rollaway risk",
+    "risk": "A loss of park function can allow the vehicle to rollaway, increasing the risk of a crash."
+   }
+  ],
+  "tesla-model-y": [
+   {
+    "id": "26V558000",
+    "date": "2026-09-01",
+    "what": "Front suspension lateral link may separate",
+    "risk": "A lateral link separation could shift the wheel alignment, causing a loss of vehicle control and increasing the risk of a crash."
+   },
+   {
+    "id": "26V445000",
+    "date": "2026-07-07",
+    "what": "Noncompliant vehicles incorrectly imported",
+    "risk": "A noncompliant vehicle may have reduced occupant protections, increasing the risk of injury during a crash."
+   },
+   {
+    "id": "26V315000",
+    "date": "2026-05-19",
+    "what": "Missing certification label",
+    "risk": "Missing weight information provided by the label may lead to unintentionally overloading the vehicle, increasing the risk of a crash."
+   },
+   {
+    "id": "25V690000",
+    "date": "2025-10-10",
+    "what": "Battery connection failure may cause loss of drive power",
+    "risk": "A loss of drive power can increase the risk of a crash."
+   },
+   {
+    "id": "25V658000",
+    "date": "2025-10-01",
+    "what": "Reverse lights may fail to illuminate",
+    "risk": "Reverse lights that fail to illuminate reduce visibility and may not alert pedestrians or other drivers that the vehicle is backing up, increasing the risk of a crash."
+   },
+   {
+    "id": "25V490000",
+    "date": "2025-07-28",
+    "what": "A loose ground wire may prevent horn from sounding",
+    "risk": "An inoperable horn may prevent the driver from alerting other drivers as needed, increasing the risk of a crash."
+   },
+   {
+    "id": "25V410000",
+    "date": "2025-06-18",
+    "what": "Seat assembly fasteners improperly tightened",
+    "risk": "The seat may not properly restrain the occupant, increasing the risk of injury during a crash."
+   },
+   {
+    "id": "25V359000",
+    "date": "2025-05-30",
+    "what": "Windshield wipers nozzles may be blocked",
+    "risk": "The inability to clean the windshield reduces the driver’s visibility and increases the risk of a crash."
+   }
+  ],
+  "tesla-model-3": [
+   {
+    "id": "25V410000",
+    "date": "2025-06-18",
+    "what": "Seat assembly fasteners improperly tightened",
+    "risk": "The seat may not properly restrain the occupant, increasing the risk of injury during a crash."
+   }
+  ],
+  "hyundai-ioniq-5": [
+   {
+    "id": "26V068000",
+    "date": "2026-02-06",
+    "what": "High voltage battery may catch fire",
+    "risk": "An electrical short in the high voltage battery system increases the risk of a fire."
+   },
+   {
+    "id": "26V047000",
+    "date": "2026-01-27",
+    "what": "Instrument panel display failure",
+    "risk": "An instrument panel display that fails to show critical safety information, such as the speedometer or warning lights, increases the risk of a crash."
+   }
+  ],
+  "chevrolet-equinox-ev": [
+   {
+    "id": "26V114000",
+    "date": "2026-02-26",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   },
+   {
+    "id": "25V878000",
+    "date": "2025-12-18",
+    "what": "Insufficient pedestrian warning sound",
+    "risk": "A vehicle that does not emit sufficient sound may fail to alert pedestrians of a moving vehicle, increasing the risk of a crash or injury."
+   },
+   {
+    "id": "25V704000",
+    "date": "2025-10-16",
+    "what": "Tire tread may detach",
+    "risk": "Tire tread detachment increases the risk of a crash."
+   }
+  ],
+  "toyota-sienna": [
+   {
+    "id": "26V690000",
+    "date": "2026-10-20",
+    "what": "Seat back may unlatch during crash",
+    "risk": "A seat back that is not secured may fail to properly protect an occupant during a crash, increasing the risk of injury."
+   }
+  ],
+  "honda-odyssey": [
+   {
+    "id": "26V332000",
+    "date": "2026-05-21",
+    "what": "Air bags may deploy unintentionally during a crash",
+    "risk": "Air bags that deploy unintentionally during a crash increase the risk of injury."
+   },
+   {
+    "id": "25V877000",
+    "date": "2025-12-17",
+    "what": "Wheelchair restraint retractor may not lock",
+    "risk": "An unsecured wheelchair can move during transit, increasing the risk of injury."
+   }
+  ],
+  "mazda-cx-50": []
+ }
+}

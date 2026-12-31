@@ -1,7 +1,7 @@
 ---
 // Three articles right above the footer: first the ones about these cars, then about their type, then the newest.
 import ArticleCard from './ArticleCard.astro';
-import { list, type Article } from '../lib/articles.ts';
+import { list, phoneRest, type Article } from '../lib/articles.ts';
 import { byId, typeOf } from '../lib/data.ts';
 import type { Car } from '../lib/specs.ts';
 const { cars, skip = [] } = Astro.props as { cars: Car[]; skip?: Article[] };
@@ -12,4 +12,4 @@ const [news, guides] = (await Promise.all([list('news'), list('guides')])).map((
 // Always at least one of each kind.
 const first = [guides[0], news[0]].filter((a) => !!a), reads = sort([...first, ...sort([...guides.slice(1), ...news.slice(1)]).slice(0, 3 - first.length)]);
 ---
-{reads.length > 0 && <aside class="more-reads sec tint" aria-label="News and guides"><div class="wrap"><div class="sec-h"><h2>News and guides</h2><span class="all wide"><a href="/news/">All news</a><a href="/guides/">All guides</a></span></div><div class="grid rail">{reads.map((a) => <ArticleCard a={a} />)}</div></div></aside>}
+{reads.length > 0 && <aside class="more-reads sec tint" aria-label="News and guides"><div class="wrap"><div class="sec-h"><h2>News and guides</h2><span class="all wide"><a href="/news/">All news</a><a href="/guides/">All guides</a></span></div><div class={`grid rail phone-${phoneRest(skip.length)}`}>{reads.map((a) => <ArticleCard a={a} />)}</div></div></aside>}

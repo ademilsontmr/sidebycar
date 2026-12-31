@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import CarGrid from './CarGrid.astro';
 import ArticleCard from './ArticleCard.astro';
-import { list as articles } from '../lib/articles.ts';
+import { list as articles, some } from '../lib/articles.ts';
 import PairCard from './PairCard.astro';
 import { byId, cars, pairs, type Type } from '../lib/data.ts';
 import { listSchema } from '../lib/schema.ts';
@@ -10,7 +10,7 @@ import { and, lead as leaders, name, usd, type Car } from '../lib/specs.ts';
 const { t } = Astro.props as { t: Type };
 const list = cars.filter((c) => t.groups.includes(c.group));
 const mine = pairs.filter((p) => t.groups.includes(byId(p.a).group));
-const reads = (await articles('guides')).filter((a) => a.data.types.includes(t.path));
+const reads = some((await articles('guides')).filter((a) => a.data.types.includes(t.path)));
 const truck = t.path === '/trucks/', ev = t.path === '/electric/';
 const say = t.name === 'SUVs' ? 'SUVs' : t.name.toLowerCase(), one = t.path === '/sedans/' ? 'car' : say.replace(/s$/i, '');
 const lead = (get: (c: Car) => number | null | undefined, low = false) => leaders(list, get, low);
@@ -32,7 +32,7 @@ const sorts = [['price', 'Lowest price'], ['mpg', ev ? 'Longest range' : 'Best m
   {t.groups.map((g) => <section id={anchor(g)} class="block" style={t.groups.length < 2 ? 'padding-top:.25rem' : 'padding-top:1.25rem'}><h2 class={t.groups.length > 1 ? undefined : 'sr'}>{g}</h2><CarGrid cars={list.filter((c) => c.group === g)} /></section>)}
   {mine.length > 0 && <section class="block" id="compared"><h2>{t.name} compared</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
   <section class="block"><h2>Quick answers</h2><div class="picks">{facts.map(([q, who, rest]) => <div class="card"><h3>{q}</h3><p>The {and(who.map(name))} {rest}</p></div>)}</div><p class="credit">Among the {list.length} {one === 'car' ? 'cars' : say} on this page, in the version we compare. <a href="/methodology/">Where the data comes from</a></p></section>
-  {reads.length > 0 && <section class="block"><h2>Guides for {say}</h2><div class="grid rail">{reads.map((a) => <ArticleCard a={a} />)}</div></section>}
+  {reads.length > 0 && <section class="block"><div class="sec-h"><h2>Guides for {say}</h2><a href="/guides/">All guides</a></div><div class="grid rail phone-3">{reads.map((a) => <ArticleCard a={a} />)}</div></section>}
   <p class="credit" style="margin-top:1.5rem">Photos: manufacturers. The version pictured can differ from the one compared.</p></div>
 </Base>
 <script>
