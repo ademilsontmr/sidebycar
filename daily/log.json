@@ -92,5 +92,26 @@
    "https://service.tesla.com/docs/Public/diy/modely/en_us/GUID-DD35EB95-B06A-4F72-8C40-EE98E95A8A8D.html",
    "https://www.law.cornell.edu/cfr/text/49/571.110"
   ]
+ },
+ {
+  "t": "2026-12-31T15:17:16.364Z",
+  "date": "2026-12-31",
+  "kind": "fix",
+  "path": "/cars/chevrolet-equinox/",
+  "title": "2026 Chevrolet Equinox",
+  "new": false,
+  "changed": false,
+  "facts": 18,
+  "what": [],
+  "open": [
+   "groundClearance"
+  ],
+  "sources": [
+   "https://www.capitalone.com/cars/overview/chevrolet/equinox/2026",
+   "https://www.cargurus.com/research/2026-Chevrolet-Equinox-c33930",
+   "https://www.capitalone.com/cars/learn/finding-the-right-car/2026-chevrolet-equinox-review/4097",
+   "https://autos.yahoo.com/new-vehicles-and-reviews/articles/2026-chevrolet-equinox-190709898.html",
+   "https://www.kbb.com/chevrolet/equinox/2026/lt-sport-utility-4d/"
+  ]
  }
 ]
