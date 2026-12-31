@@ -20,9 +20,15 @@ export const TYPES: Type[] = [
   { path: '/electric/', name: 'Electric cars', short: 'Electric', groups: ['Electric cars'], face: 'hyundai-ioniq-5', icon: 'ev', title: 'Compare Electric Cars: Range, Price and Space', intro: 'Range, efficiency and price of popular EVs, with the same numbers for each one.' },
   { path: '/minivans/', name: 'Minivans', short: 'Minivans', groups: ['Minivans'], face: 'honda-odyssey', icon: 'van', title: 'Compare Minivans: Prices, MPG and Cargo Space', intro: 'Room for the whole family, with very different priorities: cargo space or fuel economy.' },
 ];
-/** The brands that have a car here, the ones with most cars first. A brand gets its page, /ford/, with its first car. */
+/**
+ * US sales by brand, January to September 2026, best seller first (carpro.com, from the makers' reports; Tesla from Cox Automotive's estimate).
+ * Volkswagen, Audi, Porsche and Rivian are placed by their third quarter alone. Lucid is a guess: it sells few cars. A brand not listed goes last.
+ */
+const BY_SALES = ['Toyota', 'Ford', 'Chevrolet', 'Honda', 'Hyundai', 'Nissan', 'Kia', 'Subaru', 'GMC', 'Jeep', 'Tesla', 'Ram', 'Mazda', 'BMW', 'Lexus', 'Mercedes-Benz', 'Volkswagen', 'Buick', 'Cadillac', 'Audi', 'Acura', 'Chrysler', 'Volvo', 'Dodge', 'Lincoln', 'Mitsubishi', 'Land Rover', 'Genesis', 'Porsche', 'Infiniti', 'Rivian', 'Mini', 'Lucid', 'Alfa Romeo'];
+const place = (make: string) => BY_SALES.indexOf(make) + 1 || 99;
+/** The brands that have a car here, the best selling first. A brand gets its page, /ford/, with its first car. */
 export const makeSlug = (make: string) => make.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-export const MAKES = [...new Set(cars.map((c) => c.make))].map((make) => ({ make, path: `/${makeSlug(make)}/`, cars: cars.filter((c) => c.make === make).sort((a, b) => a.msrp! - b.msrp!) })).sort((a, b) => b.cars.length - a.cars.length || a.make.localeCompare(b.make));
+export const MAKES = [...new Set(cars.map((c) => c.make))].map((make) => ({ make, path: `/${makeSlug(make)}/`, cars: cars.filter((c) => c.make === make).sort((a, b) => a.msrp! - b.msrp!) })).sort((a, b) => place(a.make) - place(b.make) || a.make.localeCompare(b.make));
 export type Make = (typeof MAKES)[number];
 export const typeOf = (c: Car) => TYPES.find((t) => t.groups.includes(c.group))!;
 

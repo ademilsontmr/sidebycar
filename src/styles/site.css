@@ -35,7 +35,7 @@ p{margin:0 0 1rem;max-width:68ch}
 .ic{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 /* sections */
 .sec{padding:2.75rem 0}.sec.tint{background:var(--wash);border-block:1px solid var(--line)}
-.sec-h{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:1.25rem}.sec-h a{font-weight:600;text-decoration:none;white-space:nowrap}.sec-h a:hover{text-decoration:underline}.sec-h .all{display:flex;gap:1.25rem}.more-reads{margin-top:2.75rem}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-bottom:1.25rem}.sec-h a{font-weight:600;text-decoration:none;white-space:nowrap}.sec-h a:hover{text-decoration:underline}.sec-h .all{display:flex;gap:1.25rem}.more-reads{margin-top:2.75rem}
 .lead{font-size:1.1rem;margin:.9rem 0 0}
 .crumbs{font-size:.88rem;padding:1.1rem 0 0}.crumbs a{color:var(--text)}
 .btn{font:650 1rem var(--head);background:var(--red);color:#fff;border:0;border-radius:10px;min-height:3.25rem;padding:.8rem 1.75rem;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:background .15s}.btn:hover{background:#b51d32}.btn.blue{background:var(--blue)}.btn.blue:hover{background:var(--blue-d)}
@@ -126,7 +126,7 @@ footer h2{font:650 .95rem var(--head);letter-spacing:0;margin-bottom:.4rem}foote
 .mail{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.2rem;border:2px solid var(--navy);border-radius:18px;padding:1.2rem 1.4rem}.mail span{flex-basis:100%}.mail a{flex:auto;font:700 clamp(1.05rem,4.7vw,1.5rem)/1.3 var(--head);overflow-wrap:anywhere}@media(max-width:47.99rem){.mail .btn{width:100%;margin-top:.6rem}}
 .topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:.8rem;list-style:none;margin:1rem 0;padding:0}.topics .card{height:100%}.topics b{display:block;font:650 1.06rem var(--head);color:var(--ink);margin-bottom:.25rem}.prose ol li{margin:.3rem 0}
 /* legal pages */
-.legal{display:flex;flex-wrap:wrap;gap:0 1.5rem}.legal a{display:inline-flex;align-items:center;min-height:2.75rem;color:var(--text);text-decoration:none}.legal a:hover{color:var(--blue);text-decoration:underline}
+.legal{display:flex;flex-wrap:wrap;gap:0 1.5rem}.legal a{display:inline-flex;align-items:center;min-height:2.75rem;color:var(--text);text-decoration:none}.sec-h:has(.arrows){align-items:end}@media(max-width:47.99rem){.legal{flex-wrap:nowrap;justify-content:space-between;gap:.5rem}.legal a{font-size:min(.86rem,3.35vw);white-space:nowrap}}.legal a:hover{color:var(--blue);text-decoration:underline}
 .tiles.four{margin-top:0}.prose ul li{margin:.4rem 0;max-width:68ch}.topics li{max-width:none!important;margin:0!important}
 @media(min-width:48rem){.tiles.four{grid-template-columns:repeat(4,1fr)}}
 .tiles.four div{display:flex;flex-direction:column;justify-content:space-between;gap:.25rem}
@@ -208,7 +208,7 @@ main:has(>.sec.tint:last-child)+footer{margin-top:0;border-top:0}@media(min-widt
 @media(max-width:47.99rem){.versus .swap{font-size:.84rem;padding-left:.6rem;padding-right:1.7rem!important;background-position:right .35rem center!important}.recalls summary{flex-wrap:wrap;row-gap:.1rem}.recalls summary span{flex:1 0 calc(100% - 3rem)}.recalls summary small{order:3;flex-basis:100%}.owning .bar{grid-template-columns:5rem 1fr auto}}
 
 /* articles: at most three on a phone */
-@media(max-width:47.99rem){.phone-1>:nth-child(n+2),.phone-2>:nth-child(n+3),.phone-3>:nth-child(n+4){display:none!important}.sec-h:has(span.wide){flex-wrap:wrap;gap:.25rem 1rem}.sec-h span.wide{display:flex}.sec-h span.wide a{padding:.4rem 0}}
+@media(max-width:47.99rem){.phone-1>:nth-child(n+2),.phone-2>:nth-child(n+3),.phone-3>:nth-child(n+4){display:none!important}.sec-h:has(span.wide){gap:.75rem}.sec-h:has(span.wide) h2{font-size:min(1.35rem,5.4vw);white-space:nowrap}.sec-h span.wide{display:flex;gap:.9rem;font-size:min(.95rem,3.9vw)}.sec-h span.wide a{padding:.4rem 0}}
 
 /* the note under the home rankings: one quiet line, shorter on a phone */
 .credit.rank-note{max-width:none;margin-top:.75rem;font-size:.75rem;color:#66728a;white-space:nowrap}.rank-note .brief{display:none}@media(max-width:47.99rem){.rank-note .full{display:none}.rank-note .brief{display:inline}}
