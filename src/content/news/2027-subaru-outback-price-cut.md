@@ -38,6 +38,6 @@ The Premium adds a power driver's seat with 10 adjustments, StarTex synthetic up
 
 ## Should you wait for a 2027?
 
-If you want the cheapest Outback, the 2027 is the one to ask about. If you want a Premium, the two years are priced almost the same, so a discount on a leftover 2026 could be the better deal.
+The cheapest Outback is a 2027. For the Premium, the two years are priced almost the same, so a dealer discount on a leftover 2026 would make it the cheaper of the two.
 
 See the specs of the [2026 Outback Premium](/cars/subaru-outback/), or [compare it with the RAV4](/compare/?cars=subaru-outback,toyota-rav4).

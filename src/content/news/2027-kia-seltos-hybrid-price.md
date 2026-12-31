@@ -34,7 +34,7 @@ The hybrid pairs a 1.6-liter gas engine with an electric motor and a six-speed a
 
 The all-wheel-drive version has no shaft running to the back. A second electric motor turns the rear wheels, which brings the total to 175 hp. Motor1 reports 40 mpg combined for that version.
 
-## Is the hybrid worth it over the gas Seltos?
+## The price gap with the gas Seltos
 
 The gas 2027 Seltos starts at $24,990, so the cheapest hybrid costs $3,400 more. They are different trims, though. The gas version of the same S trim starts at $26,390, which makes the gap $2,000.
 

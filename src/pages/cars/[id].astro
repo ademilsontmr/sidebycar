@@ -1,4 +1,5 @@
 ---
+import { getEntry, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Share from '../../components/Share.astro';
 import PickCar from '../../components/PickCar.astro';
@@ -18,6 +19,7 @@ import { mpgUnit, name, usd, type Car } from '../../lib/specs.ts';
 import { carSchema } from '../../lib/schema.ts';
 export const getStaticPaths = () => cars.map((c) => ({ params: { id: c.id }, props: { c } }));
 const { c } = Astro.props;
+const text = await getEntry('about', c.id), About = text && (await render(text)).Content;
 const t = typeOf(c);
 const mine = pairs.filter((p) => p.a === c.id || p.b === c.id);
 const rivals = cars.filter((x) => x.group === c.group && x.id !== c.id && !mine.some((p) => p.a === x.id || p.b === x.id)).slice(0, 8);
@@ -41,6 +43,7 @@ const labels: Record<string, string> = { price: 'Price', specs: 'Specs', mpg: 'F
   {c.notes.length > 0 && <section class="block"><div class="short"><h2>Worth knowing</h2><ul>{c.notes.map((n) => <li>{n}</li>)}</ul></div></section>}
   <section class="block"><h2>Specs</h2><Table cars={[c]} /></section>
   {owning(c, { ...OWN_DEFAULTS, insurance: [null] }) && <section class="block" id="cost"><h2>What the {c.model} costs to own for five years</h2><p>An estimate you can change to match your driving, your insurance quote and your loan.</p><Own cars={[c]} /></section>}
+  {text && About && <section class="block about" id="about"><h2>{text.data.title}</h2><About /></section>}
   {mine.length > 0 && <section class="block"><h2>{c.model} against its rivals</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
   {versusCards.length > 0 && <section class="block"><h2>Compare the {c.model} with</h2><div class="grid rail">{versusCards.map((r) => <PairCard two={[c, r]} />)}</div></section>}
   {family.length > 0 ? <section class="block"><div class="sec-h"><h2>More {c.make} models</h2><a href={`/${makeSlug(c.make)}/`}>All {c.make} models</a></div><div class="cars same-make">{family.map((x) => <CarCard c={x} />)}</div></section> : <p class="all-make"><a href={`/${makeSlug(c.make)}/`}>All {c.make} models</a></p>}
