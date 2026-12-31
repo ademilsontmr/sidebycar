@@ -1588,7 +1588,7 @@
   "date": "2026-12-31"
  },
  "/electric/": {
-  "hash": "35ac1aeb80c7",
+  "hash": "c19b4da6948c",
   "date": "2026-12-31"
  },
  "/ford/": {
@@ -1620,11 +1620,15 @@
   "date": "2026-12-31"
  },
  "/guides/": {
-  "hash": "d28a0bb17623",
+  "hash": "7352dcf39bc3",
   "date": "2026-12-31"
  },
  "/guides/make-ev-battery-last-longer/": {
   "hash": "920386beeb01",
+  "date": "2026-12-31"
+ },
+ "/guides/tire-pressure-in-winter-how-much-it-drops/": {
+  "hash": "b7aea9569198",
   "date": "2026-12-31"
  },
  "/guides/what-a-new-car-really-costs/": {
@@ -1768,7 +1772,7 @@
   "date": "2026-12-31"
  },
  "/trucks/": {
-  "hash": "19bca0c9c6b0",
+  "hash": "ccb05cd2344f",
   "date": "2026-12-31"
  },
  "/volkswagen/": {

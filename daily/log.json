@@ -73,5 +73,24 @@
    "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=tundra&modelYear=2023",
    "https://www.law.cornell.edu/uscode/text/49/30120"
   ]
+ },
+ {
+  "t": "2026-12-31T14:14:09.136Z",
+  "date": "2026-12-31",
+  "kind": "guide",
+  "path": "/guides/tire-pressure-in-winter-how-much-it-drops/",
+  "title": "Tire Pressure in Winter: Why It Drops and What to Do",
+  "new": true,
+  "changed": true,
+  "facts": 25,
+  "what": [],
+  "sources": [
+   "https://cluballiance.aaa.com/the-extra-mile/advice/car/how-temperature-changes-affect-your-tire-pressure",
+   "https://www.ustires.org/sites/default/files/2024-08/Tire%20Care%20and%20Safety%20Guide.pdf",
+   "https://www.law.cornell.edu/cfr/text/49/571.138",
+   "https://afdc.energy.gov/uploads/publication/gas-saving_tips.pdf",
+   "https://service.tesla.com/docs/Public/diy/modely/en_us/GUID-DD35EB95-B06A-4F72-8C40-EE98E95A8A8D.html",
+   "https://www.law.cornell.edu/cfr/text/49/571.110"
+  ]
  }
 ]
