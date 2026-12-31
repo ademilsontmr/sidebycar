@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import CarGrid from '../components/CarGrid.astro';
 import MakeLogo from '../components/MakeLogo.astro';
+import Share from '../components/Share.astro';
 import PairCard from '../components/PairCard.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import { list as articles } from '../lib/articles.ts';
@@ -27,6 +28,7 @@ const facts = ([
 ---
 <Base title={`${make} Models: Prices, ${ev ? 'Range' : 'MPG'} and Specs`} description={`${intro} See photos, specs and rivals.`} image={low.photo} page={{ '@type': 'CollectionPage', mainEntity: listSchema(`${make} models`, cars.map((c) => [name(c), `/cars/${c.id}/`])) }} crumbs={[['All cars', '/cars/'], [make, m.path]]}>
   <div class="wrap"><div class="make-top"><MakeLogo make={make} /><div><h1>{make} models</h1><p class="lead" set:html={unbroken(intro)} /></div></div>
+  <Share title={`${make} models: prices and specs`} />
   <section class="block" style="padding-top:1.25rem"><h2 class="sr">{make} models by price</h2><CarGrid cars={cars} /></section>
   {mine.length > 0 && <section class="block"><h2>{make} against its rivals</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
   {facts.length > 0 && <section class="block"><h2>Quick answers</h2><div class="picks">{facts.map(([q, l, rest]) => <div class="card"><h3>{q}</h3><p>The {and(l.who.map(name))} {rest}</p></div>)}</div><p class="credit">Among the {cars.length} {make} models on this page, in the version we compare. <a href="/methodology/">Where the data comes from</a></p></section>}
