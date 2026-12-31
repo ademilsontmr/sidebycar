@@ -100,7 +100,7 @@ function original(name, text, others, texts, bad) {
 async function checkCar(d, S, bad, old) {
   const c = d.car, { proven, texts } = await prove(d.proof, bad), loose = new Set(old ? d.unconfirmed ?? [] : []);
   for (const k of Object.keys(c)) if (!KEYS.has(k)) bad.push(`car: unknown field ${k}`);
-  for (const k of REQUIRED) if (c[k] == null && !(old && old[k] == null)) bad.push(`car: no ${k}`);
+  for (const k of REQUIRED) if (c[k] == null && !(k === 'legroomRear' && c.seats === 2) && !(old && old[k] == null)) bad.push(`car: no ${k}`);
   if (!old) {
     if (S.cars.some((x) => x.id === c.id || (x.make === c.make && x.model === c.model))) bad.push(`car: ${c.id} is already on the site`);
     if (c.id !== `${c.make} ${c.model}`.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')) bad.push('car: the id must be make-model');

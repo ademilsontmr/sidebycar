@@ -52,7 +52,7 @@ export const SECTIONS: { id: string; title: string; rows: Row[] }[] = [
     { key: 'cargoMax', label: 'Cargo, seats folded', get: (c) => c.cargoMax, show: unit('cu ft', 1), better: 'high' },
     { key: 'bedLength', label: 'Bed length', get: (c) => c.bedLength ?? null, show: unit('in', 1), better: 'high' },
     { key: 'maxPayload', label: 'Maximum payload (model line)', get: (c) => c.maxPayload ?? null, show: unit('lb'), better: 'high' },
-    { key: 'legroomRear', label: 'Second-row legroom', get: (c) => c.legroomRear, show: unit('in', 1), better: 'high' },
+    { key: 'legroomRear', label: 'Second-row legroom', get: (c) => c.legroomRear ?? (c.seats === 2 ? 'No second row' : null), show: unit('in', 1), better: 'high' },
   ] },
   { id: 'dimensions', title: 'Dimensions', rows: [
     { key: 'length', label: 'Length', get: (c) => c.length, show: unit('in', 1) },
