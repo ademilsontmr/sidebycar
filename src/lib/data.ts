@@ -4,6 +4,7 @@ import { name, type Car } from './specs.ts';
 export const cars = raw as unknown as Car[];
 export const byId = (id: string) => { const c = cars.find((x) => x.id === id); if (!c) throw new Error(`Unknown car: ${id}`); return c; };
 export interface Pair { a: string; b: string; summary: string; pickA: string[]; pickB: string[]; text: [string, string][]; }
+// Kept in order of US sales in 2025, both cars added (goodcarbadcar.net). Pages show the first ones first.
 export const pairs = pairsRaw as unknown as Pair[];
 export const slug = (p: Pair) => `${p.a}-vs-${p.b}`;
 /** "2026 A vs B", or no year when the two model years differ. */

@@ -60,6 +60,9 @@ select,input[type=number]{width:100%;font:inherit;font-size:1rem;color:var(--ink
 @media(max-width:47.99rem){.types a:last-child:nth-child(odd){grid-column:1/-1}.types a:last-child:nth-child(odd) .ph{max-width:50%;margin:auto}}@media(min-width:48rem){.types{grid-template-columns:repeat(5,1fr)}}
 /* cards */
 .grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,20rem),1fr))}
+.few>:nth-child(n+3){display:none}.more{font:600 1rem var(--head);display:flex;align-items:center;justify-content:center;width:100%;min-height:3rem;margin-top:1rem;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--blue-d);cursor:pointer}.more:hover{border-color:var(--blue);background:var(--soft)}
+@media(min-width:64rem){.few>:nth-child(3){display:block}.more{width:auto;padding:0 1.5rem}.more.small{display:none}}
+@media(scripting:none){.few>:nth-child(n){display:block}.grid+.more{display:none}}
 .card{display:block;background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:1rem;color:var(--text);text-decoration:none;transition:box-shadow .15s,border-color .15s}
 a.card:hover{box-shadow:var(--lift);border-color:#b9cbe6}a.card:hover h3{color:var(--blue-d)}
 .pair .vs{width:2rem;height:2rem;font-size:.7rem}.pair .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.1rem;position:relative;margin-bottom:.9rem}.pair p{margin:.4rem 0 0;font-size:.94rem;line-height:1.5}
