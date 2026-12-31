@@ -3,12 +3,16 @@ import Base from '../../layouts/Base.astro';
 import Share from '../../components/Share.astro';
 import PairCard from '../../components/PairCard.astro';
 import { cars, GROUPS, pairs, byId } from '../../lib/data.ts';
+import { counts, FILTERS, SORTS } from '../../lib/find.ts';
 import { name } from '../../lib/specs.ts';
 const makes = [...new Set(cars.map((c) => c.make))].sort();
 ---
 <Base title="Car Comparison Tool: Compare Up to 4 Cars" description="Choose up to four cars and compare photos, price, mpg, horsepower, cargo space, towing, dimensions and NHTSA crash ratings in one table." crumbs={[['Compare', '/compare/']]}>
   <div class="wrap"><h1 style="margin-top:1rem">Compare up to four cars</h1>
   <form class="slots" id="tool">{[0, 1, 2, 3].map((i) => <div class="slot empty"><button type="button" class="x" aria-label={`Remove car ${i + 1}`}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="face"><div class="plus"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div></div><label for={`s${i}`}>Car {i + 1}</label><select id={`s${i}`}><option value="">Add a car</option>{makes.map((m) => <optgroup label={m}>{cars.filter((c) => c.make === m).map((c) => <option value={c.id}>{name(c)}</option>)}</optgroup>)}</select></div>)}</form>
+  <section class="finder" id="finder" aria-labelledby="finder-h" hidden><h2 id="finder-h">Find cars to compare</h2>
+  <form>{FILTERS.map((f, i) => { const n = counts(cars, {}, f); return <div class={i > 2 ? 'extra' : undefined}><label for={`f-${f.key}`}>{f.label}</label><select id={`f-${f.key}`} name={f.key}><option value="">{f.any}</option>{f.options.map(([v, l], j) => <option value={v} data-label={l} disabled={!n[j]}>{l} ({n[j]})</option>)}</select></div>; })}<button type="button" class="more-f" aria-expanded="false">More filters</button></form>
+  <div class="found" hidden><div class="tools"><p role="status"></p><div><label for="f-sort">Sort by</label><select id="f-sort">{SORTS.map(([v, l]) => <option value={v}>{l}</option>)}</select><button type="button" class="clear">Clear filters</button></div></div><ul></ul><p class="credit">Filters look at the version we compare, usually the entry trim. Other trims can differ.</p></div></section>
   <p id="full" hidden></p>
   <div id="send"><Share title="Compare cars side by side" /></div>
   <div class="cmpbox" id="result" hidden><div class="tools"><label><input type="checkbox" role="switch" class="only"> Hide similarities</label><span class="legend">Better number</span></div><div class="names" aria-hidden="true"></div><div class="scroll" tabindex="0" role="region" aria-label="Specs table"></div></div>
@@ -20,12 +24,42 @@ const makes = [...new Set(cars.map((c) => c.make))].sort();
 import { cars, pairs, slug, title } from '../../lib/data.ts';
 import { follow } from '../../lib/table.ts';
 import { aim } from '../../lib/share.ts';
-import { name, namesHtml, photoHtml, tableHtml, type Car } from '../../lib/specs.ts';
+import { counts, FILTERS, matches, SORTS, type Chosen } from '../../lib/find.ts';
+import { esc, mpgUnit, name, namesHtml, photoHtml, tableHtml, usd, type Car } from '../../lib/specs.ts';
 const slots = [...document.querySelectorAll<HTMLElement>('.slot')], sel = slots.map((s) => s.querySelector('select')!), plus = slots[0].querySelector('.face')!.innerHTML;
 const box = document.getElementById('result')!, full = document.getElementById('full')!;
 const q = new URLSearchParams(location.search);
 const start = [...new Set((q.get('cars')?.split(',') ?? [q.get('a'), q.get('b')]).filter((x) => cars.some((c) => c.id === x)))].slice(0, 4) as string[];
+let sample = !start.length; // the two cars shown before the visitor chooses any
 (start.length ? start : ['honda-cr-v', 'toyota-rav4']).forEach((id, i) => (sel[i].value = id));
+// The filters. The cars found stay in one row, and each one goes into the first free place.
+const finder = document.getElementById('finder')!, picks = finder.querySelector('form')!, found = finder.querySelector<HTMLElement>('.found')!, row = found.querySelector('ul')!, status = found.querySelector<HTMLElement>('[role=status]')!, sort = found.querySelector<HTMLSelectElement>('#f-sort')!, moreF = finder.querySelector<HTMLButtonElement>('.more-f')!;
+finder.hidden = false;
+function mark(list: Car[]) {
+  row.querySelectorAll<HTMLButtonElement>('.add').forEach((b) => { const on = !sample && list.some((c) => c.id === b.dataset.id); b.setAttribute('aria-pressed', String(on)); b.disabled = !on && !sample && list.length > 3; b.querySelector('span')!.textContent = on ? 'Added' : b.disabled ? '4 cars chosen' : 'Add'; });
+}
+function search() {
+  const chosen = Object.fromEntries(new FormData(picks)) as Chosen, used = FILTERS.filter((f) => chosen[f.key]);
+  FILTERS.forEach((f) => { const n = counts(cars, chosen, f), s = picks.querySelector<HTMLSelectElement>(`[name=${f.key}]`)!; [...s.options].slice(1).forEach((o, i) => { o.textContent = `${o.dataset.label} (${n[i]})`; o.disabled = !n[i] && !o.selected; }); });
+  const extra = used.filter((f) => FILTERS.indexOf(f) > 2).length; moreF.textContent = finder.classList.contains('all') ? 'Fewer filters' : extra ? `More filters (${extra})` : 'More filters';
+  found.hidden = !used.length; if (!used.length) { row.replaceChildren(); return; }
+  const list = matches(cars, chosen).sort(SORTS.find(([k]) => k === sort.value)![2]);
+  status.textContent = `${list.length} ${list.length === 1 ? 'car matches' : 'cars match'}`;
+  row.innerHTML = list.map((c) => `<li class="card">${photoHtml(c)}<h3><a href="/cars/${c.id}/">${esc(name(c))}</a></h3><b>${usd(c.msrp!)}</b><small>${c.evRange ? `${c.evRange} mi range` : `${c.mpgCombined} ${mpgUnit(c)}`}, ${c.hp} hp, ${c.seats} seats</small><button type="button" class="add" data-id="${c.id}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/><path d="m5 12.500 4.500 4.500L19 7.500"/></svg><span></span><i class="sr"> ${esc(name(c))}</i></button></li>`).join('');
+  row.scrollLeft = 0; mark(cars.filter((c) => sel.some((s) => s.value === c.id)));
+}
+picks.addEventListener('submit', (e) => e.preventDefault());
+picks.addEventListener('change', search); sort.addEventListener('change', search);
+moreF.addEventListener('click', () => { moreF.setAttribute('aria-expanded', String(finder.classList.toggle('all'))); search(); });
+found.querySelector('.clear')!.addEventListener('click', () => { picks.reset(); search(); picks.querySelector('select')!.focus(); });
+row.addEventListener('click', (e) => {
+  const b = (e.target as Element).closest<HTMLButtonElement>('.add'); if (!b) return;
+  const id = b.dataset.id!, on = b.getAttribute('aria-pressed') === 'true';
+  if (on) sel.find((s) => s.value === id)!.value = '';
+  else { if (sample) sel.forEach((s) => (s.value = '')); sel.find((s) => !s.value)!.value = id; }
+  sample = false; render(true);
+  const n = sel.filter((s) => s.value).length; status.textContent = `${name(cars.find((c) => c.id === id)!)} ${on ? 'removed' : 'added'}. ${n} of 4 cars.`;
+});
 function render(save: boolean) {
   const list = [...new Set(sel.map((s) => s.value).filter(Boolean))].map((id) => cars.find((c) => c.id === id)!) as Car[];
   slots.forEach((s, i) => { const c = cars.find((x) => x.id === sel[i].value); s.classList.toggle('empty', !c); s.querySelector('.face')!.innerHTML = c ? photoHtml(c, true) : plus; [...sel[i].options].forEach((o) => (o.disabled = !!o.value && o.value !== sel[i].value && list.some((x) => x.id === o.value))); });
@@ -38,12 +72,13 @@ function render(save: boolean) {
   full.hidden = !p && list.length !== 1;
   if (list.length === 1) full.textContent = 'Choose a second car to see them side by side.';
   if (p) { const a = document.createElement('a'); a.href = `/compare/${slug(p)}/`; a.textContent = `Read the full ${title(p)} comparison`; full.replaceChildren(a); }
+  mark(list);
   if (save) history.replaceState(null, '', list.length ? `?cars=${list.map((c) => c.id).join(',')}` : location.pathname);
 }
-sel.forEach((s) => s.addEventListener('change', () => render(true)));
-slots.forEach((s, i) => s.querySelector('.x')!.addEventListener('click', () => { sel[i].value = ''; render(true); sel[i].focus(); }));
+sel.forEach((s) => s.addEventListener('change', () => { sample = false; render(true); }));
+slots.forEach((s, i) => s.querySelector('.x')!.addEventListener('click', () => { sel[i].value = ''; sample = false; render(true); sel[i].focus(); }));
 document.getElementById('tool')!.addEventListener('submit', (e) => e.preventDefault());
 document.addEventListener('change', (e) => { const t = e.target as HTMLInputElement; if (t.matches('.only')) t.closest('.cmpbox')!.classList.toggle('diff', t.checked); });
-render(false); follow(box);
+render(false); search(); follow(box);
 document.querySelectorAll<HTMLButtonElement>('.more').forEach((b) => b.addEventListener('click', () => { const g = b.previousElementSibling!, next = [...g.children].find((x) => !x.getClientRects().length) as HTMLElement | undefined; g.classList.remove('few'); b.remove(); next?.focus({ preventScroll: true }); }));
 </script>
