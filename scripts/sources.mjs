@@ -35,6 +35,8 @@ export async function epa(id) {
     return { year: +tag(x, 'year'), make: tag(x, 'make'), model: tag(x, 'model'), city: +tag(x, 'city08'), hwy: +tag(x, 'highway08'), combined: +tag(x, 'comb08'), range: +tag(x, 'range') || null, drive: tag(x, 'drive'), fuel: tag(x, 'fuelType') };
   } catch (e) { if (e.message === 'unknown') throw new Error(`EPA does not know the vehicle ${id}`); return null; }
 }
+/** Is the EPA service answering? While it is down nobody can look up an id. */
+export const epaUp = async () => { try { const r = await fetch('https://www.fueleconomy.gov/ws/rest/vehicle/menu/year', { headers: { accept: 'application/xml', 'user-agent': UA }, signal: AbortSignal.timeout(30000) }); return r.ok && (await r.text()).includes('<menuItem'); } catch { return false; } };
 /** The government's crash ratings for one vehicle, or null while its service is down. */
 export async function nhtsa(id) {
   let j; try { j = await (await fetch(`https://api.nhtsa.gov/SafetyRatings/VehicleId/${id}`, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(30000) })).json(); } catch { return null; }

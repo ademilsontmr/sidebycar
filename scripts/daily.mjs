@@ -8,7 +8,7 @@
 import { existsSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { parse } from 'yaml';
 import { box } from './photo-box.mjs';
-import { epa, maker, nhtsa, official, open, photoHost, plain } from './sources.mjs';
+import { epa, epaUp, maker, nhtsa, official, open, photoHost, plain } from './sources.mjs';
 
 const root = new URL('..', import.meta.url).pathname, at = (f) => root + f;
 const json = (f) => JSON.parse(readFileSync(at(f), 'utf8')), save = (f, v) => writeFileSync(at(f), JSON.stringify(v, null, 1) + '\n');
@@ -112,7 +112,7 @@ async function checkCar(d, S, bad, old) {
   }
   // Fuel economy: the EPA's own number. While its service is down, a quote.
   const E = c.epaId ? await epa(c.epaId) : null;
-  if (!c.epaId) { if (!old) bad.push('car: no epaId (docs/daily.md says how to find it)'); }
+  if (!c.epaId) { if (!old && await epaUp()) bad.push('car: no epaId (docs/daily.md says how to find it)'); }
   else if (E) {
     if (E.year !== c.year || E.make.toLowerCase().slice(0, 4) !== c.make.toLowerCase().slice(0, 4)) bad.push(`epaId ${c.epaId} is a ${E.year} ${E.make} ${E.model}`);
     for (const [k, v] of [['mpgCity', E.city], ['mpgHwy', E.hwy], ['mpgCombined', E.combined], ['evRange', c.powertrain === 'electric' ? E.range : c.evRange]]) if (c[k] !== v) bad.push(`${k} = ${c[k]}, but the EPA says ${v} (${E.model}, ${E.drive})`);
