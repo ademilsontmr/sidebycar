@@ -1385,6 +1385,779 @@
     "risk": "A fuel tank with a dislodged or separated fuel pressure sensor can leak fuel after a rollover crash, increasing the risk of a fire."
    }
   ],
-  "volkswagen-tiguan": []
+  "volkswagen-tiguan": [],
+  "kia-ev6": [],
+  "acura-adx": [],
+  "acura-integra": [],
+  "acura-mdx": [
+   {
+    "id": "26V332000",
+    "date": "2026-05-21",
+    "what": "Air bags may deploy unintentionally during a crash",
+    "risk": "Air bags that deploy unintentionally during a crash increase the risk of injury."
+   }
+  ],
+  "alfa-romeo-giulia": [],
+  "alfa-romeo-stelvio": [],
+  "alfa-romeo-tonale": [
+   {
+    "id": "26V510000",
+    "date": "2026-08-06",
+    "what": "Seat belt may twist and fail to retract properly",
+    "risk": "A seat belt that does not retract may fail to restrain properly an occupant as intended, increasing the risk of injury."
+   }
+  ],
+  "audi-a3": [],
+  "audi-a5": [],
+  "audi-a6": [],
+  "audi-q3": [
+   {
+    "id": "26V209000",
+    "date": "2026-04-01",
+    "what": "Sunroof malfunction",
+    "risk": "Closing the sunroof without the ability to see it can increase the risk of injury to occupants."
+   }
+  ],
+  "audi-q4-e-tron": [
+   {
+    "id": "25V638000",
+    "date": "2025-09-24",
+    "what": "Damaged seat belt retractor",
+    "risk": "In a crash, a damaged torsion bar in a retractor could fail. If this happens, the seat belt may not properly restrain an occupant during a crash, increasing the risk of injury."
+   }
+  ],
+  "audi-q5": [],
+  "audi-q6-e-tron": [],
+  "audi-q7": [],
+  "audi-q8": [
+   {
+    "id": "25V900000",
+    "date": "2025-12-19",
+    "what": "Rearview camera image may not display",
+    "risk": "A rearview image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash."
+   }
+  ],
+  "bmw-3-series": [],
+  "bmw-4-series": [
+   {
+    "id": "25V643000",
+    "date": "2025-09-25",
+    "what": "Improperly connected battery cables",
+    "risk": "An engine stall increases the risk of a crash and a fire increases the risk of injury."
+   }
+  ],
+  "bmw-5-series": [],
+  "bmw-i4": [],
+  "bmw-x1": [
+   {
+    "id": "25V717000",
+    "date": "2025-10-21",
+    "what": "Damaged seat belt retractor",
+    "risk": "A damaged seat belt retractor may not properly restrain an occupant during a crash, increasing the risk of injury."
+   },
+   {
+    "id": "25V616000",
+    "date": "2025-09-17",
+    "what": "Damaged seat belt retractor",
+    "risk": "A damaged seat belt retractor may not properly restrain an occupant during a crash, increasing the risk of injury."
+   }
+  ],
+  "bmw-x3": [
+   {
+    "id": "26V524000",
+    "date": "2026-08-12",
+    "what": "Incorrectly attached steering spindle",
+    "risk": "An incorrectly attached steering spindle can lead to a loss of steering control, increasing the risk of a crash."
+   },
+   {
+    "id": "25V857000",
+    "date": "2025-12-11",
+    "what": "Unintended steering wheel movement",
+    "risk": "Unintended steering wheel movement while the vehicle is stationary increases the risk of an injury and on the road, a crash."
+   }
+  ],
+  "bmw-x7": [
+   {
+    "id": "25V837000",
+    "date": "2025-12-04",
+    "what": "Air bag may deploy improperly",
+    "risk": "An air bag that does not deploy properly can increase the risk of injury during a crash."
+   },
+   {
+    "id": "25V556000",
+    "date": "2025-08-27",
+    "what": "Windshield not sealed properly",
+    "risk": "Water inside electrical components can lead to electronic function failures, such as a loss of headlights, increasing the risk of a crash. In addition, an electrical short-circuit may occur, increasing the risk of a fire while parked or driving."
+   }
+  ],
+  "buick-enclave": [
+   {
+    "id": "26V114000",
+    "date": "2026-02-26",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   }
+  ],
+  "buick-encore-gx": [
+   {
+    "id": "26V539000",
+    "date": "2026-08-20",
+    "what": "Rearview camera may display distorted or blank image",
+    "risk": "A rearview image that does not display correctly reduces the driver's view behind the vehicle, increasing the risk of a crash."
+   }
+  ],
+  "buick-envision": [
+   {
+    "id": "26V114000",
+    "date": "2026-02-26",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   }
+  ],
+  "buick-envista": [],
+  "cadillac-ct5": [
+   {
+    "id": "26V114000",
+    "date": "2026-02-26",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   }
+  ],
+  "cadillac-escalade-iq": [
+   {
+    "id": "26V494000",
+    "date": "2026-07-30",
+    "what": "Improperly secured module may damage high voltage battery",
+    "risk": "A loose component may move and damage the high voltage battery, increasing the risk of a fire."
+   },
+   {
+    "id": "26V114000",
+    "date": "2026-02-26",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   }
+  ],
+  "cadillac-escalade": [
+   {
+    "id": "26V304000",
+    "date": "2026-05-14",
+    "what": "Incorrect front wheel hub bolts",
+    "risk": "A bolt that loosens or breaks during vehicle operation can result in loss of vehicle control, increasing the risk of a crash."
+   },
+   {
+    "id": "26V289000",
+    "date": "2026-05-07",
+    "what": "Front and/or rear wheels may lock up",
+    "risk": "Front or rear wheel lockup increases the risk of a crash.",
+    "stop": true
+   },
+   {
+    "id": "26V114000",
+    "date": "2026-02-26",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   }
+  ],
+  "cadillac-lyriq": [
+   {
+    "id": "26V717000",
+    "date": "2026-10-29",
+    "what": "Loss of braking",
+    "risk": "A loss of braking ability increases the risk of a crash."
+   },
+   {
+    "id": "26V114000",
+    "date": "2026-02-26",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   }
+  ],
+  "cadillac-optiq": [
+   {
+    "id": "26V612000",
+    "date": "2026-09-24",
+    "what": "Window automatic reversal system malfunction",
+    "risk": "A closing window that does not reverse direction as expected can pinch a passenger before retracting, increasing the risk of injury."
+   },
+   {
+    "id": "26V114000",
+    "date": "2026-02-26",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   },
+   {
+    "id": "25V704000",
+    "date": "2025-10-16",
+    "what": "Tire tread may detach",
+    "risk": "Tire tread detachment increases the risk of a crash."
+   }
+  ],
+  "cadillac-vistiq": [
+   {
+    "id": "26V717000",
+    "date": "2026-10-29",
+    "what": "Loss of braking",
+    "risk": "A loss of braking ability increases the risk of a crash."
+   },
+   {
+    "id": "26V394000",
+    "date": "2026-06-18",
+    "what": "Third-row power folding seatback may trap occupant",
+    "risk": "A person, especially a child, may be trapped by a rear powered seatback, increasing their risk of injury."
+   },
+   {
+    "id": "26V114000",
+    "date": "2026-02-26",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   },
+   {
+    "id": "25V819000",
+    "date": "2025-11-25",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   },
+   {
+    "id": "25V483000",
+    "date": "2025-07-24",
+    "what": "High voltage battery not secured properly",
+    "risk": "An improperly secured battery may become damaged in a crash, increasing the risk of a fire."
+   }
+  ],
+  "cadillac-xt5": [],
+  "chrysler-pacifica": [
+   {
+    "id": "26V561000",
+    "date": "2026-09-01",
+    "what": "Loss of electronic stability control",
+    "risk": "A loss of electronic stability control increases the risk of a crash."
+   },
+   {
+    "id": "26V531000",
+    "date": "2026-08-13",
+    "what": "Rearview camera image may fail to display",
+    "risk": "A rearview camera image that fails to display reduces the driver's view behind the vehicle, increasing the risk of a crash."
+   },
+   {
+    "id": "26V358000",
+    "date": "2026-06-02",
+    "what": "Air bags may not deploy",
+    "risk": "The unintended connection may prevent the air bags from deploying, increasing the risk of injury during a crash."
+   },
+   {
+    "id": "26V296000",
+    "date": "2026-05-11",
+    "what": "Wheelchair restraint retractor may not lock",
+    "risk": "An unsecured wheelchair can move during transit, increasing the risk of injury."
+   },
+   {
+    "id": "26V189000",
+    "date": "2026-03-26",
+    "what": "Improperly sealed side curtain air bags",
+    "risk": "Air bags with insufficient pressure retention increase the risk of ejection and injury during a crash."
+   }
+  ],
+  "dodge-charger-daytona": [],
+  "dodge-charger": [
+   {
+    "id": "26V531000",
+    "date": "2026-08-13",
+    "what": "Rearview camera image may fail to display",
+    "risk": "A rearview camera image that fails to display reduces the driver's view behind the vehicle, increasing the risk of a crash."
+   }
+  ],
+  "dodge-durango": [
+   {
+    "id": "26V760000",
+    "date": "2026-11-19",
+    "what": "Loss of drive power from incorrect powertrain",
+    "risk": "A loss of drive power increases the risk of a crash."
+   },
+   {
+    "id": "26V701000",
+    "date": "2026-10-22",
+    "what": "Tail lights may fail",
+    "risk": "Tail lights that fail to illuminate properly reduce the vehicle's visibility to other drivers, increasing the risk of a crash."
+   }
+  ],
+  "genesis-g70": [],
+  "genesis-g80": [
+   {
+    "id": "26V493000",
+    "date": "2026-07-30",
+    "what": "Improperly secured ignition coil ground bolt",
+    "risk": "An misfire or loss of drive power increases the risk of a crash."
+   }
+  ],
+  "genesis-g90": [
+   {
+    "id": "26V218000",
+    "date": "2026-04-06",
+    "what": "Seat belt anchors may detach",
+    "risk": "A detached seat belt anchor will not adequately restrain the seat occupant, increasing the risk of injury in a crash."
+   },
+   {
+    "id": "25V833000",
+    "date": "2025-12-02",
+    "what": "Sudden unintended braking",
+    "risk": "Sudden, unintended braking increases the risk of a crash."
+   }
+  ],
+  "genesis-gv60": [
+   {
+    "id": "26V825000",
+    "date": "2026-12-16",
+    "what": "Loss of vehicle control from control arm fracture",
+    "risk": "A loss of vehicle handling and control increases the risk of a crash."
+   }
+  ],
+  "genesis-gv70": [],
+  "genesis-gv80": [],
+  "gmc-acadia": [
+   {
+    "id": "26V696000",
+    "date": "2026-10-21",
+    "what": "Insufficient welds on front seats",
+    "risk": "Seats with insufficient welds may not restrain an occupant as intended in a crash, increasing the risk of injury."
+   },
+   {
+    "id": "26V114000",
+    "date": "2026-02-26",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   }
+  ],
+  "gmc-canyon": [
+   {
+    "id": "26V114000",
+    "date": "2026-02-26",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   },
+   {
+    "id": "25V856000",
+    "date": "2025-12-11",
+    "what": "Passenger air bag may deploy improperly",
+    "risk": "An air bag that deploys improperly increases the risk of injury in a crash."
+   }
+  ],
+  "gmc-hummer-ev": [
+   {
+    "id": "26V114000",
+    "date": "2026-02-26",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   },
+   {
+    "id": "25V769000",
+    "date": "2025-11-06",
+    "what": "Front passenger air bag may fail to deploy",
+    "risk": "During a crash, an air bag that does not deploy as intended increases the risk of injury."
+   }
+  ],
+  "gmc-sierra-1500": [
+   {
+    "id": "26V289000",
+    "date": "2026-05-07",
+    "what": "Front and/or rear wheels may lock up",
+    "risk": "Front or rear wheel lockup increases the risk of a crash.",
+    "stop": true
+   },
+   {
+    "id": "26V114000",
+    "date": "2026-02-26",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   }
+  ],
+  "gmc-sierra-2500hd": [
+   {
+    "id": "26V114000",
+    "date": "2026-02-26",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   }
+  ],
+  "gmc-sierra-ev": [
+   {
+    "id": "26V496000",
+    "date": "2026-07-30",
+    "what": "Steel wheels may crack",
+    "risk": "A cracked wheel may lead to disc separation and a loss of control, increasing the risk of a crash."
+   },
+   {
+    "id": "26V494000",
+    "date": "2026-07-30",
+    "what": "Improperly secured module may damage high voltage battery",
+    "risk": "A loose component may move and damage the high voltage battery, increasing the risk of a fire."
+   },
+   {
+    "id": "26V114000",
+    "date": "2026-02-26",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   },
+   {
+    "id": "25V594000",
+    "date": "2025-09-11",
+    "what": "Electronic stability control light may not illuminate",
+    "risk": "An indicator light that does not illuminate may fail to warn the driver of an ESC system issue, increasing the risk of a crash."
+   }
+  ],
+  "gmc-terrain": [
+   {
+    "id": "26V114000",
+    "date": "2026-02-26",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   }
+  ],
+  "gmc-yukon": [
+   {
+    "id": "26V304000",
+    "date": "2026-05-14",
+    "what": "Incorrect front wheel hub bolts",
+    "risk": "A bolt that loosens or breaks during vehicle operation can result in loss of vehicle control, increasing the risk of a crash."
+   },
+   {
+    "id": "26V289000",
+    "date": "2026-05-07",
+    "what": "Front and/or rear wheels may lock up",
+    "risk": "Front or rear wheel lockup increases the risk of a crash.",
+    "stop": true
+   },
+   {
+    "id": "26V114000",
+    "date": "2026-02-26",
+    "what": "Missing owner's manual",
+    "risk": "Without an owner's manual to consult, owners may not know how to safely use and operate the vehicle, increasing the risk of injury in a crash."
+   }
+  ],
+  "infiniti-qx60": [],
+  "infiniti-qx65": [],
+  "infiniti-qx80": [
+   {
+    "id": "26V455000",
+    "date": "2026-07-15",
+    "what": "Incorrect gawr on certification label",
+    "risk": "An overloaded vehicle can increase the risk of a crash."
+   }
+  ],
+  "land-rover-defender": [],
+  "land-rover-discovery-sport": [],
+  "land-rover-discovery": [],
+  "land-rover-range-rover-evoque": [
+   {
+    "id": "25V705000",
+    "date": "2025-10-16",
+    "what": "Gear shift position indicator light may fail to illuminate",
+    "risk": "A gear shift position indicator that fails to illuminate can make it difficult to identify the correct transmission gear position, increasing the risk of a crash."
+   }
+  ],
+  "land-rover-range-rover-sport": [
+   {
+    "id": "26V830000",
+    "date": "2026-12-17",
+    "what": "Improperly heat-treated rear toe links",
+    "risk": "Improperly heat-treated rear toe links that bend or break while driving can cause a sudden change in rear wheel alignment and a loss of vehicle control, increasing the risk of a crash."
+   },
+   {
+    "id": "26V613000",
+    "date": "2026-09-24",
+    "what": "Rear subframe may crack",
+    "risk": "A cracked subframe may have reduced structural integrity, increasing the risk of injury during a crash. A crack may also diminish handling and control, increasing the risk of a crash."
+   },
+   {
+    "id": "26V607000",
+    "date": "2026-09-23",
+    "what": "Powertrain control module may cause a loss of drive power",
+    "risk": "A deformed circuit board may cause a loss of drive power, increases the risk of a crash."
+   },
+   {
+    "id": "26V297000",
+    "date": "2026-05-12",
+    "what": "Seat belt warning system malfunction",
+    "risk": "A seat belt chime that fails to alert occupants that they are unbuckled can increase the risk of injury during a crash."
+   },
+   {
+    "id": "26V097000",
+    "date": "2026-02-19",
+    "what": "Panoramic sunroof side trim may detach",
+    "risk": "A detached panoramic sunroof side trim can become a road hazard, increasing the risk of injury or crash."
+   },
+   {
+    "id": "26V005000",
+    "date": "2026-01-09",
+    "what": "Incorrect weight information on label",
+    "risk": "Incorrect weight information on the certification label could lead to overloading the vehicle, increasing the risk of a crash."
+   }
+  ],
+  "land-rover-range-rover-velar": [
+   {
+    "id": "26V297000",
+    "date": "2026-05-12",
+    "what": "Seat belt warning system malfunction",
+    "risk": "A seat belt chime that fails to alert occupants that they are unbuckled can increase the risk of injury during a crash."
+   }
+  ],
+  "land-rover-range-rover": [
+   {
+    "id": "26V830000",
+    "date": "2026-12-17",
+    "what": "Improperly heat-treated rear toe links",
+    "risk": "Improperly heat-treated rear toe links that bend or break while driving can cause a sudden change in rear wheel alignment and a loss of vehicle control, increasing the risk of a crash."
+   }
+  ],
+  "lexus-es": [],
+  "lexus-gx": [],
+  "lexus-is": [],
+  "lexus-nx": [],
+  "lexus-rx": [
+   {
+    "id": "26V598000",
+    "date": "2026-09-17",
+    "what": "Loss of steering control from cracked steering knuckle",
+    "risk": "A loss of vehicle steering control increases the risk of a crash."
+   },
+   {
+    "id": "26V162000",
+    "date": "2026-03-18",
+    "what": "Rearview camera image may not display",
+    "risk": "A rearview image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash."
+   },
+   {
+    "id": "25V744000",
+    "date": "2025-10-30",
+    "what": "Rearview camera image may not display",
+    "risk": "A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash."
+   }
+  ],
+  "lexus-rz": [
+   {
+    "id": "26V393000",
+    "date": "2026-06-18",
+    "what": "Loss of drive power",
+    "risk": "An unexpected loss of drive power increases the risk of a crash."
+   }
+  ],
+  "lexus-tx": [
+   {
+    "id": "26V598000",
+    "date": "2026-09-17",
+    "what": "Loss of steering control from cracked steering knuckle",
+    "risk": "A loss of vehicle steering control increases the risk of a crash."
+   },
+   {
+    "id": "26V437000",
+    "date": "2026-07-08",
+    "what": "Rear axle carrier may break",
+    "risk": "A broken rear axle carrier can cause a sudden loss of vehicle stability and control, increasing the risk of a crash."
+   },
+   {
+    "id": "26V179000",
+    "date": "2026-03-24",
+    "what": "Incorrect load carrying capacity on label",
+    "risk": "A vehicle with an incorrect maximum capacity weight value may be overloaded, which can increase the risk of a crash."
+   },
+   {
+    "id": "26V162000",
+    "date": "2026-03-18",
+    "what": "Rearview camera image may not display",
+    "risk": "A rearview image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash."
+   },
+   {
+    "id": "25V744000",
+    "date": "2025-10-30",
+    "what": "Rearview camera image may not display",
+    "risk": "A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash."
+   }
+  ],
+  "lexus-ux": [],
+  "lincoln-aviator": [
+   {
+    "id": "26V470000",
+    "date": "2026-07-21",
+    "what": "Driver's seat may recline unexpectedly",
+    "risk": "Unexpected movement of the driver’s seat back may trap a second-row occupant, increasing the risk of injury."
+   },
+   {
+    "id": "26V451000",
+    "date": "2026-07-14",
+    "what": "Second-row seat may move unexpectedly",
+    "risk": "A seat that moves unexpectedly may not properly restrain an occupant during a crash, increasing the risk of injury."
+   },
+   {
+    "id": "26V202000",
+    "date": "2026-03-31",
+    "what": "Inoperative defrosting and defogging system",
+    "risk": "An inoperative windshield defrosting and defogging system may decrease the driver's visibility, increasing the risk of a crash."
+   },
+   {
+    "id": "26V159000",
+    "date": "2026-03-17",
+    "what": "Improperly secured seat belt anchors",
+    "risk": "A loose seat belt buckle may not properly restrain an occupant during a crash, increasing the risk of injury."
+   },
+   {
+    "id": "25V730000",
+    "date": "2025-10-24",
+    "what": "Windshield air bubbles can obscure visibility",
+    "risk": "Reduced visibility while driving can increase the risk of a crash."
+   },
+   {
+    "id": "25V687000",
+    "date": "2025-10-10",
+    "what": "Trailer hitch assembly may detach",
+    "risk": "While towing a trailer, loose trailer hitch bolts can cause a loss of vehicle handling and control, or cause the trailer to detach. Either of these conditions can increase the risk of a crash."
+   }
+  ],
+  "lincoln-corsair": [
+   {
+    "id": "26V688000",
+    "date": "2026-10-20",
+    "what": "Loss of drive power from unexpected shift to neutral",
+    "risk": "A vehicle that unexpectedly shifts into neutral can lead to a sudden loss of drive power, increasing the risk of a crash."
+   }
+  ],
+  "lincoln-nautilus": [
+   {
+    "id": "26V778000",
+    "date": "2026-11-24",
+    "what": "Missing or damaged tire information labels",
+    "risk": "Missing or unreadable tire and weight information may lead to improper tire inflation or vehicle overloading, increasing the risk of a crash."
+   }
+  ],
+  "lincoln-navigator": [
+   {
+    "id": "26V691000",
+    "date": "2026-10-20",
+    "what": "Front passenger seat may move unexpectedly",
+    "risk": "A front passenger seat that moves unexpectedly can contact second-row passengers, or force the front passenger into an unsafe seating position, increasing the risk of injury."
+   },
+   {
+    "id": "26V120000",
+    "date": "2026-03-03",
+    "what": "Driver's seat may move unexpectedly",
+    "risk": "Unexpected movement of the driver’s seat may affect the driver’s ability to control the vehicle, increasing the risk of a crash."
+   },
+   {
+    "id": "26V104000",
+    "date": "2026-02-20",
+    "what": "Trailer lighting and brakes may not function",
+    "risk": "Trailer lights or brakes that do not function can reduce the driver’s ability to control the trailer and decrease the trailers visibility to other road users, increasing the risk of a crash."
+   }
+  ],
+  "lucid-air": [],
+  "lucid-gravity": [],
+  "mercedes-benz-c-class": [
+   {
+    "id": "26V281000",
+    "date": "2026-05-01",
+    "what": "Blank instrument panel display",
+    "risk": "An instrument panel display that fails to show critical safety information, such as the speedometer and warning lights, increases the risk of a crash."
+   }
+  ],
+  "mercedes-benz-cla": [
+   {
+    "id": "26V791000",
+    "date": "2026-11-30",
+    "what": "Damaged steering column locking pawl",
+    "risk": "A damaged locking pawl can prevent the driver from adjusting the steering column height, which can increase the risk of injury in a crash."
+   }
+  ],
+  "mercedes-benz-e-class": [],
+  "mercedes-benz-gla": [],
+  "mercedes-benz-glc": [],
+  "mercedes-benz-gle": [],
+  "mercedes-benz-gls": [],
+  "mini-cooper": [],
+  "mini-countryman-electric": [],
+  "mini-countryman": [],
+  "mitsubishi-eclipse-cross": [],
+  "mitsubishi-outlander-phev": [
+   {
+    "id": "26V549000",
+    "date": "2026-08-25",
+    "what": "Rearview camera image may not display",
+    "risk": "A rearview image that does not display properly reduces the driver's view behind the vehicle, increasing the risk of a crash."
+   }
+  ],
+  "mitsubishi-outlander-sport": [],
+  "mitsubishi-outlander": [
+   {
+    "id": "26V549000",
+    "date": "2026-08-25",
+    "what": "Rearview camera image may not display",
+    "risk": "A rearview image that does not display properly reduces the driver's view behind the vehicle, increasing the risk of a crash."
+   }
+  ],
+  "porsche-911": [],
+  "porsche-cayenne": [],
+  "porsche-macan-electric": [],
+  "porsche-macan": [],
+  "porsche-panamera": [
+   {
+    "id": "26V762000",
+    "date": "2026-11-19",
+    "what": "Driver air bag may deploy unintentionally",
+    "risk": "A short circuit in the steering wheel wiring harness may cause the driver's front air bag to deploy unintentionally, increasing the risk of a crash or injury."
+   }
+  ],
+  "porsche-taycan": [],
+  "rivian-r1s": [
+   {
+    "id": "26V761000",
+    "date": "2026-11-19",
+    "what": "Incorrect tire placard or certification label",
+    "risk": "The tires may be improperly inflated and/or the wrong size replacement tire may be installed after referencing the incorrect information, increasing the risk of a crash."
+   },
+   {
+    "id": "26V597000",
+    "date": "2026-09-16",
+    "what": "Obstructed rearview camera image",
+    "risk": "An obstructed rearview camera image can reduce the driver's view behind the vehicle, increasing the risk of a crash."
+   }
+  ],
+  "rivian-r1t": [
+   {
+    "id": "26V761000",
+    "date": "2026-11-19",
+    "what": "Incorrect tire placard or certification label",
+    "risk": "The tires may be improperly inflated and/or the wrong size replacement tire may be installed after referencing the incorrect information, increasing the risk of a crash."
+   }
+  ],
+  "rivian-r2": [
+   {
+    "id": "26V761000",
+    "date": "2026-11-19",
+    "what": "Incorrect tire placard or certification label",
+    "risk": "The tires may be improperly inflated and/or the wrong size replacement tire may be installed after referencing the incorrect information, increasing the risk of a crash."
+   },
+   {
+    "id": "26V625000",
+    "date": "2026-09-29",
+    "what": "Improperly tightened high voltage fastener may cause a loss of drive power",
+    "risk": "A loss of drive power increases the risk of a crash."
+   },
+   {
+    "id": "26V597000",
+    "date": "2026-09-16",
+    "what": "Obstructed rearview camera image",
+    "risk": "An obstructed rearview camera image can reduce the driver's view behind the vehicle, increasing the risk of a crash."
+   }
+  ],
+  "volvo-ex60": [],
+  "volvo-ex90": [],
+  "volvo-xc40": [],
+  "volvo-xc60": [],
+  "volvo-xc90": [],
+  "bmw-x5": [
+   {
+    "id": "26V820000",
+    "date": "2026-12-16",
+    "what": "Rear seat backrest bracket not secured properly",
+    "risk": "Hard braking or a crash could fold the rear seat backrests forward, sending loose heavy cargo toward second-row passengers, increasing the risk of injury."
+   }
+  ]
  }
 }

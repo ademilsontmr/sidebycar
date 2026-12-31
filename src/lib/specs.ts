@@ -18,6 +18,7 @@ const n = (d = 0) => (v: number) => v.toLocaleString('en-US', { minimumFractionD
 export const usd = (v: number) => '$' + Math.round(v).toLocaleString('en-US');
 const unit = (u: string, d = 0) => (v: number) => `${n(d)(v)} ${u}`;
 const stars = (v: number) => `${v} of 5 stars`;
+export const GROUPS = ['Small SUVs', 'Midsize SUVs', 'Three-row SUVs', 'Sedans and hatchbacks', 'Pickup trucks', 'Electric cars', 'Minivans'];
 export const name = (c: Car) => `${c.make} ${c.model}`;
 export const mpgUnit = (c: Car) => (c.powertrain === 'electric' ? 'MPGe' : 'mpg');
 const awd = { standard: 'Standard', optional: 'Available', no: 'Not offered' };
@@ -92,7 +93,7 @@ export const esc = (s: string) => s.replace(/[&<>"]/g, (m) => ({ '&': '&amp;', '
 
 /** A 400px file for small frames, from the image hosts that resize by address. */
 function sizes(url: string): string {
-  const small = url.replace(/([?&](?:wid|width|imwidth)=)(?:800|1200)(?=&|$)/, '$1400');
+  const small = url.replace(/([?&](?:wid|width|imwidth)=)(?:800|1200)(?=&|$)/, '$1400').replace('/web_960_', '/web_480_').replace(/([?&]w=)900$/, '$1450');
   // These two keep a fixed height, so a narrower file would come out stretched.
   if (small === url || /mediaserver|:Browse/.test(url)) return '';
   return ` srcset="${esc(small)} 400w, ${esc(url)} 800w" sizes="(min-width:48rem) 340px, 48vw"`;

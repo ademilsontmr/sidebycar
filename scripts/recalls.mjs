@@ -5,8 +5,16 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { createInterface } from 'node:readline';
 const FILE = 'https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip';
+/** Cars the government files under the engine or body, not the model. */
+const ALSO = {
+  'bmw-3-series': ['330i'], 'bmw-4-series': ['430i'], 'bmw-5-series': ['530i'], 'bmw-i4': ['i4 eDrive40'],
+  'mercedes-benz-c-class': ['C 300'], 'mercedes-benz-e-class': ['E 350'], 'mercedes-benz-cla': ['CLA 250+ (EV)'], 'mercedes-benz-gla': ['GLA 250'],
+  'mercedes-benz-glc': ['GLC 300'], 'mercedes-benz-gle': ['GLE 350 4MATIC'], 'mercedes-benz-gls': ['GLS 450 4MATIC'],
+  'volvo-xc40': ['XC40MHEV'], 'volvo-xc60': ['XC60MHEV'], 'volvo-xc90': ['XC90MHEV', 'redundant XC90MHEV'],
+  'gmc-hummer-ev': ['Hummer EV Pickup'], 'gmc-sierra-2500hd': ['Sierra 2500'], 'mini-countryman': ['Countryman S ALL4'], 'mini-countryman-electric': ['Countryman SE ALL4'],
+};
 /** The names one of our cars can have there. A hybrid has a name of its own, so a gas car does not get the hybrid's recalls. Some names lose the hyphen ("Mustang Mach E"). */
-export const names = (c) => [c.model, ...(c.model.includes('-') ? [c.model.replaceAll('-', ' ')] : []), ...(/gas|electric/.test(c.powertrain) ? [] : [`${c.model} Hybrid`])].flatMap((m) => ['', ' Sedan', ' 4DR', ' Gas', ' Crew Cab'].map((x) => (m + x).toUpperCase()));
+export const names = (c) => [c.model, ...(ALSO[c.id] ?? []), ...(c.model.includes('-') ? [c.model.replaceAll('-', ' ')] : []), ...(/gas|electric/.test(c.powertrain) ? [] : [`${c.model} Hybrid`])].flatMap((m) => ['', ' Sedan', ' 4DR', ' Gas', ' Crew Cab'].map((x) => (m + x).toUpperCase()));
 export const plain = (s) => s.replace(/\s*\/?\s*FMVSS.*$/i, '').replace(/^do not drive:\s*/i, '').trim().toLowerCase().replace(/^./, (x) => x.toUpperCase());
 if (import.meta.main) {
   const cars = JSON.parse(readFileSync(new URL('../src/data/cars.json', import.meta.url))), dir = mkdtempSync(`${tmpdir()}/recalls-`), ids = Object.fromEntries(cars.map((c) => [c.id, new Set()]));

@@ -1,7 +1,7 @@
 import raw from '../data/cars.json';
 import pairsRaw from '../data/pairs.json';
 import popular from '../data/popular.json';
-import { name, type Car } from './specs.ts';
+import { GROUPS, name, type Car } from './specs.ts';
 export const cars = raw as unknown as Car[];
 export const byId = (id: string) => { const c = cars.find((x) => x.id === id); if (!c) throw new Error(`Unknown car: ${id}`); return c; };
 export interface Pair { a: string; b: string; summary: string; pickA: string[]; pickB: string[]; text: [string, string][]; }
@@ -11,7 +11,7 @@ export const slug = (p: Pair) => `${p.a}-vs-${p.b}`;
 /** "2026 A vs B", or no year when the two model years differ. */
 export const yearTitle = (p: Pair) => (byId(p.a).year === byId(p.b).year ? `${byId(p.a).year} ` : '') + title(p);
 export const title = (p: Pair) => `${name(byId(p.a))} vs ${name(byId(p.b))}`;
-export const GROUPS = ['Small SUVs', 'Midsize SUVs', 'Three-row SUVs', 'Sedans and hatchbacks', 'Pickup trucks', 'Electric cars', 'Minivans'];
+export { GROUPS };
 export interface Type { path: string; name: string; short: string; groups: string[]; face: string; icon: string; title: string; intro: string; }
 export const TYPES: Type[] = [
   { path: '/suvs/', name: 'SUVs', short: 'SUVs', groups: ['Small SUVs', 'Midsize SUVs', 'Three-row SUVs'], face: 'toyota-4runner', icon: 'suv', title: 'Compare SUVs: Prices, MPG and Cargo Space', intro: 'From small crossovers to three-row family haulers. Sort by what matters to you, then compare any two.' },

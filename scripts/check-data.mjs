@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 const read = (f) => JSON.parse(readFileSync(new URL(`../src/data/${f}`, import.meta.url)));
 const cars = read('cars.json'), pairs = read('pairs.json'), bad = [];
-const range = { msrp: [18000, 130000], destination: [900, 3500], hp: [100, 1050], torque: [90, 1100], mpgCity: [12, 150], mpgHwy: [15, 140], mpgCombined: [14, 145], evRange: [150, 520], seats: [4, 9], cargo: [6, 60], cargoMax: [25, 170], legroomRear: [28, 48], groundClearance: [4, 14], towing: [1000, 25000], length: [150, 250], width: [68, 84], height: [50, 84], wheelbase: [98, 160], curbWeight: [2500, 9500], bedLength: [48, 100], maxPayload: [1000, 3500] };
+const range = { msrp: [18000, 200000], destination: [900, 3500], hp: [100, 1050], torque: [90, 1100], mpgCity: [12, 150], mpgHwy: [15, 155], mpgCombined: [14, 155], evRange: [150, 520], seats: [4, 9], cargo: [6, 60], cargoMax: [25, 170], legroomRear: [28, 48], groundClearance: [4, 14], towing: [1000, 25000], length: [150, 260], width: [68, 90], height: [50, 84], wheelbase: [98, 160], curbWeight: [2500, 9500], bedLength: [48, 100], maxPayload: [1000, 5000] };
 // Two-seat sports cars are lower, shorter and lighter, and have no second row.
 const twoSeats = { ...range, seats: [2, 2], cargo: [4, 60], height: [46, 84], wheelbase: [90, 160], curbWeight: [2200, 9500] };
 const ids = new Set();

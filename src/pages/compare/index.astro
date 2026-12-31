@@ -2,14 +2,14 @@
 import Base from '../../layouts/Base.astro';
 import Share from '../../components/Share.astro';
 import PairCard from '../../components/PairCard.astro';
-import { cars, GROUPS, pairs, byId } from '../../lib/data.ts';
+import { cars, GROUPS, pairs, byId, slug } from '../../lib/data.ts';
 import { counts, FILTERS, SORTS } from '../../lib/find.ts';
 import { name } from '../../lib/specs.ts';
 const makes = [...new Set(cars.map((c) => c.make))].sort();
 ---
 <Base title="Car Comparison Tool: Compare Up to 4 Cars" description="Choose up to four cars and compare photos, price, mpg, horsepower, cargo space, towing, dimensions and NHTSA crash ratings in one table." crumbs={[['Compare', '/compare/']]}>
   <div class="wrap"><h1 style="margin-top:1rem">Compare up to four cars</h1>
-  <form class="slots" id="tool">{[0, 1, 2, 3].map((i) => <div class="slot empty"><button type="button" class="x" aria-label={`Remove car ${i + 1}`}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="face"><div class="plus"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div></div><label for={`s${i}`}>Car {i + 1}</label><select id={`s${i}`}><option value="">Add a car</option>{makes.map((m) => <optgroup label={m}>{cars.filter((c) => c.make === m).map((c) => <option value={c.id}>{name(c)}</option>)}</optgroup>)}</select></div>)}</form>
+  <form class="slots" id="tool" data-pairs={JSON.stringify(pairs.map(slug))}>{[0, 1, 2, 3].map((i) => <div class="slot empty"><button type="button" class="x" aria-label={`Remove car ${i + 1}`}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="face"><div class="plus"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div></div><label for={`s${i}`}>Car {i + 1}</label><select id={`s${i}`}><option value="">Add a car</option>{makes.map((m) => <optgroup label={m}>{cars.filter((c) => c.make === m).map((c) => <option value={c.id}>{name(c)}</option>)}</optgroup>)}</select></div>)}</form>
   <section class="finder" id="finder" aria-labelledby="finder-h" hidden><h2 id="finder-h">Find cars to compare</h2>
   <form>{FILTERS.map((f, i) => { const n = counts(cars, {}, f); return <div class={i > 2 ? 'extra' : undefined}><label for={`f-${f.key}`}>{f.label}</label><select id={`f-${f.key}`} name={f.key}><option value="">{f.any}</option>{f.options.map(([v, l], j) => <option value={v} data-label={l} disabled={!n[j]}>{l} ({n[j]})</option>)}</select></div>; })}<button type="button" class="more-f" aria-expanded="false">More filters</button></form>
   <div class="found" hidden><div class="tools"><p role="status"></p><div><label for="f-sort">Sort by</label><select id="f-sort">{SORTS.map(([v, l]) => <option value={v}>{l}</option>)}</select><button type="button" class="clear">Clear filters</button></div></div><ul></ul><p class="credit">Filters look at the version we compare, usually the entry trim. Other trims can differ.</p></div></section>
@@ -21,11 +21,13 @@ const makes = [...new Set(cars.map((c) => c.make))].sort();
   </div>
 </Base>
 <script>
-import { cars, pairs, slug, title } from '../../lib/data.ts';
+// Not lib/data.ts: it would bring the text of every comparison to the phone.
+import raw from '../../data/cars.json';
 import { follow } from '../../lib/table.ts';
 import { aim } from '../../lib/share.ts';
 import { counts, FILTERS, matches, SORTS, type Chosen } from '../../lib/find.ts';
 import { esc, mpgUnit, name, namesHtml, photoHtml, tableHtml, usd, type Car } from '../../lib/specs.ts';
+const cars = raw as unknown as Car[], written = JSON.parse(document.getElementById('tool')!.dataset.pairs!) as string[];
 const slots = [...document.querySelectorAll<HTMLElement>('.slot')], sel = slots.map((s) => s.querySelector('select')!), plus = slots[0].querySelector('.face')!.innerHTML;
 const box = document.getElementById('result')!, full = document.getElementById('full')!;
 const q = new URLSearchParams(location.search);
@@ -68,10 +70,10 @@ function render(save: boolean) {
   box.querySelector('.names')!.innerHTML = list.length > 1 ? namesHtml(list) : '';
   const share = document.querySelector<HTMLElement>('#send .share')!; share.parentElement!.hidden = list.length < 2;
   aim(share, `https://sidebycar.com/compare/?cars=${list.map((c) => c.id).join(',')}`, list.map(name).join(' vs '));
-  const p = list.length === 2 && pairs.find((x) => list.every((c) => c.id === x.a || c.id === x.b));
+  const p = list.length === 2 && [list, [...list].reverse()].find(([a, b]) => written.includes(`${a.id}-vs-${b.id}`));
   full.hidden = !p && list.length !== 1;
   if (list.length === 1) full.textContent = 'Choose a second car to see them side by side.';
-  if (p) { const a = document.createElement('a'); a.href = `/compare/${slug(p)}/`; a.textContent = `Read the full ${title(p)} comparison`; full.replaceChildren(a); }
+  if (p) { const a = document.createElement('a'); a.href = `/compare/${p[0].id}-vs-${p[1].id}/`; a.textContent = `Read the full ${name(p[0])} vs ${name(p[1])} comparison`; full.replaceChildren(a); }
   mark(list);
   if (save) history.replaceState(null, '', list.length ? `?cars=${list.map((c) => c.id).join(',')}` : location.pathname);
 }
