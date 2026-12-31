@@ -4,9 +4,8 @@ import CarGrid from '../../components/CarGrid.astro';
 import { cars, GROUPS } from '../../lib/data.ts';
 import { listSchema } from '../../lib/schema.ts';
 import { name } from '../../lib/specs.ts';
-// The words the search looks at. "crv", "CR-V" and "cr v" all find the same car.
-const plain = (t: string) => t.toLowerCase().replace(/[^a-z0-9 ]/g, '');
-const words = Object.fromEntries(cars.map((c) => [c.id, plain(`${name(c)} ${name(c).replace(/[- ]/g, '')} ${c.group} ${c.powertrain} ${c.year} ${c.version}`)]));
+import { wordsOf } from '../../lib/words.ts';
+const words = Object.fromEntries(cars.map((c) => [c.id, wordsOf(c)]));
 const anchor = (g: string) => g.toLowerCase().replace(/\W+/g, '-');
 ---
 <Base title={`${cars.length} Popular New Cars, SUVs and Trucks: Specs and Prices`} description={`Photos, starting prices, fuel economy and specs for ${cars.length} popular new cars, SUVs, trucks and minivans sold in the United States.`} page={{ '@type': 'CollectionPage', mainEntity: listSchema('All cars', GROUPS.flatMap((g) => cars.filter((c) => c.group === g)).map((c) => [name(c), `/cars/${c.id}/`])) }} crumbs={[['All cars', '/cars/']]}>
@@ -17,11 +16,11 @@ const anchor = (g: string) => g.toLowerCase().replace(/\W+/g, '-');
   <p class="credit" style="margin-top:1.5rem">Photos: manufacturers. The version pictured can differ from the one compared.</p></div>
 </Base>
 <script>
-const plain = (t: string) => t.toLowerCase().replace(/[^a-z0-9 ]/g, '');
+import { match } from '../../lib/words.ts';
 const box = document.querySelector<HTMLInputElement>('#find')!, words = JSON.parse(box.dataset.words!) as Record<string, string>, none = document.getElementById('none')!, jump = document.querySelector<HTMLElement>('.jump')!;
 const run = () => {
-  const q = plain(box.value).split(' ').filter(Boolean); let n = 0;
-  document.querySelectorAll<HTMLElement>('.cars').forEach((g) => { let any = 0; g.querySelectorAll<HTMLElement>('.carcard').forEach((c) => { const ok = q.every((w) => words[c.dataset.id!].includes(w)); c.hidden = !ok; any += +ok; }); g.toggleAttribute('data-all', q.length > 0); g.dispatchEvent(new Event('relist')); g.parentElement!.hidden = !any; n += any; });
+  const q = box.value.trim(); let n = 0;
+  document.querySelectorAll<HTMLElement>('.cars').forEach((g) => { let any = 0; g.querySelectorAll<HTMLElement>('.carcard').forEach((c) => { const ok = match(words[c.dataset.id!], q) >= 0; c.hidden = !ok; any += +ok; }); g.toggleAttribute('data-all', q.length > 0); g.dispatchEvent(new Event('relist')); g.parentElement!.hidden = !any; n += any; });
   jump.hidden = q.length > 0; none.textContent = !q.length ? '' : n ? `${n} ${n === 1 ? 'car' : 'cars'} found` : 'No car matches. Try a brand or a shorter name.';
 };
 box.addEventListener('input', run); addEventListener('pageshow', run);

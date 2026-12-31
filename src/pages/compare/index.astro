@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Share from '../../components/Share.astro';
 import PairCard from '../../components/PairCard.astro';
+import PickCar from '../../components/PickCar.astro';
 import { cars, GROUPS, pairs, byId, slug } from '../../lib/data.ts';
 import { counts, FILTERS, SORTS } from '../../lib/find.ts';
 import { name } from '../../lib/specs.ts';
@@ -9,7 +10,8 @@ const makes = [...new Set(cars.map((c) => c.make))].sort();
 ---
 <Base title="Car Comparison Tool: Compare Up to 4 Cars" description="Choose up to four cars and compare photos, price, mpg, horsepower, cargo space, towing, dimensions and NHTSA crash ratings in one table." crumbs={[['Compare', '/compare/']]}>
   <div class="wrap"><h1 style="margin-top:1rem">Compare up to four cars</h1>
-  <form class="slots" id="tool" data-pairs={JSON.stringify(pairs.map(slug))}>{[0, 1, 2, 3].map((i) => <div class="slot empty"><button type="button" class="x" aria-label={`Remove car ${i + 1}`}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="face"><div class="plus"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div></div><label for={`s${i}`}>Car {i + 1}</label><select id={`s${i}`}><option value="">Add a car</option>{makes.map((m) => <optgroup label={m}>{cars.filter((c) => c.make === m).map((c) => <option value={c.id}>{name(c)}</option>)}</optgroup>)}</select></div>)}</form>
+  <form class="slots" id="tool" data-pairs={JSON.stringify(pairs.map(slug))}>{[0, 1, 2, 3].map((i) => <div class="slot empty"><button type="button" class="x" aria-label={`Remove car ${i + 1}`}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="face"><div class="plus"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div></div><label for={`s${i}`}>Car {i + 1}</label><select id={`s${i}`} data-pick><option value="">Add a car</option>{makes.map((m) => <optgroup label={m}>{cars.filter((c) => c.make === m).map((c) => <option value={c.id}>{name(c)}</option>)}</optgroup>)}</select></div>)}</form>
+  <PickCar />
   <section class="finder" id="finder" aria-labelledby="finder-h" hidden><h2 id="finder-h">Find cars to compare</h2>
   <form>{FILTERS.map((f, i) => { const n = counts(cars, {}, f); return <div class={i > 2 ? 'extra' : undefined}><label for={`f-${f.key}`}>{f.label}</label><select id={`f-${f.key}`} name={f.key}><option value="">{f.any}</option>{f.options.map(([v, l], j) => <option value={v} data-label={l} disabled={!n[j]}>{l} ({n[j]})</option>)}</select></div>; })}<button type="button" class="more-f" aria-expanded="false">More filters</button></form>
   <div class="found" hidden><div class="tools"><p role="status"></p><div><label for="f-sort">Sort by</label><select id="f-sort">{SORTS.map(([v, l]) => <option value={v}>{l}</option>)}</select><button type="button" class="clear">Clear filters</button></div></div><ul></ul><p class="credit">Filters look at the version we compare, usually the entry trim. Other trims can differ.</p></div></section>
@@ -74,11 +76,11 @@ function render(save: boolean) {
   full.hidden = !p && list.length !== 1;
   if (list.length === 1) full.textContent = 'Choose a second car to see them side by side.';
   if (p) { const a = document.createElement('a'); a.href = `/compare/${p[0].id}-vs-${p[1].id}/`; a.textContent = `Read the full ${name(p[0])} vs ${name(p[1])} comparison`; full.replaceChildren(a); }
-  mark(list);
+  mark(list); document.dispatchEvent(new Event('picked'));
   if (save) history.replaceState(null, '', list.length ? `?cars=${list.map((c) => c.id).join(',')}` : location.pathname);
 }
 sel.forEach((s) => s.addEventListener('change', () => { sample = false; render(true); }));
-slots.forEach((s, i) => s.querySelector('.x')!.addEventListener('click', () => { sel[i].value = ''; sample = false; render(true); sel[i].focus(); }));
+slots.forEach((s, i) => s.querySelector('.x')!.addEventListener('click', () => { sel[i].value = ''; sample = false; render(true); (document.getElementById(`s${i}-b`) ?? sel[i]).focus(); }));
 document.getElementById('tool')!.addEventListener('submit', (e) => e.preventDefault());
 document.addEventListener('change', (e) => { const t = e.target as HTMLInputElement; if (t.matches('.only')) t.closest('.cmpbox')!.classList.toggle('diff', t.checked); });
 render(false); search(); follow(box);

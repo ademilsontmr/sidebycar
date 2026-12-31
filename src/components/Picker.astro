@@ -3,6 +3,7 @@ import { existsSync } from 'node:fs';
 import { byId, cars, makeSlug } from '../lib/data.ts';
 import { duelFacts, logoHtml, name, photoHtml, type Car } from '../lib/specs.ts';
 import Photo from './Photo.astro';
+import PickCar from './PickCar.astro';
 const { sets = null } = Astro.props, a = 'honda-cr-v', b = 'toyota-rav4';
 const makes = [...new Set(cars.map((c) => c.make))].sort();
 const slim = cars.map(({ id, photo, photoBox, make, model, msrp, mpgCombined, evRange, powertrain, hp }) => ({ id, photo, photoBox, make, model, msrp, mpgCombined, evRange, powertrain, hp }));
@@ -13,11 +14,12 @@ const start = duelFacts(byId(a), byId(b));
 ---
 <form class="duel" action="/compare/" method="get" data-cars={JSON.stringify(slim)} data-logos={JSON.stringify(logos)}>
   <div class="two">
-  {[['a', 'First car', a], ['b', 'Second car', b]].map(([id, l, v], i) => <div><div class="face">{ready ? <noscript><Photo car={byId(v)} eager /></noscript> : <Fragment set:html={photoHtml(byId(v), true) + logoHtml(byId(v).make, logos[byId(v).make])} />}</div><label for={`p-${id}`}>{l}</label><select id={`p-${id}`} name={id}>{makes.map((m) => <optgroup label={m}>{cars.filter((c) => c.make === m).map((c) => <option value={c.id} selected={c.id === v}>{name(c)}</option>)}</optgroup>)}</select><dl set:html={start[i]} /></div>)}
+  {[['a', 'First car', a], ['b', 'Second car', b]].map(([id, l, v], i) => <div><div class="face">{ready ? <noscript><Photo car={byId(v)} eager /></noscript> : <Fragment set:html={photoHtml(byId(v), true) + logoHtml(byId(v).make, logos[byId(v).make])} />}</div><label for={`p-${id}`}>{l}</label><select id={`p-${id}`} name={id} data-pick>{makes.map((m) => <optgroup label={m}>{cars.filter((c) => c.make === m).map((c) => <option value={c.id} selected={c.id === v}>{name(c)}</option>)}</optgroup>)}</select><dl set:html={start[i]} /></div>)}
   <span class="vs" aria-hidden="true">VS</span>
   </div>
   <button class="btn">Compare these cars</button>
 </form>
+<PickCar />
 {ready && <script is:inline define:vars={{ ready }}>
 // Each visit starts with other cars. It runs before the page is drawn, so nothing changes in front of the visitor.
 {

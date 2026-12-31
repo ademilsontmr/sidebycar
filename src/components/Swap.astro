@@ -2,15 +2,17 @@
 // Changes one car of a comparison, or adds one. A written comparison opens its page. The rest open the tool.
 import { cars, GROUPS, pairs, slug } from '../lib/data.ts';
 import { name, type Car } from '../lib/specs.ts';
+import PickCar from './PickCar.astro';
 const { car, keep, label } = Astro.props as { car?: Car; keep: Car[]; label: string };
 const page = (r: Car) => { const p = car && pairs.find((x) => [x.a, x.b].includes(keep[0].id) && [x.a, x.b].includes(r.id)); return p ? `/compare/${slug(p)}/` : undefined; };
 const id = `swap-${car?.id ?? 'add'}`;
 ---
 <label class="sr" for={id}>{label}</label>
-<select id={id} class="swap" data-keep={keep.map((c) => c.id).join()} data-first={car && keep[0] && car.id === Astro.props.first ? '1' : undefined}>{!car && <option value="">Add a car</option>}{GROUPS.map((g) => { const l = cars.filter((c) => c.group === g && !keep.includes(c)).sort((x, y) => name(x).localeCompare(name(y))); return l.length > 0 && <optgroup label={g}>{l.map((c) => <option value={c.id} selected={c === car} data-page={page(c)}>{name(c)}</option>)}</optgroup>; })}</select>
+<select id={id} class="swap" data-pick={car ? `Change the ${car.model}` : 'Add a car'} data-keep={keep.map((c) => c.id).join()} data-first={car && keep[0] && car.id === Astro.props.first ? '1' : undefined}>{!car && <option value="">Add a car</option>}{GROUPS.map((g) => { const l = cars.filter((c) => c.group === g && !keep.includes(c)).sort((x, y) => name(x).localeCompare(name(y))); return l.length > 0 && <optgroup label={g}>{l.map((c) => <option value={c.id} selected={c === car} data-page={page(c)}>{name(c)}</option>)}</optgroup>; })}</select>
+<PickCar />
 <script>
 const go = (e: HTMLSelectElement) => { const o = e.selectedOptions[0], k = e.dataset.keep!; if (o.value) location.href = o.dataset.page ?? `/compare/?cars=${e.dataset.first ? `${o.value},${k}` : `${k},${o.value}`}`; };
-document.querySelectorAll<HTMLSelectElement>('.swap').forEach((e) => {
+document.querySelectorAll<HTMLSelectElement>('select.swap').forEach((e) => {
   const was = e.value; e.addEventListener('change', () => { if (e.value !== was) go(e); });
   // Back from another page: the list shows this page's car again.
   addEventListener('pageshow', () => { e.value = was; });

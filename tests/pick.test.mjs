@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { registerHooks } from 'node:module';
+import { readFileSync } from 'node:fs';
+registerHooks({ load: (url, ctx, next) => (url.endsWith('.json') ? { format: 'json', source: readFileSync(new URL(url)), shortCircuit: true } : next(url, ctx)) });
+const { match, wordsOf } = await import('../src/lib/words.ts');
+const { cars } = await import('../src/lib/data.ts');
+const { GET } = await import('../src/pages/pick.json.ts');
+const find = (q) => cars.map((c) => [match(wordsOf(c), q), c]).filter(([n]) => n >= 0).sort((a, b) => a[0] - b[0]).map(([, c]) => c);
+test('ways of typing a car all put it first', () => { for (const [q, id] of [['crv', 'honda-cr-v'], ['CR-V', 'honda-cr-v'], ['cr v', 'honda-cr-v'], ['honda crv', 'honda-cr-v'], ['f150', 'ford-f-150'], ['f 150', 'ford-f-150'], ['mazda 3', 'mazda-mazda3'], ['c class', 'mercedes-benz-c-class'], ['3 series', 'bmw-3-series'], ['x5', 'bmw-x5'], ['model y', 'tesla-model-y'], ['chevy tahoe', 'chevrolet-tahoe'], ['vw tiguan', 'volkswagen-tiguan'], ['range rover sport', 'land-rover-range-rover-sport'], ['ioniq5', 'hyundai-ioniq-5'], ['mustang mach e', 'ford-mustang-mach-e']]) assert.equal(find(q)[0]?.id, id, q); });
+test('every car is found by its full name', () => { for (const c of cars) assert.equal(find(`${c.make} ${c.model}`)[0].id, c.id); });
+test('a brand or a kind of car finds only those', () => { assert.ok(find('honda').every((c) => c.make === 'Honda')); assert.ok(find('ev').every((c) => c.powertrain === 'electric' || /ev/i.test(c.model)), find('ev').map((c) => c.id).join()); assert.ok(find('hybrid').every((c) => c.powertrain.includes('hybrid'))); assert.equal(find('zzz').length, 0); assert.equal(find('').length, cars.length); });
+test('the window has every car, and only cars of the site', async () => { const d = await GET().json(), ids = new Set(cars.map((c) => c.id)); assert.equal(d.cars.length, cars.length); assert.equal(d.popular.length, 12); for (const c of d.cars) { assert.ok(c.rivals.length >= 2, c.id); assert.ok(c.rivals.every((r) => ids.has(r) && r !== c.id), c.id); } assert.deepEqual(new Set(d.makes.map((m) => m.make)), new Set(cars.map((c) => c.make))); });
