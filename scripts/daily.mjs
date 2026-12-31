@@ -111,6 +111,7 @@ async function checkCar(d, S, bad, old) {
   if (!['standard', 'optional', 'no'].includes(c.awd)) bad.push('car: awd is standard, optional or no');
   if (!old) for (const k of c.group === 'Pickup trucks' ? ['bedLength', 'towing'] : ['cargo']) if (c[k] == null) bad.push(`car: no ${k}`);
   if (!old && c[c.powertrain === 'electric' ? 'evRange' : 'mpgCombined'] == null) bad.push('car: no fuel economy or range');
+  if (!old && !c.otherPowertrains && !d.onlyPowertrain) bad.push('otherPowertrains: say which other engines, hybrids or batteries the model has. If there is really none, add "onlyPowertrain": true beside "car"');
   if (c.powertrain !== 'electric' && c.evRange != null) bad.push('evRange: only for electric cars');
   if (c.year < 2026 || c.year > 2028) bad.push('car: year');
   for (const k of NUMBERS) {
