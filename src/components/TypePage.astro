@@ -6,16 +6,14 @@ import { list as articles } from '../lib/articles.ts';
 import PairCard from './PairCard.astro';
 import { byId, cars, pairs, type Type } from '../lib/data.ts';
 import { listSchema } from '../lib/schema.ts';
-import { name, usd, type Car } from '../lib/specs.ts';
+import { and, lead as leaders, name, usd, type Car } from '../lib/specs.ts';
 const { t } = Astro.props as { t: Type };
 const list = cars.filter((c) => t.groups.includes(c.group));
 const mine = pairs.filter((p) => t.groups.includes(byId(p.a).group));
 const reads = (await articles('guides')).filter((a) => a.data.types.includes(t.path));
 const truck = t.path === '/trucks/', ev = t.path === '/electric/';
 const say = t.name === 'SUVs' ? 'SUVs' : t.name.toLowerCase(), one = t.path === '/sedans/' ? 'car' : say.replace(/s$/i, '');
-const and = (l: string[]) => (l.length < 3 ? l.join(' and ') : `${l.slice(0, -1).join(', ')} and ${l.at(-1)}`);
-/** The leaders for one number, ties included. */
-const lead = (get: (c: Car) => number | null | undefined, low = false) => { const v = list.filter((c) => get(c) != null), best = Math[low ? 'min' : 'max'](...v.map((c) => get(c)!)); return { best, who: v.filter((c) => get(c) === best) }; };
+const lead = (get: (c: Car) => number | null | undefined, low = false) => leaders(list, get, low);
 const price = lead((c) => c.msrp, true), power = lead((c) => c.hp), thrift = ev ? lead((c) => c.evRange) : lead((c) => (c.powertrain === 'electric' ? null : c.mpgCombined)), room = truck ? lead((c) => c.towing) : lead((c) => c.cargoMax ?? c.cargo);
 const lb = (n: number) => n.toLocaleString('en-US'), many = (l: Car[], s: string, p: string) => (l.length > 1 ? p : s);
 const facts: [string, Car[], string][] = [

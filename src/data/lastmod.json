@@ -215,6 +215,10 @@
   "hash": "74df47f8a04f",
   "date": "2026-12-30"
  },
+ "/chevrolet/": {
+  "hash": "68fb0c904521",
+  "date": "2026-12-31"
+ },
  "/compare/ford-f-150-vs-chevrolet-silverado-1500/": {
   "hash": "115c3bc81598",
   "date": "2026-12-30"
@@ -335,6 +339,10 @@
   "hash": "d609e04a93bc",
   "date": "2026-12-31"
  },
+ "/ford/": {
+  "hash": "b8403b7f5caf",
+  "date": "2026-12-31"
+ },
  "/guides/charge-an-ev-at-home/": {
   "hash": "60a05d8b6c2b",
   "date": "2026-12-31"
@@ -363,8 +371,28 @@
   "hash": "d522e72a33cf",
   "date": "2026-12-31"
  },
+ "/honda/": {
+  "hash": "8bbf33bc1562",
+  "date": "2026-12-31"
+ },
+ "/hyundai/": {
+  "hash": "aa5e4f16cd6f",
+  "date": "2026-12-31"
+ },
  "/": {
-  "hash": "7ed1adf4be1d",
+  "hash": "9f31603a2228",
+  "date": "2026-12-31"
+ },
+ "/jeep/": {
+  "hash": "0a5ff270d67c",
+  "date": "2026-12-31"
+ },
+ "/kia/": {
+  "hash": "17443b307597",
+  "date": "2026-12-31"
+ },
+ "/mazda/": {
+  "hash": "e263fb9ab976",
   "date": "2026-12-31"
  },
  "/methodology/": {
@@ -399,12 +427,24 @@
   "hash": "9952ed3317ac",
   "date": "2026-12-31"
  },
+ "/nissan/": {
+  "hash": "2509f98b387f",
+  "date": "2026-12-31"
+ },
  "/privacy/": {
   "hash": "e7c43ad6161e",
   "date": "2026-12-30"
  },
+ "/ram/": {
+  "hash": "6b278a2aaac2",
+  "date": "2026-12-31"
+ },
  "/sedans/": {
   "hash": "dbb1d6ef6b97",
+  "date": "2026-12-31"
+ },
+ "/subaru/": {
+  "hash": "3282def89bc0",
   "date": "2026-12-31"
  },
  "/suvs/": {
@@ -415,8 +455,20 @@
   "hash": "accbc49b3d50",
   "date": "2026-12-30"
  },
+ "/tesla/": {
+  "hash": "240c9096debc",
+  "date": "2026-12-31"
+ },
+ "/toyota/": {
+  "hash": "890123e8d7d0",
+  "date": "2026-12-31"
+ },
  "/trucks/": {
   "hash": "822fcd0b3c33",
+  "date": "2026-12-31"
+ },
+ "/volkswagen/": {
+  "hash": "24fdb055831d",
   "date": "2026-12-31"
  }
 }

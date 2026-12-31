@@ -19,6 +19,10 @@ export const TYPES: Type[] = [
   { path: '/electric/', name: 'Electric cars', short: 'Electric', groups: ['Electric cars'], face: 'hyundai-ioniq-5', icon: 'ev', title: 'Compare Electric Cars: Range, Price and Space', intro: 'Range, efficiency and price of popular EVs, with the same numbers for each one.' },
   { path: '/minivans/', name: 'Minivans', short: 'Minivans', groups: ['Minivans'], face: 'honda-odyssey', icon: 'van', title: 'Compare Minivans: Prices, MPG and Cargo Space', intro: 'Room for the whole family, with very different priorities: cargo space or fuel economy.' },
 ];
+/** The brands that have a car here, the ones with most cars first. A brand gets its page, /ford/, with its first car. */
+export const makeSlug = (make: string) => make.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+export const MAKES = [...new Set(cars.map((c) => c.make))].map((make) => ({ make, path: `/${makeSlug(make)}/`, cars: cars.filter((c) => c.make === make).sort((a, b) => a.msrp! - b.msrp!) })).sort((a, b) => b.cars.length - a.cars.length || a.make.localeCompare(b.make));
+export type Make = (typeof MAKES)[number];
 export const typeOf = (c: Car) => TYPES.find((t) => t.groups.includes(c.group))!;
 
 /** Keeps names such as CR-V and F-150 on one line. */

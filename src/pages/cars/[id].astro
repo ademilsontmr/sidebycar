@@ -6,7 +6,7 @@ import PairCard from '../../components/PairCard.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import { list } from '../../lib/articles.ts';
 import Table from '../../components/Table.astro';
-import { byId, cars, GROUPS, pairs, slug, typeOf, unbroken } from '../../lib/data.ts';
+import { byId, cars, GROUPS, makeSlug, pairs, slug, typeOf, unbroken } from '../../lib/data.ts';
 import { mpgUnit, name, usd, type Car } from '../../lib/specs.ts';
 import { carSchema } from '../../lib/schema.ts';
 export const getStaticPaths = () => cars.map((c) => ({ params: { id: c.id }, props: { c } }));
@@ -33,6 +33,7 @@ const labels: Record<string, string> = { price: 'Price', specs: 'Specs', mpg: 'F
   {news.length > 0 && <section class="block"><h2>{c.model} news</h2><div class="grid">{news.map((a) => <ArticleCard a={a} />)}</div></section>}
   <section class="block"><h2>Specs</h2><Table cars={[c]} /></section>
   {rivals.length > 0 && <section class="block"><h2>Compare the {c.model} with</h2><div class="sort" style="margin:0">{rivals.map((r) => <a class="chip" href={`/compare/?cars=${c.id},${r.id}`} rel="nofollow">{name(r)}</a>)}</div></section>}
+  <p class="all-make"><a href={`/${makeSlug(c.make)}/`}>All {c.make} models</a></p>
   <section class="block"><h2>Sources</h2><ul class="src">{Object.entries(c.sources).map(([k, u]) => <li>{labels[k] ?? k}: <a href={u} rel="nofollow noopener">{new URL(u).hostname.replace('www.', '')}</a></li>)}</ul></section>
   </div>
 </Base>

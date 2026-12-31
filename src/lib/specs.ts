@@ -143,6 +143,11 @@ export function yearlyFuel(c: Car, i: FuelInput): number | null {
   return c.powertrain === 'electric' ? (i.miles / c.mpgCombined) * 33.7 * i.kwh : (i.miles / c.mpgCombined) * i.gas;
 }
 
+/** The leaders of a list for one number, ties included. */
+export const lead = (list: Car[], get: (c: Car) => number | null | undefined, low = false) => { const v = list.filter((c) => get(c) != null), best = Math[low ? 'min' : 'max'](...v.map((c) => get(c)!)); return { best, who: v.filter((c) => get(c) === best), of: v.length }; };
+/** "A, B and C" */
+export const and = (l: string[]) => (l.length < 3 ? l.join(' and ') : `${l.slice(0, -1).join(', ')} and ${l.at(-1)}`);
+
 /** Three quick facts for each of two cars, with the better one marked. */
 export function duelFacts(a: Car, b: Car): [string, string] {
   const two = [a, b];
