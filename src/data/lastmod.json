@@ -1,6 +1,6 @@
 {
  "/about/": {
-  "hash": "8ac60b23c23f",
+  "hash": "3197fa2b3fc1",
   "date": "2026-12-31"
  },
  "/acura/": {
@@ -184,7 +184,7 @@
   "date": "2026-12-31"
  },
  "/cars/chevrolet-tahoe/": {
-  "hash": "50ad06cd015a",
+  "hash": "fa5c1c37d347",
   "date": "2026-12-31"
  },
  "/cars/chevrolet-trailblazer/": {
@@ -380,7 +380,7 @@
   "date": "2026-12-31"
  },
  "/cars/": {
-  "hash": "f04c795ebb7b",
+  "hash": "a954ecaafaf1",
   "date": "2026-12-31"
  },
  "/cars/infiniti-qx60/": {
@@ -752,7 +752,7 @@
   "date": "2026-12-31"
  },
  "/cars/toyota-land-cruiser/": {
-  "hash": "971de5c17338",
+  "hash": "4028742d370a",
   "date": "2026-12-31"
  },
  "/cars/toyota-prius/": {
@@ -761,6 +761,10 @@
  },
  "/cars/toyota-rav4/": {
   "hash": "220c242e4ae2",
+  "date": "2026-12-31"
+ },
+ "/cars/toyota-sequoia/": {
+  "hash": "27266cb0ad99",
   "date": "2026-12-31"
  },
  "/cars/toyota-sienna/": {
@@ -812,7 +816,7 @@
   "date": "2026-12-31"
  },
  "/chevrolet/": {
-  "hash": "1c5b844e9a4a",
+  "hash": "ef93db2395d0",
   "date": "2026-12-31"
  },
  "/chrysler/": {
@@ -1184,7 +1188,7 @@
   "date": "2026-12-31"
  },
  "/compare/": {
-  "hash": "130c38938af7",
+  "hash": "294f5edd7671",
   "date": "2026-12-31"
  },
  "/compare/infiniti-qx60-vs-nissan-pathfinder/": {
@@ -1523,6 +1527,10 @@
   "hash": "27ab115bdf4c",
   "date": "2026-12-31"
  },
+ "/compare/toyota-sequoia-vs-chevrolet-tahoe/": {
+  "hash": "b78d8693a599",
+  "date": "2026-12-31"
+ },
  "/compare/toyota-tacoma-vs-ford-ranger/": {
   "hash": "ab10eb389495",
   "date": "2026-12-31"
@@ -1740,7 +1748,7 @@
   "date": "2026-12-31"
  },
  "/suvs/": {
-  "hash": "1701d40e5e5b",
+  "hash": "1637bdc25641",
   "date": "2026-12-31"
  },
  "/terms/": {
@@ -1752,7 +1760,7 @@
   "date": "2026-12-31"
  },
  "/toyota/": {
-  "hash": "904dae7895c3",
+  "hash": "c7def927e9ce",
   "date": "2026-12-31"
  },
  "/trucks/": {

@@ -5948,5 +5948,34 @@
     "With destination, the X5 comes to $73,550 and the GLE to $69,850. All-wheel drive is standard in both. They can pull almost the same, up to 7,710 lb for the BMW and 7,700 for the Mercedes. NHTSA hasn't rated either of these 2027 models."
    ]
   ]
+ },
+ {
+  "a": "toyota-sequoia",
+  "b": "chevrolet-tahoe",
+  "summary": "The Tahoe LS costs $8,600 less and has more room in back. The Sequoia SR5 brings 82 more hp, standard 4WD and a higher tow rating.",
+  "pickA": [
+   "You tow a heavy boat or camper",
+   "You need four-wheel drive and don't want to option it",
+   "You want hybrid power and a better mpg estimate"
+  ],
+  "pickB": [
+   "You want to spend less up front",
+   "Your third-row riders travel with a lot of luggage",
+   "You want published NHTSA crash stars"
+  ],
+  "text": [
+   [
+    "Power and towing favor the Toyota",
+    "The Sequoia's twin-turbo V6 hybrid makes 437 hp and 583 lb-ft. The Tahoe's 5.3L V8 makes 355 and 383. If you pull a trailer up long grades, you'll care about that second pair of numbers.\n\nRatings are 9,120 lb for the Sequoia SR5 and 8,400 for the Tahoe, and the Chevy needs 2WD plus its Max Trailering Package to get there."
+   ],
+   [
+    "The Tahoe is the roomier one",
+    "With every seat up, you get 25.5 cubic feet in the Chevy and 22.3 in the Toyota. With the rear rows folded it's 122.7 against 86.9, a big gap if you haul furniture or large dogs.\n\nSecond-row legroom is 42.0 inches in the Chevy and 39.2 in the Toyota. The Tahoe is also 3.2 inches longer, so check your garage."
+   ],
+   [
+    "What you pay at the dealer and the pump",
+    "With destination, the Sequoia SR5 is $72,095 and the Tahoe LS is $63,495. The Toyota includes four-wheel drive, while this Tahoe drives the rear wheels.\n\nThe mpg estimates are 20 combined for the Sequoia and 17 for the Tahoe. Both are thirsty, and a 3 mpg difference won't quickly repay the higher price. NHTSA gives the Tahoe five stars overall and has no rating yet for the 2027 Sequoia."
+   ]
+  ]
  }
 ]

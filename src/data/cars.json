@@ -11658,5 +11658,60 @@
    0.631,
    1.778
   ]
+ },
+ {
+  "id": "toyota-sequoia",
+  "year": 2027,
+  "make": "Toyota",
+  "model": "Sequoia",
+  "version": "SR5 4WD",
+  "group": "Three-row SUVs",
+  "powertrain": "hybrid",
+  "msrp": 69900,
+  "destination": 2195,
+  "hp": 437,
+  "torque": 583,
+  "engine": "3.4L twin-turbo V6 hybrid",
+  "transmission": "10-speed automatic",
+  "drive": "4WD",
+  "awd": "standard",
+  "mpgCity": 19,
+  "mpgHwy": 22,
+  "mpgCombined": 20,
+  "evRange": null,
+  "seats": 8,
+  "cargo": 22.3,
+  "cargoMax": 86.9,
+  "legroomRear": 39.2,
+  "groundClearance": 8.6,
+  "towing": 9120,
+  "length": 208.1,
+  "width": 79.8,
+  "height": 75.4,
+  "wheelbase": 122,
+  "curbWeight": 6030,
+  "otherPowertrains": null,
+  "warrantyBasic": "3 yr / 36,000 mi",
+  "warrantyPowertrain": "5 yr / 60,000 mi",
+  "safety": null,
+  "notes": [
+   "The SR5 has eight seats and the line's top tow rating, 9,120 lb.",
+   "With the third row up you get 22.3 cu ft of cargo space, against 86.9 cu ft behind the front seats."
+  ],
+  "photo": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/jellies/relative/2027/sequoia/base.png?wid=900&fmt=png-alpha",
+  "photoYear": 2027,
+  "sources": {
+   "price": "https://engage.toyota.com/static/sourcebooks/2027/sequoia_sourcebook.pdf",
+   "specs": "https://engage.toyota.com/static/sourcebooks/2027/sequoia_sourcebook.pdf",
+   "mpg": "https://engage.toyota.com/static/sourcebooks/2027/sequoia_sourcebook.pdf",
+   "safety": "https://www.nhtsa.gov/ratings"
+  },
+  "photoBox": [
+   0.117,
+   0.094,
+   0.915,
+   0.871,
+   2.353
+  ]
  }
 ]
