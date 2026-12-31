@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 const read = (f) => JSON.parse(readFileSync(new URL(`../src/data/${f}`, import.meta.url)));
 const cars = read('cars.json'), pairs = read('pairs.json'), bad = [];
-const range = { msrp: [18000, 90000], destination: [900, 3500], hp: [100, 800], torque: [90, 800], mpgCity: [12, 150], mpgHwy: [15, 140], mpgCombined: [14, 145], evRange: [150, 450], seats: [4, 9], cargo: [8, 60], cargoMax: [30, 160], legroomRear: [28, 48], groundClearance: [4, 14], towing: [1000, 14000], length: [160, 250], width: [68, 84], height: [54, 82], wheelbase: [98, 160], curbWeight: [2600, 6000], bedLength: [48, 100], maxPayload: [1000, 3500] };
+const range = { msrp: [18000, 130000], destination: [900, 3500], hp: [100, 1050], torque: [90, 1100], mpgCity: [12, 150], mpgHwy: [15, 140], mpgCombined: [14, 145], evRange: [150, 520], seats: [4, 9], cargo: [8, 60], cargoMax: [25, 170], legroomRear: [28, 48], groundClearance: [4, 14], towing: [1000, 14000], length: [160, 250], width: [68, 84], height: [50, 84], wheelbase: [98, 160], curbWeight: [2500, 9500], bedLength: [48, 100], maxPayload: [1000, 3500] };
 const ids = new Set();
 for (const c of cars) {
   if (ids.has(c.id)) bad.push(`${c.id}: repeated`); ids.add(c.id);

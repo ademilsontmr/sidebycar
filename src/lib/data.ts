@@ -16,8 +16,8 @@ export const TYPES: Type[] = [
   { path: '/suvs/', name: 'SUVs', short: 'SUVs', groups: ['Small SUVs', 'Midsize SUVs', 'Three-row SUVs'], face: 'toyota-4runner', icon: 'suv', title: 'Compare SUVs: Prices, MPG and Cargo Space', intro: 'From small crossovers to three-row family haulers. Sort by what matters to you, then compare any two.' },
   { path: '/sedans/', name: 'Sedans', short: 'Sedans', groups: ['Sedans and hatchbacks'], face: 'toyota-camry', icon: 'sedan', title: 'Compare Sedans and Hatchbacks: Prices and MPG', intro: 'The cheapest way into a new car, and usually the cheapest to fuel.' },
   { path: '/trucks/', name: 'Trucks', short: 'Trucks', groups: ['Pickup trucks'], face: 'ford-f-150', icon: 'truck', title: 'Compare Pickup Trucks: Towing, Payload and Price', intro: 'Full-size, midsize and compact pickups, all in crew cab form so the numbers line up.' },
-  { path: '/electric/', name: 'Electric cars', short: 'Electric', groups: ['Electric cars'], face: 'hyundai-ioniq-5', icon: 'ev', title: 'Compare Electric Cars: Range, Price and Space', intro: 'Range, efficiency and price for four of the most popular EVs.' },
-  { path: '/minivans/', name: 'Minivans', short: 'Minivans', groups: ['Minivans'], face: 'honda-odyssey', icon: 'van', title: 'Compare Minivans: Honda Odyssey and Toyota Sienna', intro: 'Two eight-seat vans with very different priorities: cargo space or fuel economy.' },
+  { path: '/electric/', name: 'Electric cars', short: 'Electric', groups: ['Electric cars'], face: 'hyundai-ioniq-5', icon: 'ev', title: 'Compare Electric Cars: Range, Price and Space', intro: 'Range, efficiency and price of popular EVs, with the same numbers for each one.' },
+  { path: '/minivans/', name: 'Minivans', short: 'Minivans', groups: ['Minivans'], face: 'honda-odyssey', icon: 'van', title: 'Compare Minivans: Prices, MPG and Cargo Space', intro: 'Room for the whole family, with very different priorities: cargo space or fuel economy.' },
 ];
 export const typeOf = (c: Car) => TYPES.find((t) => t.groups.includes(c.group))!;
 
