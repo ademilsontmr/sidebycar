@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import CarCard from '../../components/CarCard.astro';
+import CarGrid from '../../components/CarGrid.astro';
 import { cars, GROUPS } from '../../lib/data.ts';
 import { listSchema } from '../../lib/schema.ts';
 import { name } from '../../lib/specs.ts';
@@ -10,7 +10,7 @@ const anchor = (g: string) => g.toLowerCase().replace(/\W+/g, '-');
   <div class="wrap"><h1 style="margin-top:1rem">All the cars we compare</h1><p class="lead">{cars.length} popular models, with the starting price of the version we compare.</p>
   <div class="find"><label for="find">Find a car</label><input type="search" id="find" placeholder="Try Toyota, CR-V or hybrid" autocomplete="off" spellcheck="false"><p id="none" role="status"></p></div>
   <nav class="jump" aria-label="On this page">Jump to {GROUPS.map((g) => <a href={`#${anchor(g)}`}>{g}</a>)}</nav>
-  {GROUPS.map((g) => <section class="block" id={anchor(g)}><h2>{g}</h2><div class="cars">{cars.filter((c) => c.group === g).map((c) => <CarCard c={c} />)}</div></section>)}
+  {GROUPS.map((g) => <section class="block" id={anchor(g)}><h2>{g}</h2><CarGrid cars={cars.filter((c) => c.group === g)} /></section>)}
   <p class="credit" style="margin-top:1.5rem">Photos: manufacturers. The version pictured can differ from the one compared.</p></div>
 </Base>
 <script>
@@ -22,7 +22,7 @@ const words = new Map(cars.map((c) => [c.id, plain(`${name(c)} ${name(c).replace
 const box = document.querySelector<HTMLInputElement>('#find')!, none = document.getElementById('none')!, jump = document.querySelector<HTMLElement>('.jump')!;
 const run = () => {
   const q = plain(box.value).split(' ').filter(Boolean); let n = 0;
-  document.querySelectorAll<HTMLElement>('.cars').forEach((g) => { let any = 0; g.querySelectorAll<HTMLElement>('.carcard').forEach((c) => { const ok = q.every((w) => words.get(c.dataset.id!)!.includes(w)); c.hidden = !ok; any += +ok; }); g.parentElement!.hidden = !any; n += any; });
+  document.querySelectorAll<HTMLElement>('.cars').forEach((g) => { let any = 0; g.querySelectorAll<HTMLElement>('.carcard').forEach((c) => { const ok = q.every((w) => words.get(c.dataset.id!)!.includes(w)); c.hidden = !ok; any += +ok; }); g.toggleAttribute('data-all', q.length > 0); g.dispatchEvent(new Event('relist')); g.parentElement!.hidden = !any; n += any; });
   jump.hidden = q.length > 0; none.textContent = !q.length ? '' : n ? `${n} ${n === 1 ? 'car' : 'cars'} found` : 'No car matches. Try a brand or a shorter name.';
 };
 box.addEventListener('input', run); addEventListener('pageshow', run);

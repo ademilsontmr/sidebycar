@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import CarCard from './CarCard.astro';
+import CarGrid from './CarGrid.astro';
 import ArticleCard from './ArticleCard.astro';
 import { list as articles } from '../lib/articles.ts';
 import PairCard from './PairCard.astro';
@@ -31,7 +31,7 @@ const sorts = [['price', 'Lowest price'], ['mpg', ev ? 'Longest range' : 'Best m
   <div class="wrap"><h1 style="margin-top:1rem">Compare {say}</h1><p class="lead">{t.intro}</p>
   <div class="slide"><div class="sort" role="group" aria-label="Sort cars">{sorts.map(([k, l]) => <button class="chip" type="button" data-sort={k} aria-pressed="false">{l}</button>)}</div><button type="button" class="next" aria-label="Show more sorting options" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>
   {t.groups.length > 1 && <nav class="jump" aria-label="On this page">Jump to {t.groups.map((g) => <a href={`#${anchor(g)}`}>{g}</a>)}<a href="#compared">Comparisons</a></nav>}
-  {t.groups.map((g) => <section id={anchor(g)} class="block" style={t.groups.length < 2 ? 'padding-top:.25rem' : 'padding-top:1.25rem'}><h2 class={t.groups.length > 1 ? undefined : 'sr'}>{g}</h2><div class="cars">{list.filter((c) => c.group === g).map((c) => <CarCard c={c} />)}</div></section>)}
+  {t.groups.map((g) => <section id={anchor(g)} class="block" style={t.groups.length < 2 ? 'padding-top:.25rem' : 'padding-top:1.25rem'}><h2 class={t.groups.length > 1 ? undefined : 'sr'}>{g}</h2><CarGrid cars={list.filter((c) => c.group === g)} /></section>)}
   {mine.length > 0 && <section class="block" id="compared"><h2>{t.name} compared</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
   <section class="block"><h2>Quick answers</h2><div class="picks">{facts.map(([q, who, rest]) => <div class="card"><h3>{q}</h3><p>The {and(who.map(name))} {rest}</p></div>)}</div><p class="credit">Among the {list.length} {one === 'car' ? 'cars' : say} on this page, in the version we compare. <a href="/methodology/">Where the data comes from</a></p></section>
   {reads.length > 0 && <section class="block"><h2>Guides for {say}</h2><div class="grid rail">{reads.map((a) => <ArticleCard a={a} />)}</div></section>}
@@ -46,5 +46,5 @@ new ResizeObserver(arrow).observe(row);
 document.fonts?.ready.then(arrow);
 next.addEventListener('click', () => row.scrollBy({ left: row.clientWidth * 0.7, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }));
 const b = [...document.querySelectorAll<HTMLButtonElement>('[data-sort]')];
-b.forEach((x) => x.addEventListener('click', () => { const k = x.dataset.sort!; b.forEach((y) => y.setAttribute('aria-pressed', String(x === y))); document.querySelectorAll('.cars').forEach((g) => g.append(...[...g.children].sort((m, n) => { const v = (e: Element) => +((e as HTMLElement).dataset[k] || 0); return k === 'price' ? v(m) - v(n) : v(n) - v(m); }))); }));
+b.forEach((x) => x.addEventListener('click', () => { const k = x.dataset.sort!; b.forEach((y) => y.setAttribute('aria-pressed', String(x === y))); document.querySelectorAll('.cars').forEach((g) => { g.append(...[...g.querySelectorAll('.carcard')].sort((m, n) => { const v = (e: Element) => +((e as HTMLElement).dataset[k] || 0); return k === 'price' ? v(m) - v(n) : v(n) - v(m); })); g.dispatchEvent(new Event('relist')); }); }));
 </script>

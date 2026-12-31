@@ -1,0 +1,22 @@
+---
+import CarCard from './CarCard.astro';
+import type { Car } from '../lib/specs.ts';
+const { cars } = Astro.props as { cars: Car[] };
+---
+<div class="cars byeight">{cars.map((c) => <CarCard c={c} />)}</div>
+<script>
+// Eight cars at a time, and eight more on each click. A search shows every match.
+const STEP = 8;
+document.querySelectorAll<HTMLElement>('.byeight').forEach((g) => {
+  let shown = STEP; const list = () => [...g.querySelectorAll<HTMLElement>('.carcard')];
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'more'; g.after(b);
+  const draw = () => {
+    const all = g.hasAttribute('data-all'), cards = list(), left = all ? 0 : cards.length - shown;
+    cards.forEach((c, i) => c.classList.toggle('off', !all && i >= shown));
+    b.hidden = left <= 0; b.textContent = `Show ${Math.min(STEP, left)} more`;
+    const h = g.parentElement!.querySelector('h2')?.textContent; if (h) b.setAttribute('aria-label', `${b.textContent} ${h.toLowerCase().replace('suv', 'SUV')}`);
+  };
+  b.onclick = () => { const next = list()[shown]; shown += STEP; draw(); next?.querySelector('a')?.focus({ preventScroll: true }); };
+  g.addEventListener('relist', draw); draw(); g.classList.add('live');
+});
+</script>
