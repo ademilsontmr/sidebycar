@@ -1,0 +1,6 @@
+---
+import Photo from './Photo.astro';
+import { byId, slug, title } from '../lib/data.ts';
+const { p } = Astro.props;
+---
+<a class="card pair" href={`/compare/${slug(p)}/`}><span class="two"><Photo car={byId(p.a)} /><Photo car={byId(p.b)} /><span class="vs" aria-hidden="true">VS</span></span><h3>{title(p)}</h3><p>{p.summary}</p></a>

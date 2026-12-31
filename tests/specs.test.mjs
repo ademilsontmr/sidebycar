@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { SECTIONS, winners, yearlyFuel, tableHtml } from '../src/lib/specs.ts';
+const row = (k) => SECTIONS.flatMap((s) => s.rows).find((r) => r.key === k);
+const car = (o) => ({ id: 'x', make: 'M', model: 'X', year: 2026, version: 'V', powertrain: 'gas', ...o });
+test('lower price wins, higher mpg wins', () => { const c = [car({ msrp: 30000, mpgCombined: 30 }), car({ msrp: 29000, mpgCombined: 28 })]; assert.deepEqual(winners(row('msrp'), c), [1]); assert.deepEqual(winners(row('mpgCombined'), c), [0]); });
+test('no winner on a tie or a missing value', () => { assert.deepEqual(winners(row('hp'), [car({ hp: 190 }), car({ hp: 190 })]), []); assert.deepEqual(winners(row('hp'), [car({ hp: 190 }), car({ hp: null })]), []); });
+test('two of three can share a win', () => assert.deepEqual(winners(row('hp'), [car({ hp: 200 }), car({ hp: 200 }), car({ hp: 150 })]), [0, 1]));
+test('mpg and MPGe are never ranked together', () => assert.deepEqual(winners(row('mpgCombined'), [car({ mpgCombined: 30 }), car({ mpgCombined: 110, powertrain: 'electric' })]), []));
+test('yearly fuel cost', () => { const i = { miles: 12000, gas: 3, kwh: .2 }; assert.equal(yearlyFuel(car({ mpgCombined: 30 }), i), 1200); assert.equal(Math.round(yearlyFuel(car({ mpgCombined: 100, powertrain: 'electric' }), i)), 809); });
+test('table escapes text', () => assert.ok(!tableHtml([car({ engine: '<b>x' }), car({})]).includes('<b>x')));

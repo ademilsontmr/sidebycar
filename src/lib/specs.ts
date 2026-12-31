@@ -1,0 +1,147 @@
+// One definition of every row, shared by the static pages, the interactive tool and the tests.
+export interface Car {
+  id: string; make: string; model: string; group: string; year: number; photo: string | null; photoYear: number | null; photoBox: number[] | null; version: string;
+  powertrain: 'gas' | 'hybrid' | 'plug-in hybrid' | 'electric';
+  msrp: number | null; destination: number | null; hp: number | null; torque: number | null; engine: string | null; transmission: string | null;
+  drive: string | null; awd: 'standard' | 'optional' | 'no' | null;
+  mpgCity: number | null; mpgHwy: number | null; mpgCombined: number | null; evRange: number | null;
+  seats: number | null; cargo: number | null; cargoMax: number | null; bedLength?: number | null; maxPayload?: number | null;
+  legroomRear: number | null; groundClearance: number | null; towing: number | null;
+  length: number | null; width: number | null; height: number | null; wheelbase: number | null; curbWeight: number | null;
+  otherPowertrains: string | null; warrantyBasic: string | null; warrantyPowertrain: string | null;
+  safety: { overall: number | null; front: number | null; side: number | null; rollover: number | null } | null;
+  notes: string[]; sources: Record<string, string>;
+}
+export interface Row { key: string; label: string; get: (c: Car) => number | string | null; show?: (v: number, c: Car) => string; better?: 'high' | 'low'; }
+
+const n = (d = 0) => (v: number) => v.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+export const usd = (v: number) => '$' + Math.round(v).toLocaleString('en-US');
+const unit = (u: string, d = 0) => (v: number) => `${n(d)(v)} ${u}`;
+const stars = (v: number) => `${v} of 5 stars`;
+export const name = (c: Car) => `${c.make} ${c.model}`;
+export const mpgUnit = (c: Car) => (c.powertrain === 'electric' ? 'MPGe' : 'mpg');
+const awd = { standard: 'Standard', optional: 'Available', no: 'Not offered' };
+const fuel = { gas: 'Gas', hybrid: 'Hybrid', 'plug-in hybrid': 'Plug-in hybrid', electric: 'Electric' };
+
+export const SECTIONS: { id: string; title: string; rows: Row[] }[] = [
+  { id: 'price', title: 'Price', rows: [
+    { key: 'msrp', label: 'Starting MSRP', get: (c) => c.msrp, show: usd, better: 'low' },
+    { key: 'destination', label: 'Destination fee', get: (c) => c.destination, show: usd, better: 'low' },
+    { key: 'total', label: 'MSRP plus destination', get: (c) => (c.msrp && c.destination ? c.msrp + c.destination : null), show: usd, better: 'low' },
+  ] },
+  { id: 'fuel', title: 'Fuel economy', rows: [
+    { key: 'powertrain', label: 'Powertrain', get: (c) => fuel[c.powertrain] },
+    { key: 'mpgCombined', label: 'Combined', get: (c) => c.mpgCombined, show: (v, c) => `${v} ${mpgUnit(c)}`, better: 'high' },
+    { key: 'mpgCity', label: 'City', get: (c) => c.mpgCity, show: (v, c) => `${v} ${mpgUnit(c)}`, better: 'high' },
+    { key: 'mpgHwy', label: 'Highway', get: (c) => c.mpgHwy, show: (v, c) => `${v} ${mpgUnit(c)}`, better: 'high' },
+    { key: 'evRange', label: 'Electric range', get: (c) => c.evRange, show: unit('mi'), better: 'high' },
+  ] },
+  { id: 'performance', title: 'Performance', rows: [
+    { key: 'hp', label: 'Horsepower', get: (c) => c.hp, show: unit('hp'), better: 'high' },
+    { key: 'torque', label: 'Torque', get: (c) => c.torque, show: unit('lb-ft'), better: 'high' },
+    { key: 'engine', label: 'Engine', get: (c) => c.engine },
+    { key: 'transmission', label: 'Transmission', get: (c) => c.transmission },
+    { key: 'drive', label: 'Drive (this version)', get: (c) => c.drive },
+    { key: 'awd', label: 'All-wheel or 4-wheel drive', get: (c) => (c.awd ? awd[c.awd] : null) },
+    { key: 'towing', label: 'Maximum towing (model line)', get: (c) => c.towing, show: unit('lb'), better: 'high' },
+    { key: 'other', label: 'Other powertrains', get: (c) => c.otherPowertrains },
+  ] },
+  { id: 'space', title: 'Space', rows: [
+    { key: 'seats', label: 'Seats', get: (c) => c.seats, show: n(), better: 'high' },
+    { key: 'cargo', label: 'Cargo behind last row', get: (c) => c.cargo, show: unit('cu ft', 1), better: 'high' },
+    { key: 'cargoMax', label: 'Cargo, seats folded', get: (c) => c.cargoMax, show: unit('cu ft', 1), better: 'high' },
+    { key: 'bedLength', label: 'Bed length', get: (c) => c.bedLength ?? null, show: unit('in', 1), better: 'high' },
+    { key: 'maxPayload', label: 'Maximum payload (model line)', get: (c) => c.maxPayload ?? null, show: unit('lb'), better: 'high' },
+    { key: 'legroomRear', label: 'Second-row legroom', get: (c) => c.legroomRear, show: unit('in', 1), better: 'high' },
+  ] },
+  { id: 'dimensions', title: 'Dimensions', rows: [
+    { key: 'length', label: 'Length', get: (c) => c.length, show: unit('in', 1) },
+    { key: 'width', label: 'Width', get: (c) => c.width, show: unit('in', 1) },
+    { key: 'height', label: 'Height', get: (c) => c.height, show: unit('in', 1) },
+    { key: 'wheelbase', label: 'Wheelbase', get: (c) => c.wheelbase, show: unit('in', 1) },
+    { key: 'groundClearance', label: 'Ground clearance', get: (c) => c.groundClearance, show: unit('in', 1), better: 'high' },
+    { key: 'curbWeight', label: 'Curb weight', get: (c) => c.curbWeight, show: unit('lb') },
+  ] },
+  { id: 'safety', title: 'NHTSA crash ratings', rows: [
+    { key: 's-overall', label: 'Overall', get: (c) => c.safety?.overall ?? null, show: stars, better: 'high' },
+    { key: 's-front', label: 'Front crash', get: (c) => c.safety?.front ?? null, show: stars, better: 'high' },
+    { key: 's-side', label: 'Side crash', get: (c) => c.safety?.side ?? null, show: stars, better: 'high' },
+    { key: 's-roll', label: 'Rollover', get: (c) => c.safety?.rollover ?? null, show: stars, better: 'high' },
+  ] },
+  { id: 'warranty', title: 'Warranty', rows: [
+    { key: 'warrantyBasic', label: 'Basic', get: (c) => c.warrantyBasic },
+    { key: 'warrantyPowertrain', label: 'Powertrain', get: (c) => c.warrantyPowertrain },
+  ] },
+];
+
+export const text = (r: Row, c: Car) => { const v = r.get(c); return v == null ? null : typeof v === 'number' ? r.show!(v, c) : v; };
+
+/** Indexes of the cars that win a row. Nobody wins a tie of everyone, or a row where a value is missing. */
+export function winners(r: Row, cars: Car[]): number[] {
+  if (!r.better || cars.length < 2) return [];
+  const v = cars.map((c) => r.get(c));
+  if (v.some((x) => typeof x !== 'number')) return [];
+  // MPG and MPGe are different scales, so they are never ranked against each other.
+  if (r.key.startsWith('mpg') && new Set(cars.map(mpgUnit)).size > 1) return [];
+  const best = Math[r.better === 'high' ? 'max' : 'min'](...(v as number[]));
+  const won = v.flatMap((x, i) => (x === best ? [i] : []));
+  return won.length === cars.length ? [] : won;
+}
+
+export const esc = (s: string) => s.replace(/[&<>"]/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[m]!);
+
+/** The maker's studio photo. If it stops loading, a plain label takes its place. */
+export function photoHtml(c: Pick<Car, 'photo' | 'photoBox' | 'make' | 'model'>, eager = false): string {
+  const blank = '<span class="nophoto">Photo not available</span>';
+  if (!c.photo) return `<span class="ph">${blank}</span>`;
+  return `<span class="ph"><img src="${esc(c.photo)}" alt="${esc(`${c.make} ${c.model}`)}" style="${fit(c.photoBox)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML='<span class=&quot;nophoto&quot;>Photo not available</span>'"></span>`;
+}
+
+/** Places the photo in a 2:1 frame so every car has the same size and stands on the same line. */
+export function fit(box: number[] | null): string {
+  if (!box) return 'width:100%;height:100%;object-fit:contain';
+  const [x0, y0, x1, y1, ratio] = box;
+  const width = Math.min(0.92 / (x1 - x0), (0.43 * ratio) / (y1 - y0));
+  const height = (width / ratio) * 2;
+  const pct = (n: number) => `${(n * 100).toFixed(2)}%`;
+  return `width:${pct(width)};height:${pct(height)};left:${pct(0.5 - width * ((x0 + x1) / 2))};top:${pct(0.94 - height * y1)}`;
+}
+
+export function tableHtml(cars: Car[], link = true): string {
+  const head = cars.map((c, i) => `<th scope="col" class="c${i}">${cars.length > 1 ? photoHtml(c) : ''}${link ? `<a href="/cars/${c.id}/">${esc(name(c))}</a>` : esc(name(c))}<small>${c.year} ${esc(c.version)}</small></th>`).join('');
+  const body = SECTIONS.map((s) => {
+    const rows = s.rows.map((r) => {
+      const t = cars.map((c) => text(r, c));
+      if (t.every((x) => x == null)) return '';
+      const w = winners(r, cars);
+      const same = cars.length > 1 && t.every((x) => x === t[0]);
+      return `<tr${same ? ' class="same"' : ''}><th scope="row">${r.label}</th>${t.map((x, i) => `<td class="c${i}${w.includes(i) ? ' win' : ''}">${x == null ? '<span class="na">Not published</span>' : esc(x)}${w.includes(i) ? '<span class="sr"> (better)</span>' : ''}</td>`).join('')}</tr>`;
+    }).join('');
+    return rows ? `<tbody id="${s.id}"><tr class="sec"><th colspan="${cars.length + 1}" scope="rowgroup">${s.title}</th></tr>${rows}</tbody>` : '';
+  }).join('');
+  return `<table class="cmp n${cars.length}"><thead><tr><th scope="col"><span class="sr">Spec</span></th>${head}</tr></thead>${body}</table>`;
+}
+
+export interface FuelInput { miles: number; gas: number; kwh: number; }
+export const FUEL_DEFAULTS: FuelInput = { miles: 12000, gas: 3.25, kwh: 0.17 };
+/** Yearly energy cost. An EV's MPGe converts at 33.7 kWh per gallon, the EPA's figure. */
+export function yearlyFuel(c: Car, i: FuelInput): number | null {
+  if (!c.mpgCombined || c.powertrain === 'plug-in hybrid') return null;
+  return c.powertrain === 'electric' ? (i.miles / c.mpgCombined) * 33.7 * i.kwh : (i.miles / c.mpgCombined) * i.gas;
+}
+
+/** Three quick facts for each of two cars, with the better one marked. */
+export function duelFacts(a: Car, b: Car): [string, string] {
+  const two = [a, b];
+  const range = a.evRange && b.evRange;
+  const rows: [string, (c: Car) => number | null, (c: Car) => string, boolean][] = [
+    ['Price', (c) => c.msrp, (c) => usd(c.msrp!), true],
+    range ? ['Range', (c) => c.evRange ?? null, (c) => `${c.evRange} mi`, false] : ['Combined', (c) => c.mpgCombined, (c) => (c.mpgCombined ? `${c.mpgCombined} ${mpgUnit(c)}` : `${c.evRange} mi range`), false],
+    ['Power', (c) => c.hp, (c) => `${c.hp} hp`, false],
+  ];
+  return two.map((c, i) => rows.map(([label, get, show, low]) => {
+    const mine = get(c), other = get(two[1 - i]);
+    const win = mine != null && other != null && (low ? mine < other : mine > other);
+    return `<div${win ? ' class="win"' : ''}><dt>${label}</dt><dd>${show(c)}${win ? '<span class="sr"> (better)</span>' : ''}</dd></div>`;
+  }).join('')) as [string, string];
+}

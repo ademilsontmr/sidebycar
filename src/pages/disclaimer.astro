@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import Share from '../components/Share.astro';
+import SiteNav from '../components/SiteNav.astro';
+---
+<Base title="Disclaimer: Independent Car Comparison Site" description="SideByCar is independent and not affiliated with or endorsed by any car manufacturer or dealer. Read about names, photos, prices, towing and safety data." crumbs={[['Disclaimer', '/disclaimer/']]}>
+  <div class="wrap">
+  <h1 style="margin-top:1rem">Disclaimer</h1>
+  <p class="lead">We compare cars. We do not make them, sell them or speak for the companies that do.</p>
+  <Share title="Disclaimer" />
+  <div class="aside-grid"><div class="prose">
+  <dl class="tiles four"><div><dt>Official manufacturer site</dt><dd>No</dd></div><div><dt>Endorsed by a brand</dt><dd>No</dd></div><div><dt>Sells cars</dt><dd>No</dd></div><div><dt>Sends your details to dealers</dt><dd>No</dd></div></dl>
+<h2>No connection to manufacturers</h2>
+  <p>SideByCar is independent. It is not owned by, affiliated with, endorsed by or sponsored by any car manufacturer, dealer or government agency. For official information, go to the manufacturer's website.</p>
+  <h2>Names, logos and photos</h2>
+  <p>Brand names, model names and logos are trademarks of their owners. We use them only to identify the cars we compare.</p>
+  <p>Car photos are the manufacturers' own images. They load from the manufacturers' websites and are credited to them. A photo can show a different trim, color or model year from the car in the comparison.</p>
+  <p>If you hold a right and object to something, <a href="/contact/">write to us</a> and we will look at it promptly.</p>
+  <h2>Prices</h2>
+  <p>Prices are the manufacturer's suggested retail price for one version of each car. They leave out taxes, title, registration, dealer fees and options. We show the destination charge separately when we have it. Manufacturers change prices during the year and dealers set their own, so confirm the total before you sign.</p>
+  <h2>Specs and fuel economy</h2>
+  <p>Specs come from manufacturers, government data and car publications, and sources sometimes disagree. Our <a href="/methodology/">methodology</a> explains how we choose. EPA ratings help you compare cars, but your own mileage will vary.</p>
+  <h2>Towing and safety</h2>
+  <p>Towing and payload figures are usually the highest in the model line and can require a certain engine or package. Before you tow or load a vehicle, check the owner's manual and the label on the driver's door frame of that exact vehicle.</p>
+  <p>Crash ratings come from NHTSA and apply to the version tested. A good rating does not mean you cannot be hurt in a crash.</p>
+  <h2>Not professional advice</h2>
+  <p>Nothing here is financial, legal or mechanical advice. Take a test drive, read the contract and ask a professional when the decision needs one.</p>
+  </div>
+  <SiteNav /></div>
+  </div>
+</Base>

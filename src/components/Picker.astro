@@ -1,0 +1,25 @@
+---
+import { byId, cars } from '../lib/data.ts';
+import { duelFacts, name } from '../lib/specs.ts';
+import Photo from './Photo.astro';
+const { a = 'honda-cr-v', b = 'toyota-rav4' } = Astro.props;
+const makes = [...new Set(cars.map((c) => c.make))].sort();
+const slim = cars.map(({ id, photo, photoBox, make, model, msrp, mpgCombined, evRange, powertrain, hp }) => ({ id, photo, photoBox, make, model, msrp, mpgCombined, evRange, powertrain, hp }));
+const start = duelFacts(byId(a), byId(b));
+---
+<form class="duel" action="/compare/" method="get" data-cars={JSON.stringify(slim)}>
+  <div class="two">
+  {[['a', 'First car', a], ['b', 'Second car', b]].map(([id, l, v], i) => <div><div class="face"><Photo car={byId(v)} eager /></div><label for={`p-${id}`}>{l}</label><select id={`p-${id}`} name={id}>{makes.map((m) => <optgroup label={m}>{cars.filter((c) => c.make === m).map((c) => <option value={c.id} selected={c.id === v}>{name(c)}</option>)}</optgroup>)}</select><dl set:html={start[i]} /></div>)}
+  <span class="vs" aria-hidden="true">VS</span>
+  </div>
+  <button class="btn">Compare these cars</button>
+</form>
+<script>
+import { duelFacts, photoHtml, type Car } from '../lib/specs.ts';
+document.querySelectorAll<HTMLFormElement>('.duel').forEach((f) => {
+  const cars = JSON.parse(f.dataset.cars!) as Car[], sel = [...f.querySelectorAll('select')];
+  const show = (only?: EventTarget | null) => { const two = sel.map((s) => cars.find((c) => c.id === s.value)!), facts = duelFacts(two[0], two[1]); sel.forEach((s, i) => { const box = s.parentElement!; if (!only || only === s) box.querySelector('.face')!.innerHTML = photoHtml(two[i], true); box.querySelector('dl')!.innerHTML = facts[i]; }); };
+  f.addEventListener('change', (e) => show(e.target));
+  window.addEventListener('pageshow', () => show());
+});
+</script>

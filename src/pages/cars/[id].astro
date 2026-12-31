@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import Photo from '../../components/Photo.astro';
+import PairCard from '../../components/PairCard.astro';
+import Table from '../../components/Table.astro';
+import { cars, pairs, typeOf, unbroken } from '../../lib/data.ts';
+import { mpgUnit, name, usd } from '../../lib/specs.ts';
+export const getStaticPaths = () => cars.map((c) => ({ params: { id: c.id }, props: { c } }));
+const { c } = Astro.props;
+const t = typeOf(c);
+const mine = pairs.filter((p) => p.a === c.id || p.b === c.id);
+const rivals = cars.filter((x) => x.group === c.group && x.id !== c.id && !mine.some((p) => p.a === x.id || p.b === x.id)).slice(0, 8);
+const line = `The ${c.year} ${name(c)} ${c.version} starts at ${usd(c.msrp!)}, makes ${c.hp} hp and ${c.evRange ? `goes ${c.evRange} miles on a charge` : `is rated at ${c.mpgCombined} ${mpgUnit(c)} combined`}.`;
+const tiles: [string, string][] = [['Starting MSRP', usd(c.msrp!)], c.evRange ? ['Electric range', `${c.evRange} mi`] : ['Combined mpg', `${c.mpgCombined}`], ['Horsepower', `${c.hp} hp`], c.group === 'Pickup trucks' ? ['Maximum towing', `${c.towing!.toLocaleString('en-US')} lb`] : ['Cargo space', `${c.cargo} cu ft`]];
+const labels: Record<string, string> = { price: 'Price', specs: 'Specs', mpg: 'Fuel economy', safety: 'Crash ratings' };
+---
+<Base title={`${c.year} ${name(c)}: Price, MPG and Specs`} description={`${line} See photos, dimensions, cargo space, crash ratings and rivals.`} image={c.photo} crumbs={[[t.name, t.path], [name(c), `/cars/${c.id}/`]]}>
+  <div class="wrap">
+  <div class="car-top"><figure><Photo car={c} eager /><figcaption>{c.photo ? `Photo: ${c.make}.${c.photoYear && c.photoYear !== c.year ? ` ${c.photoYear} model shown.` : ''} Trim and color can differ.` : `${c.make} no longer publishes a photo of the ${c.year} model.`}</figcaption></figure>
+  <div><h1 set:html={unbroken(`${c.year} ${name(c)}`)} /><p class="lead">{line}</p><dl class="tiles">{tiles.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl><a class="btn" href={`/compare/?cars=${c.id}`} rel="nofollow">Compare the {c.model}</a></div></div>
+  {mine.length > 0 && <section class="block"><h2>{c.model} against its rivals</h2><div class="grid">{mine.map((p) => <PairCard p={p} />)}</div></section>}
+  {c.notes.length > 0 && <section class="block"><h2>Worth knowing</h2><ul class="notes">{c.notes.map((n) => <li>{n}</li>)}</ul></section>}
+  <section class="block"><h2>Specs</h2><Table cars={[c]} /></section>
+  {rivals.length > 0 && <section class="block"><h2>Compare the {c.model} with</h2><div class="sort" style="margin:0">{rivals.map((r) => <a class="chip" href={`/compare/?cars=${c.id},${r.id}`} rel="nofollow">{name(r)}</a>)}</div></section>}
+  <section class="block"><h2>Sources</h2><ul class="src">{Object.entries(c.sources).map(([k, u]) => <li>{labels[k] ?? k}: <a href={u} rel="nofollow noopener">{new URL(u).hostname.replace('www.', '')}</a></li>)}</ul></section>
+  </div>
+</Base>

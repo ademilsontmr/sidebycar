@@ -1,0 +1,40 @@
+---
+import Base from '../../layouts/Base.astro';
+import PairCard from '../../components/PairCard.astro';
+import { cars, GROUPS, pairs, byId } from '../../lib/data.ts';
+import { name } from '../../lib/specs.ts';
+const makes = [...new Set(cars.map((c) => c.make))].sort();
+---
+<Base title="Car Comparison Tool: Compare Up to 4 Cars" description="Choose up to four cars and compare photos, price, mpg, horsepower, cargo space, towing, dimensions and NHTSA crash ratings in one table." crumbs={[['Compare', '/compare/']]}>
+  <div class="wrap"><h1 style="margin-top:1rem">Compare up to four cars</h1>
+  <form class="slots" id="tool">{[0, 1, 2, 3].map((i) => <div class="slot empty"><button type="button" class="x" aria-label={`Remove car ${i + 1}`}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="face"><div class="plus"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div></div><label for={`s${i}`}>Car {i + 1}</label><select id={`s${i}`}><option value="">Add a car</option>{makes.map((m) => <optgroup label={m}>{cars.filter((c) => c.make === m).map((c) => <option value={c.id}>{name(c)}</option>)}</optgroup>)}</select></div>)}</form>
+  <p id="full" hidden></p>
+  <div class="cmpbox" id="result" hidden><div class="tools"><label><input type="checkbox" role="switch" class="only"> Hide similarities</label><span class="legend">Better value</span></div><div class="scroll" tabindex="0" role="region" aria-label="Specs table"></div></div>
+  <noscript><p>This tool needs JavaScript. The comparisons below work without it.</p></noscript>
+  <div id="ready">{GROUPS.map((g) => { const l = pairs.filter((p) => byId(p.a).group === g); return l.length > 0 && <section class="block"><h2>{g}</h2><div class="grid">{l.map((p) => <PairCard p={p} />)}</div></section>; })}</div>
+  </div>
+</Base>
+<script>
+import { cars, pairs, slug, title } from '../../lib/data.ts';
+import { photoHtml, tableHtml, type Car } from '../../lib/specs.ts';
+const slots = [...document.querySelectorAll<HTMLElement>('.slot')], sel = slots.map((s) => s.querySelector('select')!), plus = slots[0].querySelector('.face')!.innerHTML;
+const box = document.getElementById('result')!, full = document.getElementById('full')!;
+const q = new URLSearchParams(location.search);
+const start = [...new Set((q.get('cars')?.split(',') ?? [q.get('a'), q.get('b')]).filter((x) => cars.some((c) => c.id === x)))].slice(0, 4) as string[];
+(start.length ? start : ['honda-cr-v', 'toyota-rav4']).forEach((id, i) => (sel[i].value = id));
+function render(save: boolean) {
+  const list = [...new Set(sel.map((s) => s.value).filter(Boolean))].map((id) => cars.find((c) => c.id === id)!) as Car[];
+  slots.forEach((s, i) => { const c = cars.find((x) => x.id === sel[i].value); s.classList.toggle('empty', !c); s.querySelector('.face')!.innerHTML = c ? photoHtml(c, true) : plus; [...sel[i].options].forEach((o) => (o.disabled = !!o.value && o.value !== sel[i].value && list.some((x) => x.id === o.value))); });
+  box.hidden = !list.length;
+  box.querySelector('.scroll')!.innerHTML = list.length ? tableHtml(list) : '';
+  const p = list.length === 2 && pairs.find((x) => list.every((c) => c.id === x.a || c.id === x.b));
+  full.hidden = !p;
+  if (p) { const a = document.createElement('a'); a.href = `/compare/${slug(p)}/`; a.textContent = `Read the full ${title(p)} comparison`; full.replaceChildren(a); }
+  if (save) history.replaceState(null, '', list.length ? `?cars=${list.map((c) => c.id).join(',')}` : location.pathname);
+}
+sel.forEach((s) => s.addEventListener('change', () => render(true)));
+slots.forEach((s, i) => s.querySelector('.x')!.addEventListener('click', () => { sel[i].value = ''; render(true); sel[i].focus(); }));
+document.getElementById('tool')!.addEventListener('submit', (e) => e.preventDefault());
+document.addEventListener('change', (e) => { const t = e.target as HTMLInputElement; if (t.matches('.only')) t.closest('.cmpbox')!.classList.toggle('diff', t.checked); });
+render(false);
+</script>

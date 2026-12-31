@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import { cars } from '../lib/data.ts';
+---
+<Base title="About SideByCar" description="SideByCar is an independent car comparison site for US shoppers. We do not sell cars or take leads." crumbs={[['About', '/about/']]}>
+  <div class="wrap prose">
+  <h1 style="margin-top:1rem">About SideByCar</h1>
+  <p class="lead">A plain way to see how two cars differ before you visit a dealer.</p>
+  <p>SideByCar covers {cars.length} popular models sold in the United States. Each comparison puts the same specs in the same order, shades the better number and says which buyer each car suits.</p>
+  <p>We have not driven these cars, and our comparisons do not pretend otherwise. They rest on published specs and government crash tests. For how a car feels on the road, take a test drive or read a road test.</p>
+  <p>We do not sell cars, and we do not collect your details for dealers. See <a href="/methodology/">where the data comes from</a>.</p>
+  <p>Found a mistake? <a href="/contact/">Write to us</a>.</p>
+  </div>
+</Base>

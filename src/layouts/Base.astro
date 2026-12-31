@@ -1,0 +1,46 @@
+---
+import '@fontsource-variable/montserrat/wght.css';
+import '@fontsource-variable/inter/wght.css';
+import '../styles/site.css';
+import Logo from '../components/Logo.astro';
+import Icon from '../components/Icon.astro';
+import { TYPES } from '../lib/data.ts';
+interface Props { title: string; description: string; crumbs?: [string, string][]; noindex?: boolean; schema?: object[]; image?: string | null; }
+const { title, description, crumbs = [], noindex = false, schema = [], image } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const full = title.length > 48 ? title : `${title} | SideByCar`;
+const graph = [...schema, ...(crumbs.length ? [{ '@type': 'BreadcrumbList', itemListElement: [['Home', '/'] as [string, string], ...crumbs].map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: new URL(u, Astro.site).href })) }] : [])];
+const here = Astro.url.pathname;
+const cur = (u: string) => (here === u || (u === '/compare/' && here.startsWith(u)) ? 'page' : undefined);
+---
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{full}</title><meta name="description" content={description}>
+{noindex ? <meta name="robots" content="noindex"> : <link rel="canonical" href={canonical}>}
+<meta property="og:type" content="website"><meta property="og:site_name" content="SideByCar"><meta property="og:title" content={title}><meta property="og:description" content={description}><meta property="og:url" content={canonical}>{image && <meta property="og:image" content={image}>}
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#0b2d5b">
+{graph.length > 0 && <script is:inline type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')} />}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="/" aria-label="SideByCar home"><Logo /><span>SideBy<b>Car</b></span></a>
+<nav class="main-nav" aria-label="Main"><a href="/compare/" aria-current={cur('/compare/')}>Compare</a>{TYPES.map((t) => <a href={t.path} aria-current={cur(t.path)}>{t.short}</a>)}<a href="/cars/" aria-current={cur('/cars/')}>All cars</a></nav>
+<details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="/compare/"><Icon name="compare" />Compare cars</a>{TYPES.map((t) => <a href={t.path}><Icon name={t.icon} />{t.name}</a>)}<a href="/cars/"><Icon name="list" />All cars</a><a href="/about/"><Icon name="info" />About SideByCar</a><a href="/contact/"><Icon name="mail" />Contact</a></nav></details>
+</div></header>
+<main id="main">
+{crumbs.length > 0 && <div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a>{crumbs.map(([n, u], i) => <> / {i < crumbs.length - 1 ? <a href={u}>{n}</a> : <span aria-current="page">{n}</span>}</>)}</nav></div>}
+<slot />
+</main>
+<footer><div class="wrap">
+<div class="fcols"><div><a class="brand" href="/"><Logo /><span>SideBy<b>Car</b></span></a><p style="margin-top:.6rem;max-width:22rem">Prices, fuel economy, space and safety for popular new cars in the United States, side by side.</p></div>
+<div><h2>Compare</h2><ul><li><a href="/compare/">Compare any cars</a></li>{TYPES.map((t) => <li><a href={t.path}>{t.name}</a></li>)}</ul></div>
+<div><h2>Popular</h2><ul><li><a href="/compare/honda-cr-v-vs-toyota-rav4/">CR-V vs RAV4</a></li><li><a href="/compare/honda-civic-vs-toyota-corolla/">Civic vs Corolla</a></li><li><a href="/compare/honda-accord-vs-toyota-camry/">Accord vs Camry</a></li><li><a href="/compare/kia-telluride-vs-hyundai-palisade/">Telluride vs Palisade</a></li><li><a href="/compare/ford-f-150-vs-chevrolet-silverado-1500/">F-150 vs Silverado</a></li></ul></div>
+<div><h2>SideByCar</h2><ul><li><a href="/cars/">All cars</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/methodology/">Where the data comes from</a></li></ul></div></div>
+<div class="fine"><p>SideByCar is independent. It does not sell cars and is not affiliated with any manufacturer. Photos and model names belong to their manufacturers. Prices are the manufacturer's suggested price and can change, so confirm them with the dealer.</p></div>
+<nav class="legal" aria-label="Legal"><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/advertising-disclosure/">Ad disclosure</a><a href="#main">Back to top</a></nav>
+</div></footer>
+<nav class="tabs" aria-label="Quick links"><a href="/compare/" aria-current={cur('/compare/')}><Icon name="compare" />Compare</a>{TYPES.slice(0, 4).map((t) => <a href={t.path} aria-current={cur(t.path)}><Icon name={t.icon} />{t.short}</a>)}</nav>
+</body></html>

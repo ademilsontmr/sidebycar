@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Where Our Car Data Comes From" description="How SideByCar collects prices, specs, fuel economy and crash ratings, which version of each car we compare and what the numbers leave out." crumbs={[['Where the data comes from', '/methodology/']]}>
+  <div class="wrap prose">
+  <h1 style="margin-top:1rem">Where the data comes from</h1>
+  <h2>One version per car</h2>
+  <p>A single model can have a dozen trims. We compare one mainstream version of each, usually the entry trim with the standard engine, and name it under the car in every table. Price, power, fuel economy and size belong to that version. Towing and payload are the exception: they show the highest rating in the model line, which often needs a specific engine or package.</p>
+  <h2>Sources</h2>
+  <p>We start with the manufacturers' US press rooms and model pages. When we could not read a number there, we used car publications and listing sites. We checked size and weight against government data where it exists. Every car page lists its sources. Fuel economy figures are EPA estimates. Crash ratings come from the National Highway Traffic Safety Administration.</p>
+  <p>If we could not find a reliable number, the table says "Not published" instead of guessing.</p>
+  <h2>How we mark the better number</h2>
+  <p>We shade a value only when higher or lower is clearly better and every car in the table has one. Length, width and weight are never shaded, because the right size depends on you. Gas mpg and electric MPGe are not ranked against each other.</p>
+  <h2>Fuel costs</h2>
+  <p>Annual fuel cost is your miles divided by the EPA combined rating, times the price you enter. For electric cars we convert MPGe at 33.7 kWh per gallon, the EPA's figure. The starting values are only examples.</p>
+  <h2>Photos</h2>
+  <p>Car photos are the manufacturers' own studio images, loaded from their websites and credited to them. They can show a different trim, color or model year. When we know the photo shows another year, the page says so.</p>
+  </div>
+</Base>

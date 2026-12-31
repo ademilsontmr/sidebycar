@@ -1,0 +1,6 @@
+---
+import { tableHtml, type Car } from '../lib/specs.ts';
+const { cars } = Astro.props as { cars: Car[] };
+---
+<div class="cmpbox">{cars.length > 1 && <div class="tools"><label><input type="checkbox" role="switch" class="only"> Hide similarities</label><span class="legend">Better value</span></div>}<div class="scroll" tabindex="0" role="region" aria-label="Specs table" set:html={tableHtml(cars, cars.length > 1)} /></div>
+<script>document.addEventListener('change', (e) => { const t = e.target as HTMLInputElement; if (t.matches('.only')) t.closest('.cmpbox')!.classList.toggle('diff', t.checked); });</script>

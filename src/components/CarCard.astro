@@ -1,0 +1,8 @@
+---
+import Photo from './Photo.astro';
+import { mpgUnit, name, usd } from '../lib/specs.ts';
+const { c } = Astro.props;
+const truck = c.group === 'Pickup trucks';
+---
+<a class="card carcard" href={`/cars/${c.id}/`} data-price={c.msrp} data-mpg={c.evRange ?? c.mpgCombined ?? 0} data-cargo={c.cargoMax ?? c.cargo ?? 0} data-hp={c.hp} data-tow={c.towing ?? 0}><Photo car={c} /><h3>{name(c)}</h3><span class="price">{usd(c.msrp)}</span><small>{c.year} {c.version}</small>
+<dl class="facts"><div>{c.evRange ? <><dt>Range</dt><dd>{c.evRange} mi</dd></> : <><dt>Combined</dt><dd>{c.mpgCombined} {mpgUnit(c)}</dd></>}</div><div>{truck ? <><dt>Max towing</dt><dd>{c.towing.toLocaleString('en-US')} lb</dd></> : <><dt>Cargo</dt><dd>{c.cargo} cu ft</dd></>}</div><div><dt>Power</dt><dd>{c.hp} hp</dd></div></dl></a>
