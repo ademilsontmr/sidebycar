@@ -41,7 +41,7 @@ const cur = (u: string) => (here === u || (['/compare/', '/news/', '/guides/'].i
 <header class="top"><div class="wrap">
 <a class="brand" href="/" aria-label="SideByCar home"><Logo /><span>SideBy<b>Car</b></span></a>
 <nav class="main-nav" aria-label="Main"><a href="/compare/" aria-current={cur('/compare/')}>Compare</a>{TYPES.map((t) => <a href={t.path} aria-current={cur(t.path)}>{t.short}</a>)}<a href="/cars/" aria-current={cur('/cars/')}>All cars</a><a href="/news/" aria-current={cur('/news/')}>News</a><a href="/guides/" aria-current={cur('/guides/')}>Guides</a></nav>
-<details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="/compare/"><Icon name="compare" />Compare cars</a>{TYPES.map((t) => <a href={t.path}><Icon name={t.icon} />{t.name}</a>)}<a href="/cars/"><Icon name="list" />All cars</a><a href="/news/"><Icon name="news" />News</a><a href="/guides/"><Icon name="book" />Guides</a><a href="/about/"><Icon name="info" />About SideByCar</a><a href="/contact/"><Icon name="mail" />Contact</a></nav></details>
+<details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="/compare/"><Icon name="compare" />Compare cars</a>{TYPES.map((t) => <a href={t.path}><Icon name={t.icon} />{t.name}</a>)}<a href="/cars/"><Icon name="list" />All cars</a><a href="/news/"><Icon name="news" />News</a><a href="/guides/"><Icon name="book" />Guides</a></nav></details>
 </div></header>
 <main id="main">
 {crumbs.length > 0 && <div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a>{crumbs.map(([n, u], i) => <> / {i < crumbs.length - 1 ? <a href={u}>{n}</a> : <span aria-current="page">{n}</span>}</>)}</nav></div>}
