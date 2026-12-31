@@ -105,6 +105,9 @@ export function photoHtml(c: Pick<Car, 'photo' | 'photoBox' | 'make' | 'model'>,
   return `<span class="ph"><img src="${esc(c.photo)}"${eager ? '' : sizes(c.photo)} alt="${esc(`${c.make} ${c.model}`)}" style="${fit(c.photoBox)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML='<span class=&quot;nophoto&quot;>Photo not available</span>'"></span>`;
 }
 
+/** The brand's logo for the corner of a photo. The name of the car is always beside it, so it says nothing to a screen reader. */
+export const logoHtml = (make: string, file?: string) => `<span class="badge" aria-hidden="true">${file ? `<img src="${esc(file)}" alt="" width="40" height="40" decoding="async">` : esc(make)}</span>`;
+
 /** Places the photo in a 2:1 frame so every car has the same size and stands on the same line. */
 export function fit(box: number[] | null): string {
   if (!box) return 'width:100%;height:100%;object-fit:contain';

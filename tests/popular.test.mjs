@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { registerHooks } from 'node:module';
+import { readFileSync } from 'node:fs';
+registerHooks({ load: (url, ctx, next) => (url.endsWith('.json') ? { format: 'json', source: readFileSync(new URL(url)), shortCircuit: true } : next(url, ctx)) });
+const { csv, guard, reads, sold, titleOf } = await import('../scripts/popular.mjs');
+const { cars, HERO, pairUp } = await import('../src/lib/data.ts');
+const HEAD = 'cutoff,rank,brand,model,units_ytd,note\n', line = (i, brand, model, n) => `"2026-09-30",${i},"${brand}","${model}",${n},"a, ""b"""\n`;
+const table = (l) => HEAD + l.map(([b, m, n], i) => line(i + 1, b, m, n)).join('');
+const good = [['Ford', 'F-Series', 561508], ['Ram', 'Ram Pickup', 325348], ...Array.from({ length: 20 }, (_, i) => ['Honda', `Model ${i}`, 250000 - i * 1000])];
+test('sales: names become our ids, versions without a rank are left out, and Tesla enters by its estimate', () => { const r = sold(table(good) + '"2026-09-30",,"Ford","Maverick Hybrid",74300,\n', '2026-12-31'); assert.deepEqual(r.cars.slice(0, 3), ['ford-f-150', 'ram-1500', 'tesla-model-y']); assert.ok(!r.cars.includes('ford-maverick-hybrid')); assert.ok(!sold(table(good), '2028-01-01').cars.includes('tesla-model-y')); });
+test('sales: a broken table is refused', () => { assert.throws(() => sold('<!doctype html>', '2026-12-31')); assert.throws(() => sold(table(good.slice(0, 5)), '2026-12-31')); assert.throws(() => sold(table([...good].reverse()), '2026-12-31')); assert.throws(() => sold(table(good), '2026-01-01')); });
+test('searches: only the English Wikipedia in the US counts', () => { const sum = new Map(), row = (cc, p, n) => `x\t${cc}\t${p}\t1\tHonda_Civic\tQ1\t${n}\n`; reads(row('US', 'en.wikipedia', 400) + row('CA', 'en.wikipedia', 90) + row('US', 'es.wikipedia', 90), new Map([['Honda_Civic', 'honda-civic']]), sum); assert.equal(sum.get('honda-civic'), 400); assert.equal(titleOf({ id: 'ford-f-150', make: 'Ford', model: 'F-150' }), 'Ford_F-Series'); });
+test('a list that changes by more than half is refused', () => { const a = [...'abcdefghij'], site = new Set('abcdefghijklmnopqrst'); guard('x', a, [...'jihgfklmno'], site); assert.throws(() => guard('x', a, [...'abcdklmnop'], site)); assert.throws(() => guard('x', a, [...'abcde'], site)); });
+test('the home page has pairs of two different cars, and none twice', () => { assert.ok(HERO.length >= 6); for (const [a, b] of HERO) assert.notEqual(a.id, b.id); assert.equal(new Set(HERO.map((p) => p.map((c) => c.id).sort().join())).size, HERO.length); assert.equal(new Set(pairUp(cars.slice(0, 10)).flat()).size, 10); });

@@ -3,6 +3,7 @@ Daily routine of sidebycar.com
 Five publications a day, one per hour in New York time: a new car at 6, a new car at 7, one news story at 8, one guide at 9 and one correction at 10. A last run at 11 makes up for one that failed. A Claude scheduled task writes each one in a branch `claude/daily-<date>-<hour>`; the GitHub Action "Daily routine" opens every source again, checks each number, builds the site and pushes to main. `daily/log.json` is the history.
 
 - Control panel: `monitor/`, a Worker at sidebycar-monitor.siteinstabz.workers.dev. It reads `/status.json`, which the build writes. Publish it with `npx wrangler deploy` inside `monitor/`. The hours are also in `scripts/daily.mjs`, `monitor/src/core.js` and in `src/schedule.js` of the general panel (painel-geral).
+- The two cars at the top of the home page change on each visit. The lists behind them are in `src/data/popular.json`, and the GitHub Action "Popular cars" (`scripts/popular.mjs`) brings them up to date every Monday: sales from CarWhere, and what people in the US look up on Wikipedia, because Google publishes no list by model. A car without a page is skipped until it has one. The daily writer does not touch them.
 - To stop: pause the task at claude.ai/code/routines. To undo a publication: `git revert` its commit.
 - IndexNow gets every new and changed page by itself.
 
