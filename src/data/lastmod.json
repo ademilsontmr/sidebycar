@@ -1,0 +1,358 @@
+{
+ "/about/": {
+  "hash": "a8196586680b",
+  "date": "2026-12-30"
+ },
+ "/advertising-disclosure/": {
+  "hash": "2e21795f0d7b",
+  "date": "2026-12-30"
+ },
+ "/cars/chevrolet-equinox-ev/": {
+  "hash": "2697f8774c16",
+  "date": "2026-12-30"
+ },
+ "/cars/chevrolet-equinox/": {
+  "hash": "f7227de85eea",
+  "date": "2026-12-30"
+ },
+ "/cars/chevrolet-silverado-1500/": {
+  "hash": "6efa9463d3d8",
+  "date": "2026-12-30"
+ },
+ "/cars/chevrolet-trax/": {
+  "hash": "524e681991ee",
+  "date": "2026-12-30"
+ },
+ "/cars/ford-bronco/": {
+  "hash": "34e66010bc15",
+  "date": "2026-12-30"
+ },
+ "/cars/ford-explorer/": {
+  "hash": "d3c1278a8cef",
+  "date": "2026-12-30"
+ },
+ "/cars/ford-f-150/": {
+  "hash": "b1ab5abca632",
+  "date": "2026-12-30"
+ },
+ "/cars/ford-maverick/": {
+  "hash": "3afc0505ce75",
+  "date": "2026-12-30"
+ },
+ "/cars/ford-ranger/": {
+  "hash": "fca72457dfa0",
+  "date": "2026-12-30"
+ },
+ "/cars/honda-accord/": {
+  "hash": "c5a711cb8322",
+  "date": "2026-12-30"
+ },
+ "/cars/honda-civic/": {
+  "hash": "21358b8968ca",
+  "date": "2026-12-30"
+ },
+ "/cars/honda-cr-v/": {
+  "hash": "4db98be975f0",
+  "date": "2026-12-30"
+ },
+ "/cars/honda-hr-v/": {
+  "hash": "9df79523dfc9",
+  "date": "2026-12-30"
+ },
+ "/cars/honda-odyssey/": {
+  "hash": "980c74cadae7",
+  "date": "2026-12-30"
+ },
+ "/cars/honda-pilot/": {
+  "hash": "4c269b39d6f8",
+  "date": "2026-12-30"
+ },
+ "/cars/hyundai-elantra/": {
+  "hash": "5d86ac0a33c0",
+  "date": "2026-12-30"
+ },
+ "/cars/hyundai-ioniq-5/": {
+  "hash": "a61f46cf6873",
+  "date": "2026-12-30"
+ },
+ "/cars/hyundai-kona/": {
+  "hash": "3514e6c2941a",
+  "date": "2026-12-30"
+ },
+ "/cars/hyundai-palisade/": {
+  "hash": "159f20727523",
+  "date": "2026-12-30"
+ },
+ "/cars/hyundai-santa-fe/": {
+  "hash": "5c396288b849",
+  "date": "2026-12-30"
+ },
+ "/cars/hyundai-sonata/": {
+  "hash": "8eecf613e857",
+  "date": "2026-12-30"
+ },
+ "/cars/hyundai-tucson/": {
+  "hash": "2684d5019b7f",
+  "date": "2026-12-30"
+ },
+ "/cars/": {
+  "hash": "3280e5de20a6",
+  "date": "2026-12-31"
+ },
+ "/cars/jeep-grand-cherokee/": {
+  "hash": "4957a3eec45c",
+  "date": "2026-12-30"
+ },
+ "/cars/jeep-wrangler/": {
+  "hash": "02af392b1294",
+  "date": "2026-12-30"
+ },
+ "/cars/kia-k4/": {
+  "hash": "c0562501a9fb",
+  "date": "2026-12-30"
+ },
+ "/cars/kia-seltos/": {
+  "hash": "5c95c7b59008",
+  "date": "2026-12-30"
+ },
+ "/cars/kia-sorento/": {
+  "hash": "871260a2c770",
+  "date": "2026-12-30"
+ },
+ "/cars/kia-sportage/": {
+  "hash": "c6bf620a81ea",
+  "date": "2026-12-30"
+ },
+ "/cars/kia-telluride/": {
+  "hash": "1b587bc53727",
+  "date": "2026-12-30"
+ },
+ "/cars/mazda-cx-5/": {
+  "hash": "52224afe4e74",
+  "date": "2026-12-30"
+ },
+ "/cars/mazda-mazda3/": {
+  "hash": "16510ef7dc7b",
+  "date": "2026-12-30"
+ },
+ "/cars/nissan-rogue/": {
+  "hash": "77659dca36ac",
+  "date": "2026-12-30"
+ },
+ "/cars/nissan-sentra/": {
+  "hash": "8007d5938442",
+  "date": "2026-12-30"
+ },
+ "/cars/ram-1500/": {
+  "hash": "7077c56d6cf9",
+  "date": "2026-12-30"
+ },
+ "/cars/subaru-crosstrek/": {
+  "hash": "a8a880405461",
+  "date": "2026-12-30"
+ },
+ "/cars/subaru-forester/": {
+  "hash": "bf81da77e729",
+  "date": "2026-12-30"
+ },
+ "/cars/subaru-outback/": {
+  "hash": "53f92e6cd333",
+  "date": "2026-12-30"
+ },
+ "/cars/tesla-model-3/": {
+  "hash": "91e9d2924deb",
+  "date": "2026-12-30"
+ },
+ "/cars/tesla-model-y/": {
+  "hash": "0ec48924b56a",
+  "date": "2026-12-30"
+ },
+ "/cars/toyota-4runner/": {
+  "hash": "5856dd6cf34f",
+  "date": "2026-12-30"
+ },
+ "/cars/toyota-camry/": {
+  "hash": "ce3009cba957",
+  "date": "2026-12-30"
+ },
+ "/cars/toyota-corolla-cross/": {
+  "hash": "6d3542e56596",
+  "date": "2026-12-30"
+ },
+ "/cars/toyota-corolla/": {
+  "hash": "6e501c9e928e",
+  "date": "2026-12-30"
+ },
+ "/cars/toyota-grand-highlander/": {
+  "hash": "e1f6ce581c98",
+  "date": "2026-12-30"
+ },
+ "/cars/toyota-highlander/": {
+  "hash": "d7445ac42fe4",
+  "date": "2026-12-30"
+ },
+ "/cars/toyota-prius/": {
+  "hash": "31cf671b48fd",
+  "date": "2026-12-30"
+ },
+ "/cars/toyota-rav4/": {
+  "hash": "2e462e2d301a",
+  "date": "2026-12-30"
+ },
+ "/cars/toyota-sienna/": {
+  "hash": "4267b31b3d60",
+  "date": "2026-12-30"
+ },
+ "/cars/toyota-tacoma/": {
+  "hash": "472041b671c4",
+  "date": "2026-12-30"
+ },
+ "/cars/volkswagen-atlas/": {
+  "hash": "92087cc02619",
+  "date": "2026-12-30"
+ },
+ "/compare/ford-f-150-vs-chevrolet-silverado-1500/": {
+  "hash": "a56f136bb84c",
+  "date": "2026-12-30"
+ },
+ "/compare/ford-f-150-vs-ram-1500/": {
+  "hash": "fee593047b5a",
+  "date": "2026-12-30"
+ },
+ "/compare/ford-maverick-vs-ford-ranger/": {
+  "hash": "341de6f16086",
+  "date": "2026-12-30"
+ },
+ "/compare/honda-accord-vs-toyota-camry/": {
+  "hash": "c86292abf6a7",
+  "date": "2026-12-30"
+ },
+ "/compare/honda-civic-vs-toyota-corolla/": {
+  "hash": "3055c7c40808",
+  "date": "2026-12-30"
+ },
+ "/compare/honda-cr-v-vs-toyota-rav4/": {
+  "hash": "087ae7158a1c",
+  "date": "2026-12-30"
+ },
+ "/compare/honda-hr-v-vs-toyota-corolla-cross/": {
+  "hash": "335eea6568be",
+  "date": "2026-12-30"
+ },
+ "/compare/honda-odyssey-vs-toyota-sienna/": {
+  "hash": "a1e15ab6a078",
+  "date": "2026-12-30"
+ },
+ "/compare/honda-pilot-vs-kia-telluride/": {
+  "hash": "3e367a7b00b0",
+  "date": "2026-12-30"
+ },
+ "/compare/hyundai-elantra-vs-honda-civic/": {
+  "hash": "82f6d073c630",
+  "date": "2026-12-30"
+ },
+ "/compare/hyundai-kona-vs-kia-seltos/": {
+  "hash": "bb81e0bd3d57",
+  "date": "2026-12-30"
+ },
+ "/compare/hyundai-santa-fe-vs-kia-sorento/": {
+  "hash": "ec337ebfc122",
+  "date": "2026-12-30"
+ },
+ "/compare/hyundai-tucson-vs-kia-sportage/": {
+  "hash": "59c4bfd76622",
+  "date": "2026-12-30"
+ },
+ "/compare/": {
+  "hash": "de6089e614eb",
+  "date": "2026-12-30"
+ },
+ "/compare/jeep-wrangler-vs-ford-bronco/": {
+  "hash": "4573f7a05cc2",
+  "date": "2026-12-30"
+ },
+ "/compare/kia-telluride-vs-hyundai-palisade/": {
+  "hash": "8a6724a8dcf9",
+  "date": "2026-12-30"
+ },
+ "/compare/mazda-cx-5-vs-honda-cr-v/": {
+  "hash": "be09663fb162",
+  "date": "2026-12-30"
+ },
+ "/compare/nissan-rogue-vs-toyota-rav4/": {
+  "hash": "297ebe5cb120",
+  "date": "2026-12-30"
+ },
+ "/compare/subaru-forester-vs-honda-cr-v/": {
+  "hash": "b5534deceb90",
+  "date": "2026-12-30"
+ },
+ "/compare/tesla-model-3-vs-tesla-model-y/": {
+  "hash": "c9195fc74446",
+  "date": "2026-12-30"
+ },
+ "/compare/tesla-model-y-vs-chevrolet-equinox-ev/": {
+  "hash": "c1aaa635ed53",
+  "date": "2026-12-30"
+ },
+ "/compare/tesla-model-y-vs-hyundai-ioniq-5/": {
+  "hash": "e239e207c781",
+  "date": "2026-12-30"
+ },
+ "/compare/toyota-4runner-vs-jeep-grand-cherokee/": {
+  "hash": "27714834d2fe",
+  "date": "2026-12-30"
+ },
+ "/compare/toyota-highlander-vs-toyota-grand-highlander/": {
+  "hash": "1130bcc20ad9",
+  "date": "2026-12-30"
+ },
+ "/compare/toyota-tacoma-vs-ford-ranger/": {
+  "hash": "be73db5f3fa4",
+  "date": "2026-12-30"
+ },
+ "/contact/": {
+  "hash": "54e6a369699d",
+  "date": "2026-12-30"
+ },
+ "/disclaimer/": {
+  "hash": "9ca8a20dea06",
+  "date": "2026-12-30"
+ },
+ "/electric/": {
+  "hash": "745afd20c611",
+  "date": "2026-12-31"
+ },
+ "/": {
+  "hash": "5aa3ee1f29c6",
+  "date": "2026-12-30"
+ },
+ "/methodology/": {
+  "hash": "a163f69ae2eb",
+  "date": "2026-12-30"
+ },
+ "/minivans/": {
+  "hash": "6a750dd90155",
+  "date": "2026-12-31"
+ },
+ "/privacy/": {
+  "hash": "e7c43ad6161e",
+  "date": "2026-12-30"
+ },
+ "/sedans/": {
+  "hash": "8cf92282c6b4",
+  "date": "2026-12-31"
+ },
+ "/suvs/": {
+  "hash": "2cdf8b5b9435",
+  "date": "2026-12-31"
+ },
+ "/terms/": {
+  "hash": "accbc49b3d50",
+  "date": "2026-12-30"
+ },
+ "/trucks/": {
+  "hash": "ec3c41921d2d",
+  "date": "2026-12-31"
+ }
+}

@@ -9,6 +9,10 @@ for (const f of pages) {
   if ((h.match(/<h1/g) ?? []).length !== 1) bad.push(`${f}: needs exactly one h1`);
   const ld = [...h.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].flatMap(([, j]) => JSON.parse(j)['@graph']);
   if (!/name="robots" content="noindex"/.test(h) && !ld.some((x) => x['@id']?.endsWith('#webpage'))) bad.push(`${f}: no structured data`);
+  const og = h.match(/og:image" content="https:\/\/sidebycar\.com([^"]+)/)?.[1];
+  if (!og || !existsSync(`${dist}${og}`)) bad.push(`${f}: no share image (npm run share-images)`);
+  const about = h.match(/name="description" content="(.*?)"/)?.[1] ?? '';
+  if (t.replace(/&#?\w+;/g, '.').length > 60 || about.replace(/&#?\w+;/g, '.').length > 160) bad.push(`${f}: title or description too long`);
   const ids = new Set(ld.map((x) => x['@id']));
   for (const [, id] of JSON.stringify(ld).matchAll(/\{"@id":"([^"]+)"\}/g)) if (!ids.has(id)) bad.push(`${f}: structured data points to missing ${id}`);
   if (f.startsWith('cars/') && f !== 'cars/index.html') { const c = ld.find((x) => x['@type'].includes('Car')); if (!c?.offers?.lowPrice || !h.includes('$' + c.offers.lowPrice.toLocaleString('en-US'))) bad.push(`${f}: price in structured data is not on the page`); }

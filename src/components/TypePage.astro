@@ -4,18 +4,31 @@ import CarCard from './CarCard.astro';
 import PairCard from './PairCard.astro';
 import { byId, cars, pairs, type Type } from '../lib/data.ts';
 import { listSchema } from '../lib/schema.ts';
-import { name } from '../lib/specs.ts';
+import { name, usd, type Car } from '../lib/specs.ts';
 const { t } = Astro.props as { t: Type };
 const list = cars.filter((c) => t.groups.includes(c.group));
 const mine = pairs.filter((p) => t.groups.includes(byId(p.a).group));
 const truck = t.path === '/trucks/', ev = t.path === '/electric/';
+const say = t.name === 'SUVs' ? 'SUVs' : t.name.toLowerCase(), one = t.path === '/sedans/' ? 'car' : say.replace(/s$/i, '');
+const and = (l: string[]) => (l.length < 3 ? l.join(' and ') : `${l.slice(0, -1).join(', ')} and ${l.at(-1)}`);
+/** The leaders for one number, ties included. */
+const lead = (get: (c: Car) => number | null | undefined, low = false) => { const v = list.filter((c) => get(c) != null), best = Math[low ? 'min' : 'max'](...v.map((c) => get(c)!)); return { best, who: v.filter((c) => get(c) === best) }; };
+const price = lead((c) => c.msrp, true), power = lead((c) => c.hp), thrift = ev ? lead((c) => c.evRange) : lead((c) => (c.powertrain === 'electric' ? null : c.mpgCombined)), room = truck ? lead((c) => c.towing) : lead((c) => c.cargoMax ?? c.cargo);
+const lb = (n: number) => n.toLocaleString('en-US'), many = (l: Car[], s: string, p: string) => (l.length > 1 ? p : s);
+const facts: [string, Car[], string][] = [
+  [`What is the cheapest ${one} here?`, price.who, `${many(price.who, 'starts', 'start')} at ${usd(price.best)} before the destination fee.`],
+  ev ? [`Which ${one} goes farthest on a charge?`, thrift.who, `${many(thrift.who, 'goes', 'go')} ${thrift.best} miles on a full charge, by the EPA's estimate.`] : [`Which ${one} gets the best gas mileage?`, thrift.who, `${many(thrift.who, 'is', 'are')} rated at ${thrift.best} mpg combined.`],
+  truck ? ['Which truck can tow the most?', room.who, `${many(room.who, 'is', 'are')} rated for up to ${lb(room.best)} lb, with the right engine and tow package.`] : [`Which ${one} has the most cargo space?`, room.who, `${many(room.who, 'has', 'have')} up to ${room.best} cubic feet.`],
+  [`Which ${one} is the most powerful?`, power.who, `${many(power.who, 'makes', 'make')} ${power.best} hp.`],
+];
 const sorts = [['price', 'Lowest price'], ['mpg', ev ? 'Longest range' : 'Best mpg'], truck ? ['tow', 'Most towing'] : ['cargo', 'Most cargo'], ['hp', 'Most power']];
 ---
 <Base title={t.title} description={`${t.intro} ${list.length} popular models with prices, specs and photos.`} image={byId(t.face).photo} page={{ '@type': 'CollectionPage', mainEntity: listSchema(t.name, list.map((c) => [name(c), `/cars/${c.id}/`])) }} crumbs={[[t.name, t.path]]}>
-  <div class="wrap"><h1 style="margin-top:1rem">{t.name}</h1><p class="lead">{t.intro}</p>
+  <div class="wrap"><h1 style="margin-top:1rem">Compare {say}</h1><p class="lead">{t.intro}</p>
   <div class="sort" role="group" aria-label="Sort cars">{sorts.map(([k, l]) => <button class="chip" type="button" data-sort={k} aria-pressed="false">{l}</button>)}</div>
-  {t.groups.map((g) => <section class="block" style={t.groups.length < 2 ? 'padding-top:.25rem' : 'padding-top:1.25rem'}>{t.groups.length > 1 && <h2>{g}</h2>}<div class="cars">{list.filter((c) => c.group === g).map((c) => <CarCard c={c} />)}</div></section>)}
+  {t.groups.map((g) => <section class="block" style={t.groups.length < 2 ? 'padding-top:.25rem' : 'padding-top:1.25rem'}><h2 class={t.groups.length > 1 ? undefined : 'sr'}>{g}</h2><div class="cars">{list.filter((c) => c.group === g).map((c) => <CarCard c={c} />)}</div></section>)}
   {mine.length > 0 && <section class="block"><h2>{t.name} compared</h2><div class="grid">{mine.map((p) => <PairCard p={p} />)}</div></section>}
+  <section class="block"><h2>Quick answers</h2><div class="picks">{facts.map(([q, who, rest]) => <div class="card"><h3>{q}</h3><p>The {and(who.map(name))} {rest}</p></div>)}</div><p class="credit">Among the {list.length} {one === 'car' ? 'cars' : say} on this page, in the version we compare. <a href="/methodology/">Where the data comes from</a></p></section>
   <p class="credit" style="margin-top:1.5rem">Photos: manufacturers. The version pictured can differ from the one compared.</p></div>
 </Base>
 <script>

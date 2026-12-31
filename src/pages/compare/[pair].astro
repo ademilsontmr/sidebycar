@@ -14,10 +14,12 @@ const more = pairs.filter((x) => x !== p && [x.a, x.b].some((i) => i === p.a || 
 const rows = SECTIONS.flatMap((s) => s.rows);
 const keys = ['msrp', a.evRange && b.evRange ? 'evRange' : 'mpgCombined', 'hp', a.cargo && b.cargo ? 'cargo' : 'towing', a.cargoMax && b.cargoMax ? 'cargoMax' : a.maxPayload && b.maxPayload ? 'maxPayload' : 'length', 'legroomRear'];
 const bars = keys.map((k) => rows.find((r) => r.key === k)!).filter((r) => two.every((c) => typeof r.get(c) === 'number')).map((r) => { const v = two.map((c) => r.get(c) as number), w = winners(r, two); return { label: r.label, items: two.map((c, i) => ({ n: c.model, t: text(r, c)!, w: w.includes(i), pct: (v[i] / Math.max(...v)) * 100 })) }; });
+const long = `${yearTitle(p)}: Price, ${a.evRange && b.evRange ? 'Range' : 'MPG'} and Specs`;
+const head = long.length <= 60 ? long : `${yearTitle(p)}: Specs`.length <= 60 ? `${yearTitle(p)}: Specs` : yearTitle(p);
 const fuel = two.every((c) => c.mpgCombined);
 const photoNote = two.filter((c) => c.photoYear && c.photoYear !== c.year).map((c) => `${c.photoYear} ${c.model} shown`).join(', ');
 ---
-<Base title={yearTitle(p)} description={p.summary} image={a.photo} page={{ about: two.map(carRef) }} crumbs={[['Compare', '/compare/'], [t, `/compare/${slug(p)}/`]]}>
+<Base title={head} description={p.summary} image={a.photo} share={slug(p)} page={{ about: two.map(carRef) }} crumbs={[['Compare', '/compare/'], [t, `/compare/${slug(p)}/`]]}>
   <div class="wrap">
   <h1 style="margin-top:1rem" set:html={unbroken(yearTitle(p))} /><p class="lead">{p.summary}</p>
   <div class="versus">{two.map((c) => <div class="card"><Photo car={c} eager /><h2><a href={`/cars/${c.id}/`}>{name(c)}</a></h2><small>{c.year} {c.version}</small><p class="price">{usd(c.msrp!)}</p><small>{[`${c.hp} hp`, c.evRange ? `${c.evRange} mi range` : `${c.mpgCombined} ${mpgUnit(c)} combined`].join(', ')}</small></div>)}<span class="vs" aria-hidden="true">VS</span></div>
