@@ -27,3 +27,11 @@ export const typeOf = (c: Car) => TYPES.find((t) => t.groups.includes(c.group))!
 
 /** Keeps names such as CR-V and F-150 on one line. */
 export const unbroken = (t: string) => t.replace(/[\w]+-[\w]+/g, '<span class="nw">$&</span>');
+
+/** The cars that take turns at the top of the home page, two by two. When a list changes, change it here.
+ *  Best sellers, US, January to September 2026. The GMC Sierra (7th) has no page, so the Corolla (11th) is in. */
+const SOLD = [['honda-cr-v', 'toyota-rav4'], ['ford-f-150', 'chevrolet-silverado-1500'], ['toyota-camry', 'toyota-corolla'], ['ram-1500', 'toyota-tacoma'], ['tesla-model-y', 'nissan-rogue']];
+/** Most searched on Google, US: AutosToday, published February 2026. The Land Cruiser has no page, so the Bronco (2nd in the 2022 to 2025 study by Extreme Terrain) is in. */
+const SEARCHED = [['honda-civic', 'toyota-corolla'], ['toyota-rav4', 'nissan-rogue'], ['tesla-model-3', 'toyota-camry'], ['toyota-tacoma', 'ford-bronco'], ['tesla-model-y', 'toyota-highlander']];
+/** One pair of each list at a time. byId stops the build if a car leaves the site. */
+export const HERO = SOLD.flatMap((p, i) => [p, SEARCHED[i]]).map((p) => p.map((id) => byId(id).id));

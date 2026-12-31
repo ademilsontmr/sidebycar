@@ -2,12 +2,13 @@
 import { byId, cars } from '../lib/data.ts';
 import { duelFacts, name } from '../lib/specs.ts';
 import Photo from './Photo.astro';
-const { a = 'honda-cr-v', b = 'toyota-rav4' } = Astro.props;
+const { turns = null } = Astro.props, [a, b] = turns?.[0] ?? ['honda-cr-v', 'toyota-rav4'];
 const makes = [...new Set(cars.map((c) => c.make))].sort();
 const slim = cars.map(({ id, photo, photoBox, make, model, msrp, mpgCombined, evRange, powertrain, hp }) => ({ id, photo, photoBox, make, model, msrp, mpgCombined, evRange, powertrain, hp }));
 const start = duelFacts(byId(a), byId(b));
 ---
-<form class="duel" action="/compare/" method="get" data-cars={JSON.stringify(slim)}>
+<form class="duel" action="/compare/" method="get" data-cars={JSON.stringify(slim)} data-turns={turns && JSON.stringify(turns)}>
+  {turns && <button class="turn" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path /></svg></button>}
   <div class="two">
   {[['a', 'First car', a], ['b', 'Second car', b]].map(([id, l, v], i) => <div><div class="face"><Photo car={byId(v)} eager /></div><label for={`p-${id}`}>{l}</label><select id={`p-${id}`} name={id}>{makes.map((m) => <optgroup label={m}>{cars.filter((c) => c.make === m).map((c) => <option value={c.id} selected={c.id === v}>{name(c)}</option>)}</optgroup>)}</select><dl set:html={start[i]} /></div>)}
   <span class="vs" aria-hidden="true">VS</span>
@@ -21,5 +22,27 @@ document.querySelectorAll<HTMLFormElement>('.duel').forEach((f) => {
   const show = (only?: EventTarget | null) => { const two = sel.map((s) => cars.find((c) => c.id === s.value)!), facts = duelFacts(two[0], two[1]); sel.forEach((s, i) => { const box = s.parentElement!; if (!only || only === s) box.querySelector('.face')!.innerHTML = photoHtml(two[i], true); box.querySelector('dl')!.innerHTML = facts[i]; }); };
   f.addEventListener('change', (e) => show(e.target));
   window.addEventListener('pageshow', () => show());
+  // On the home page the cars take turns until the visitor picks one. They wait while someone is on the card or cannot see it.
+  const btn = f.querySelector<HTMLButtonElement>('.turn'); if (!btn) return;
+  const turns = JSON.parse(f.dataset.turns!) as string[][], find = (id: string) => cars.find((c) => c.id === id)!;
+  let on = !matchMedia('(prefers-reduced-motion:reduce)').matches, seen = true, over = false, busy = false, i = 0;
+  const play = (go: boolean) => { on = go; btn.setAttribute('aria-label', on ? 'Pause the changing cars' : 'Show more cars'); btn.querySelector('path')!.setAttribute('d', on ? 'M7 5h3v14H7zM14 5h3v14h-3z' : 'M8 5v14l11-7z'); };
+  const free = () => on && seen && !over && !document.hidden;
+  const next = async () => {
+    if (busy || !free()) return; busy = true;
+    const n = (i + 1) % turns.length;
+    // The photos arrive before the change, so the card is never empty.
+    await Promise.all(turns[n].map((id) => { const p = find(id).photo; if (!p) return; const im = new Image(); im.referrerPolicy = 'no-referrer'; im.src = p; return im.decode().catch(() => {}); }));
+    if (free()) { f.classList.add('swap'); await new Promise((ok) => setTimeout(ok, 220)); if (free()) { i = n; sel.forEach((s, k) => { s.value = turns[n][k]; }); show(); } f.classList.remove('swap'); }
+    busy = false;
+  };
+  btn.hidden = false; play(on); btn.onclick = () => play(!on);
+  sel.forEach((s) => ['pointerdown', 'keydown', 'change'].forEach((e) => s.addEventListener(e, () => play(false))));
+  f.addEventListener('pointerenter', (e) => { over = e.pointerType === 'mouse'; }); f.addEventListener('pointerleave', () => { over = false; });
+  f.addEventListener('focusin', (e) => { if (e.target !== btn) play(false); });
+  // Back from another page with other cars chosen: keep them.
+  window.addEventListener('pageshow', () => { if (sel.some((s, k) => s.value !== turns[i][k])) play(false); });
+  new IntersectionObserver(([e]) => { seen = e.isIntersecting; }, { threshold: 0.4 }).observe(f);
+  setInterval(next, 5000);
 });
 </script>
