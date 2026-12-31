@@ -11,7 +11,7 @@ for (const f of pages) {
   if (!/name="robots" content="noindex"/.test(h) && !ld.some((x) => x['@id']?.endsWith('#webpage'))) bad.push(`${f}: no structured data`);
   const ids = new Set(ld.map((x) => x['@id']));
   for (const [, id] of JSON.stringify(ld).matchAll(/\{"@id":"([^"]+)"\}/g)) if (!ids.has(id)) bad.push(`${f}: structured data points to missing ${id}`);
-  if (f.startsWith('cars/') && f !== 'cars/index.html') { const c = ld.find((x) => x['@type'] === 'Car'); if (!c?.offers?.lowPrice || !h.includes('$' + c.offers.lowPrice.toLocaleString('en-US'))) bad.push(`${f}: price in structured data is not on the page`); }
+  if (f.startsWith('cars/') && f !== 'cars/index.html') { const c = ld.find((x) => x['@type'].includes('Car')); if (!c?.offers?.lowPrice || !h.includes('$' + c.offers.lowPrice.toLocaleString('en-US'))) bad.push(`${f}: price in structured data is not on the page`); }
   for (const [, u] of h.matchAll(/href="(\/[^"#?]*)/g)) { links++; if (!existsSync(`${dist}${u}${u.endsWith('/') ? 'index.html' : ''}`)) bad.push(`${f}: broken link ${u}`); }
 }
 if (bad.length) { console.error(bad.join('\n')); process.exit(1); }

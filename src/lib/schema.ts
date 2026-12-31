@@ -14,7 +14,7 @@ export function carSchema(c: Car, description: string) {
   const inches = (k: 'length' | 'width' | 'height' | 'wheelbase') => (c[k] ? qty(c[k]!, 'INH') : undefined);
   const extra = ([['Horsepower', c.hp, 'hp'], ['EPA combined rating', c.mpgCombined, mpgUnit(c)], ['Electric range', c.evRange, 'mi']] as const).filter(([, v]) => v).map(([n, value, unitText]) => ({ '@type': 'PropertyValue', name: n, value, unitText }));
   return {
-    '@type': 'Car', '@id': `${carUrl(c)}#car`, url: carUrl(c), name: `${c.year} ${name(c)} ${c.version}`, description, ...(c.photo && { image: c.photo }),
+    '@type': ['Product', 'Car'], '@id': `${carUrl(c)}#car`, url: carUrl(c), name: `${c.year} ${name(c)} ${c.version}`, description, ...(c.photo && { image: c.photo }),
     brand: { '@type': 'Brand', name: c.make }, model: c.model, vehicleConfiguration: c.version, vehicleModelDate: String(c.year), fuelType: fuel[c.powertrain],
     driveWheelConfiguration: c.drive && drive[c.drive] ? `https://schema.org/${drive[c.drive]}` : undefined, vehicleTransmission: c.transmission ?? undefined,
     vehicleSeatingCapacity: c.seats ?? undefined, depth: inches('length'), width: inches('width'), height: inches('height'), wheelbase: inches('wheelbase'), weight: c.curbWeight ? qty(c.curbWeight, 'LBR') : undefined,
