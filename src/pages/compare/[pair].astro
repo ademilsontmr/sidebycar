@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Share from '../../components/Share.astro';
 import Photo from '../../components/Photo.astro';
 import PairCard from '../../components/PairCard.astro';
 import Table from '../../components/Table.astro';
@@ -22,6 +23,7 @@ const photoNote = two.filter((c) => c.photoYear && c.photoYear !== c.year).map((
 <Base title={head} description={p.summary} image={a.photo} share={slug(p)} page={{ about: two.map(carRef) }} crumbs={[['Compare', '/compare/'], [t, `/compare/${slug(p)}/`]]}>
   <div class="wrap">
   <h1 style="margin-top:1rem" set:html={unbroken(yearTitle(p))} /><p class="lead">{p.summary}</p>
+  <Share title={yearTitle(p)} />
   <div class="versus">{two.map((c) => <div class="card"><Photo car={c} eager /><h2><a href={`/cars/${c.id}/`}>{name(c)}</a></h2><small>{c.year} {c.version}</small><p class="price">{usd(c.msrp!)}</p><small>{[`${c.hp} hp`, c.evRange ? `${c.evRange} mi range` : `${c.mpgCombined} ${mpgUnit(c)} combined`].join(', ')}</small></div>)}<span class="vs" aria-hidden="true">VS</span></div>
   <p class="credit">Photos: {a.make === b.make ? a.make : `${a.make}, ${b.make}`}.{photoNote && ` ${photoNote}.`} Trim and color can differ.</p>
   <nav class="chips" aria-label="On this page"><a class="chip" href="#verdict">Which to choose</a><a class="chip" href="#numbers">Key numbers</a>{fuel && <a class="chip" href="#cost">Fuel cost</a>}<a class="chip" href="#specs">All specs</a></nav>
