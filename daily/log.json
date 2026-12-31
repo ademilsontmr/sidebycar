@@ -53,5 +53,25 @@
    "https://engage.toyota.com/static/sourcebooks/2027/sequoia_sourcebook.pdf",
    "https://pressroom.toyota.com/2027-toyota-sequoia-forging-new-paths-with-the-first-ever-sequoia-trailhunter-upgraded-trd-pro-and-next-generation-towing-technology/"
   ]
+ },
+ {
+  "t": "2026-12-31T13:14:23.117Z",
+  "date": "2026-12-31",
+  "kind": "news",
+  "path": "/news/toyota-tundra-sequoia-hybrid-engine-recall/",
+  "title": "Toyota Recalls 146,819 Tundra and Sequoia Hybrids",
+  "new": true,
+  "changed": true,
+  "facts": 24,
+  "what": [],
+  "sources": [
+   "https://pressroom.toyota.com/toyota-recalls-certain-toyota-tundra-hybrid-and-sequoia-vehicles/",
+   "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=26V816000",
+   "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=26V817000",
+   "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=26V750000",
+   "https://pressroom.toyota.com/toyota-recalls-certain-model-year-2022-2023-and-2025-2026-toyota-tundra-vehicles/",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=toyota&model=tundra&modelYear=2023",
+   "https://www.law.cornell.edu/uscode/text/49/30120"
+  ]
  }
 ]

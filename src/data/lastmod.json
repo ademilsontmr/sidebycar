@@ -776,7 +776,7 @@
   "date": "2026-12-31"
  },
  "/cars/toyota-tundra/": {
-  "hash": "d82201b0a7ff",
+  "hash": "58e30708449c",
   "date": "2026-12-31"
  },
  "/cars/volkswagen-atlas/": {
@@ -1640,7 +1640,7 @@
   "date": "2026-12-31"
  },
  "/": {
-  "hash": "eebe96ad77c2",
+  "hash": "4a67094abc79",
   "date": "2026-12-31"
  },
  "/infiniti/": {
@@ -1712,11 +1712,15 @@
   "date": "2026-12-31"
  },
  "/news/": {
-  "hash": "a66a573b51b4",
+  "hash": "399088f8ed48",
   "date": "2026-12-31"
  },
  "/news/new-car-inventory-november-2026/": {
   "hash": "abc93ba0ac65",
+  "date": "2026-12-31"
+ },
+ "/news/toyota-tundra-sequoia-hybrid-engine-recall/": {
+  "hash": "876295c54f0d",
   "date": "2026-12-31"
  },
  "/nissan/": {
@@ -1760,7 +1764,7 @@
   "date": "2026-12-31"
  },
  "/toyota/": {
-  "hash": "c7def927e9ce",
+  "hash": "88aca457fd04",
   "date": "2026-12-31"
  },
  "/trucks/": {
