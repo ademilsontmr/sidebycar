@@ -5,7 +5,7 @@ const { c } = Astro.props;
 const truck = c.group === 'Pickup trucks';
 ---
 <div class="card carcard" data-id={c.id} data-name={name(c)} data-price={c.msrp} data-mpg={c.evRange ?? c.mpgCombined ?? 0} data-cargo={c.cargoMax ?? c.cargo ?? 0} data-hp={c.hp} data-tow={c.towing ?? 0}><Photo car={c} /><h3><a href={`/cars/${c.id}/`}>{name(c)}</a></h3><span class="price">{usd(c.msrp)}</span><small>{c.year} {c.version}</small>
-<dl class="facts"><div>{c.evRange ? <><dt>Range</dt><dd>{c.evRange} mi</dd></> : <><dt>Combined</dt><dd>{c.mpgCombined} {mpgUnit(c)}</dd></>}</div><div>{truck ? <><dt>Max towing</dt><dd>{c.towing.toLocaleString('en-US')} lb</dd></> : <><dt>Cargo</dt><dd>{c.cargo} cu ft</dd></>}</div><div><dt>Power</dt><dd>{c.hp} hp</dd></div></dl>
+<dl class="facts"><div>{c.evRange ? <><dt>Range</dt><dd>{c.evRange} mi</dd></> : <><dt>Combined</dt><dd>{c.mpgCombined ? `${c.mpgCombined} ${mpgUnit(c)}` : 'Not rated'}</dd></>}</div><div>{truck ? <><dt>Max towing</dt><dd>{c.towing.toLocaleString('en-US')} lb</dd></> : <><dt>Cargo</dt><dd>{c.cargo} cu ft</dd></>}</div><div><dt>Power</dt><dd>{c.hp} hp</dd></div></dl>
 <button type="button" class="add" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/><path d="m5 12.500 4.500 4.500L19 7.500"/></svg>Compare<span class="sr"> the {name(c)}</span></button></div>
 <script>
 // Cars picked on any list wait in a tray at the bottom of the screen, up to four, until the visitor compares them.

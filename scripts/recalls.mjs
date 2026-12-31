@@ -5,8 +5,8 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { createInterface } from 'node:readline';
 const FILE = 'https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip';
-/** The names one of our cars can have there. A hybrid has a name of its own, so a gas car does not get the hybrid's recalls. */
-export const names = (c) => [c.model, ...(/gas|electric/.test(c.powertrain) ? [] : [`${c.model} Hybrid`])].flatMap((m) => ['', ' Sedan', ' 4DR', ' Gas', ' Crew Cab'].map((x) => (m + x).toUpperCase()));
+/** The names one of our cars can have there. A hybrid has a name of its own, so a gas car does not get the hybrid's recalls. Some names lose the hyphen ("Mustang Mach E"). */
+export const names = (c) => [c.model, ...(c.model.includes('-') ? [c.model.replaceAll('-', ' ')] : []), ...(/gas|electric/.test(c.powertrain) ? [] : [`${c.model} Hybrid`])].flatMap((m) => ['', ' Sedan', ' 4DR', ' Gas', ' Crew Cab'].map((x) => (m + x).toUpperCase()));
 export const plain = (s) => s.replace(/\s*\/?\s*FMVSS.*$/i, '').replace(/^do not drive:\s*/i, '').trim().toLowerCase().replace(/^./, (x) => x.toUpperCase());
 if (import.meta.main) {
   const cars = JSON.parse(readFileSync(new URL('../src/data/cars.json', import.meta.url))), dir = mkdtempSync(`${tmpdir()}/recalls-`), ids = Object.fromEntries(cars.map((c) => [c.id, new Set()]));

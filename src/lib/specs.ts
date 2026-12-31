@@ -160,7 +160,7 @@ export function duelFacts(a: Car, b: Car): [string, string] {
   const range = a.evRange && b.evRange;
   const rows: [string, (c: Car) => number | null, (c: Car) => string, boolean][] = [
     ['Price', (c) => c.msrp, (c) => usd(c.msrp!), true],
-    range ? ['Range', (c) => c.evRange ?? null, (c) => `${c.evRange} mi`, false] : ['Combined', (c) => c.mpgCombined, (c) => (c.mpgCombined ? `${c.mpgCombined} ${mpgUnit(c)}` : `${c.evRange} mi range`), false],
+    range ? ['Range', (c) => c.evRange ?? null, (c) => `${c.evRange} mi`, false] : ['Combined', (c) => c.mpgCombined, (c) => (c.mpgCombined ? `${c.mpgCombined} ${mpgUnit(c)}` : c.evRange ? `${c.evRange} mi range` : 'Not rated'), false],
     ['Power', (c) => c.hp, (c) => `${c.hp} hp`, false],
   ];
   return two.map((c, i) => rows.map(([label, get, show, low]) => {

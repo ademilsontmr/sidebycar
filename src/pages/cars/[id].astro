@@ -29,10 +29,10 @@ const versusCards = some([...rivals].sort((x, y) => Math.abs(x.msrp! - c.msrp!) 
 const near = [...mine.map((p) => byId(p.a === c.id ? p.b : p.a)), ...rivals];
 const close = near.length ? near : cars.filter((x) => x !== c && typeOf(x) === typeOf(c));
 const page = (r: Car) => { const p = pairs.find((x) => [x.a, x.b].includes(c.id) && [x.a, x.b].includes(r.id)); return p && `/compare/${slug(p)}/`; };
-const line = `The ${c.year} ${name(c)} ${c.version} starts at ${usd(c.msrp!)}, makes ${c.hp} hp and ${c.evRange ? `goes ${c.evRange} miles on a charge` : `is rated at ${c.mpgCombined} ${mpgUnit(c)} combined`}.`;
+const line = `The ${c.year} ${name(c)} ${c.version} starts at ${usd(c.msrp!)}, ${c.evRange || c.mpgCombined ? `makes ${c.hp} hp and ${c.evRange ? `goes ${c.evRange} miles on a charge` : `is rated at ${c.mpgCombined} ${mpgUnit(c)} combined`}` : `makes ${c.hp} hp and is too heavy for an EPA mileage rating`}.`;
 const kind = c.evRange ? 'Range' : 'MPG';
 const about = [' See photos, dimensions, cargo space, crash ratings and rivals.', ' See photos, dimensions, crash ratings and rivals.', ' See photos, crash ratings and rivals.', ' See photos and rivals.', ''].map((x) => line + x).find((x) => x.length <= 155) ?? line;
-const tiles: [string, string][] = [['Starting MSRP', usd(c.msrp!)], c.evRange ? ['Electric range', `${c.evRange} mi`] : ['Combined mpg', `${c.mpgCombined}`], ['Horsepower', `${c.hp} hp`], c.group === 'Pickup trucks' ? ['Maximum towing', `${c.towing!.toLocaleString('en-US')} lb`] : ['Cargo space', `${c.cargo} cu ft`]];
+const tiles: [string, string][] = [['Starting MSRP', usd(c.msrp!)], c.evRange ? ['Electric range', `${c.evRange} mi`] : ['Combined mpg', c.mpgCombined ? `${c.mpgCombined}` : 'Not rated'], ['Horsepower', `${c.hp} hp`], c.group === 'Pickup trucks' ? ['Maximum towing', `${c.towing!.toLocaleString('en-US')} lb`] : ['Cargo space', `${c.cargo} cu ft`]];
 const labels: Record<string, string> = { price: 'Price', specs: 'Specs', mpg: 'Fuel economy', safety: 'Crash ratings' };
 ---
 <Base title={`${c.year} ${name(c)}: Price, ${kind} and Specs`} description={about} image={c.photo} share={c.id} schema={[carSchema(c, line)]} page={{ mainEntity: { '@id': `https://sidebycar.com/cars/${c.id}/#car` } }} crumbs={[[t.name, t.path], [name(c), `/cars/${c.id}/`]]}>

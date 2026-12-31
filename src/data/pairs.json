@@ -744,5 +744,1236 @@
     "The Forester stands 68.1 inches against 63.5 and has 8.7 inches of ground clearance against 8.3. Its cargo area is smaller with five seats up, 29.6 cubic feet against 31.4, but far larger once folded: 74.4 against 56.3. Passengers in back get 39.8 inches of legroom in the Mazda and 39.4 in the Subaru."
    ]
   ]
+ },
+ {
+  "a": "chevrolet-colorado",
+  "b": "toyota-tacoma",
+  "summary": "The Colorado Work Truck costs $4,955 less, has more torque and tows more. The Tacoma SR5 goes farther on a gallon and has a hybrid option.",
+  "pickA": [
+   "You want a capable truck for the least money",
+   "Your trailer is near the most a midsize truck can pull",
+   "You don't mind a plain work interior"
+  ],
+  "pickB": [
+   "You drive long distances with an empty bed",
+   "You'd like the choice of a hybrid",
+   "You want a better rollover rating"
+  ],
+  "text": [
+   [
+    "Not the same kind of trim",
+    "Keep this in mind when you read the prices. Our Colorado is the basic Work Truck, at $34,495 with destination. Our Tacoma is an SR5, one step up from the bottom of Toyota's range, at $39,450. Some of that gap is equipment."
+   ],
+   [
+    "Pulling power",
+    "Chevrolet puts one engine in every Colorado, a 2.7L turbo with 430 lb-ft of torque. The Tacoma's 2.4L makes 317. The Chevrolet is rated to tow up to 7,700 lb with the right package, and the Toyota up to 6,500."
+   ],
+   [
+    "Fuel over a year of driving",
+    "The Tacoma is rated at 23 mpg combined and the Colorado at 21. That's a small edge, and it takes a long time to pay back the difference in price."
+   ],
+   [
+    "Cab and bed",
+    "Both have four doors, five seats and a short bed: 61.7 inches in the Colorado and 60.3 in the Tacoma. Rear legroom is tight in each, at 34.7 and 33.7 inches, so bring your tallest passenger to the dealer.\n\nNHTSA gives both trucks four stars overall. For rollover it's three for the Chevrolet and four for the Toyota."
+   ]
+  ]
+ },
+ {
+  "a": "chevrolet-tahoe",
+  "b": "toyota-grand-highlander",
+  "summary": "The Tahoe is a V8 truck for heavy trailers and big crews. The Grand Highlander carries a family for $16,870 less and burns far less gas.",
+  "pickA": [
+   "Your boat or camper weighs more than 5,000 lb",
+   "You need an eighth seat and adult space",
+   "You want a V8 on a truck frame"
+  ],
+  "pickB": [
+   "Most of your miles are school and work",
+   "You'd like a hybrid option",
+   "You want an easier car to park"
+  ],
+  "text": [
+   [
+    "Do you tow?",
+    "This is the first thing to settle. The Tahoe can be set up to pull 8,400 lb, while the Toyota stops at 5,000. If your trailer is a pair of jet skis, either will do. If it's a travel trailer, only the Chevrolet makes sense."
+   ],
+   [
+    "A fuel bill you'll notice",
+    "The V8 Tahoe is rated at 17 mpg combined and the gas Grand Highlander at 24. Over years of commuting that gap costs real money. Toyota also sells hybrid versions, and Chevrolet has a diesel that reaches 24 mpg."
+   ],
+   [
+    "Space, measured",
+    "Behind the third row the Tahoe holds 25.5 cubic feet and the Toyota 20.6. With all seats down it's 122.7 against 97.5. Middle-row passengers get 42 inches of legroom in the Chevrolet and 39.5 in the Toyota.\n\nThe Tahoe seats eight. The XLE version of the Toyota in our table seats seven."
+   ],
+   [
+    "Size works both ways",
+    "The Tahoe is 9.9 inches longer and 1,219 lb heavier. You feel that in parking garages. NHTSA gives each five stars overall, with three for rollover in the taller Tahoe and four in the Toyota."
+   ]
+  ]
+ },
+ {
+  "a": "chevrolet-trailblazer",
+  "b": "chevrolet-trax",
+  "summary": "Two small Chevrolets with the same base engine. The Trax costs $1,900 less. The Trailblazer can be had with all-wheel drive and can tow a little.",
+  "pickA": [
+   "You get snow and want all-wheel drive",
+   "You like sitting up high",
+   "You pull a tiny utility trailer"
+  ],
+  "pickB": [
+   "The lowest price matters most",
+   "You drive mostly on the highway",
+   "You want a full set of crash ratings"
+  ],
+  "text": [
+   [
+    "Same showroom, same engine",
+    "In base form both cars use a 1.2L turbo three-cylinder with 137 hp. Neither is quick. What differs is the gearbox: a CVT in the Trailblazer and a regular 6-speed automatic in the Trax.\n\nIn town the Trailblazer is rated at 30 mpg against 28. On the highway the Trax wins by one, 32 to 31."
+   ],
+   [
+    "The snow question",
+    "Chevrolet doesn't sell a Trax with all-wheel drive. The Trailblazer offers it, though you have to take the 1.3L engine with 155 hp along with it. If you live where roads stay white for weeks, that may settle things."
+   ],
+   [
+    "Shape more than size",
+    "The Trax is the longer and lower of the pair, closer to a tall hatchback. The Trailblazer stands 2.8 inches taller. Inside there's almost nothing between them: 25.3 cubic feet of cargo space here and 25.6 there, with rear legroom within a fraction of an inch."
+   ],
+   [
+    "Paying for it",
+    "Add destination and the Trailblazer LS comes to $25,395 while the Trax LS is $23,495. A buyer who stays on dry pavement gets little back for the extra money."
+   ]
+  ]
+ },
+ {
+  "a": "chevrolet-traverse",
+  "b": "honda-pilot",
+  "summary": "The Traverse has more power and more room for bags. The Pilot seats eight as standard, is shorter, and sits a little higher.",
+  "pickA": [
+   "You pack the car full on every vacation",
+   "You want strong pull from a turbo engine",
+   "You tow and don't want to pay for all-wheel drive"
+  ],
+  "pickB": [
+   "You need the eighth seat without ordering it",
+   "You park on a crowded street",
+   "You prefer a V6"
+  ],
+  "text": [
+   [
+    "Room behind the last row",
+    "A stroller plus groceries is where these two part ways. The Traverse keeps 22.9 cubic feet open behind the third row, and the Pilot 18.6. Fold everything and the Chevrolet reaches 97.6, against 87 for the Honda.\n\nThat space has a cost in the driveway: the Traverse is 4.4 inches longer."
+   ],
+   [
+    "Check the towing line on the Honda",
+    "Both brochures say 5,000 lb. On the Pilot that rating needs all-wheel drive, and the 2WD version in our table is limited to 3,500 lb. The front-drive Traverse is rated for the full figure."
+   ],
+   [
+    "Money and gas",
+    "With destination, the Traverse LT is $42,795 and the Pilot Sport $43,990. Both are rated at 22 mpg combined, so fuel shouldn't decide this one. The warranties match too."
+   ],
+   [
+    "How many people ride along",
+    "Our Traverse has seven seats, with two separate chairs in the middle that leave a path to the back. The Pilot has a bench there and carries eight. If the grandparents ride with you every week, count heads first."
+   ]
+  ]
+ },
+ {
+  "a": "ford-bronco-sport",
+  "b": "subaru-forester",
+  "summary": "Both send power to all four wheels at no extra cost. The Forester is cheaper and roomier inside; the Bronco Sport is shorter and has more torque.",
+  "pickA": [
+   "You park in tight spots and want the shorter SUV",
+   "You like the stronger pull of a turbo engine",
+   "Your cargo usually fits behind an upright back seat"
+  ],
+  "pickB": [
+   "You want to spend less up front and at the pump",
+   "Adults ride in your back seat often",
+   "You want an available hybrid"
+  ],
+  "text": [
+   [
+    "What four driven wheels cost here",
+    "Neither brand charges extra for traction. Add destination and the Forester Base is $31,445, while the Bronco Sport Big Bend is $33,840. That leaves $2,395 in your pocket with the Subaru, before you talk to a dealer.\n\nCrash scores don't separate them: NHTSA gives each one five stars overall and four for rollover."
+   ],
+   [
+    "The engines feel different on paper",
+    "Ford uses a small 1.5L turbo with 180 hp and 200 lb-ft. Subaru's 2.5L flat-four has the same horsepower but 178 lb-ft. The extra torque should help the Ford when you pull away from a light, and it has a regular 8-speed automatic in place of a CVT.\n\nThe Forester gets its money back in fuel, at 29 mpg combined against 27."
+   ],
+   [
+    "Who fits, and what fits",
+    "The Ford is 10.2 inches shorter, and you'll notice where that went. Rear legroom is 36.9 inches against 39.4 in the Subaru. With the seats up, the Bronco Sport actually holds a bit more, 32.5 cubic feet against 29.6. Fold them and the Forester pulls ahead, 74.4 to 65.2."
+   ],
+   [
+    "Trails and trailers",
+    "Subaru gives you 8.7 inches of clearance; the Big Bend has 7.8. The towing numbers in our table belong to pricier versions of both, the Badlands at 2,700 lb and the Wilderness at 3,500 lb. If you plan to tow, check the rating of the exact trim you're buying."
+   ]
+  ]
+ },
+ {
+  "a": "ford-expedition",
+  "b": "ford-explorer",
+  "summary": "The Expedition seats eight with real space in every row and tows far more. The Explorer costs $25,235 less and is easier to park and to fuel.",
+  "pickA": [
+   "You fill all three rows with people and still need luggage space",
+   "You tow a big camper or boat",
+   "You want 400 hp"
+  ],
+  "pickB": [
+   "You use the third row only now and then",
+   "Your garage or parking spot is tight",
+   "You'd rather keep a five-figure sum in the bank"
+  ],
+  "text": [
+   [
+    "Start with how often you carry seven",
+    "Ford builds the Expedition on a truck frame and the Explorer as a family crossover, and the back rows show it. The big one has 41.1 inches of second-row legroom, against 37.5, and a bench for eight.\n\nThe Explorer is made for four or five people with two extra seats for grandparents or a soccer teammate."
+   ],
+   [
+    "The price of going up a size",
+    "Including destination, the Expedition Active is $65,495 and the Explorer Active $40,260. Fuel adds to that every month, at 19 mpg combined for the Expedition and 24 for the Explorer.\n\nUnless you need the size, that's a lot of money to carry around empty space."
+   ],
+   [
+    "What it can pull",
+    "Properly equipped, the Expedition tows up to 9,600 lb with 4x4, while the Explorer stops at 5,000. Our 4x2 version is rated at 6,000 lb, so a buyer with a heavy trailer has to move up to 4x4 and the tow package."
+   ],
+   [
+    "Parking and rollover",
+    "The Expedition is 11.2 inches longer and 8.5 inches taller. Measure your garage door before you order one. Both have five stars overall from NHTSA, but the taller Ford gets three for rollover and the Explorer four."
+   ]
+  ]
+ },
+ {
+  "a": "ford-mustang-mach-e",
+  "b": "tesla-model-y",
+  "summary": "The Mach-E Select costs a little less and has much more torque. The Model Y Standard goes 61 miles farther on a charge and has more room in back.",
+  "pickA": [
+   "Your daily miles are well inside 260",
+   "You want strong low-speed pull from the base version",
+   "You want the lower sticker price"
+  ],
+  "pickB": [
+   "You take long highway trips and hate stopping",
+   "Tall passengers ride in back",
+   "You want the longer basic warranty"
+  ],
+  "text": [
+   [
+    "Sixty-one miles is the real price gap",
+    "With destination, the Ford comes to $39,840 and the Tesla to $41,380, so you save $1,540 with the Mach-E. What you give up is range: 260 miles against 321.\n\nIf you charge at home and your days are short, you may never notice. On a long trip you will, because every extra stop takes time."
+   ],
+   [
+    "How far each kilowatt-hour takes you",
+    "The EPA rates the Model Y at 138 MPGe and the Mach-E at 107. In plain terms, the Tesla covers more ground on the same electricity, so home charging costs less per mile. The Ford is heavier too, at 4,595 lb against 4,061, and that extra weight has to be moved at every light."
+   ],
+   [
+    "Power, and who sits behind you",
+    "Tesla lists 295 hp for its base car and Ford 264, but the Mach-E answers with 387 lb-ft of torque to 310.\n\nBehind the front seats the Tesla is kinder to adults, with 40.5 inches of legroom compared with 38.1. Cargo is a tie until you fold the seats. Then it's 70.8 cubic feet in the Model Y and 59.7 in the Ford."
+   ],
+   [
+    "Coverage and crash scores",
+    "Both cover the battery for 8 years or 100,000 miles. For the rest of the car, Ford stops at 3 years or 36,000 miles and Tesla at 4 years or 50,000. Each earned five stars overall from NHTSA, although the Ford got four for frontal crashes and the Tesla five."
+   ]
+  ]
+ },
+ {
+  "a": "ford-mustang",
+  "b": "honda-accord",
+  "summary": "A sports coupe against a family sedan. The Mustang brings 123 more horsepower and rear-wheel drive; the Accord costs less and has a usable back seat.",
+  "pickA": [
+   "You want a quick car more than a practical one",
+   "The back seat will mostly hold bags",
+   "You prefer rear-wheel drive"
+  ],
+  "pickB": [
+   "Kids or friends ride with you every week",
+   "You drive a lot and watch your gas bill",
+   "You want to keep the payment lower"
+  ],
+  "text": [
+   [
+    "Is the back seat for people or for bags?",
+    "This is the question that settles it. The Accord LX has 40.8 inches of rear legroom and three seats back there. The Mustang has 29.0 inches and two. An adult can squeeze in for a short ride, but nobody will ask to go twice.\n\nTrunks are closer than you'd guess: 13.3 cubic feet in the Ford and 16.7 in the Honda."
+   ],
+   [
+    "What the extra money buys",
+    "With destination, the Mustang is $34,990 and the Accord $29,590, a gap of $5,400. For that you get 315 hp and 350 lb-ft where the Honda has 192 of each. The Ford is also 334 lb heavier, yet it still has far more power for every pound."
+   ],
+   [
+    "Living with each one",
+    "Expect about 26 mpg overall in the Mustang and 32 in the Accord. Ford quotes its horsepower on premium gas, so the full output costs more at the pump, though regular is allowed.\n\nSnow is another point. The Mustang drives its rear wheels and the Accord its front ones, and neither offers all-wheel drive."
+   ],
+   [
+    "Crash scores are a draw",
+    "NHTSA gave both cars five stars in every category, including rollover. The warranties match as well: 3 years or 36,000 miles on the whole car and 5 years or 60,000 on the engine and transmission."
+   ]
+  ]
+ },
+ {
+  "a": "honda-passport",
+  "b": "toyota-4runner",
+  "summary": "The Passport is roomier for people and has all-wheel drive as standard. The 4Runner costs less, carries more cargo and can be a hybrid.",
+  "pickA": [
+   "Adults will sit in the back every week",
+   "You want all-wheel drive without shopping for it",
+   "You like a V6 that makes its power without a turbo"
+  ],
+  "pickB": [
+   "You want to spend less up front",
+   "You pack a lot of gear behind the seats",
+   "You want the option of a hybrid or a third row"
+  ],
+  "text": [
+   [
+    "One comes with all-wheel drive, one makes you add it",
+    "The Passport RTL lists for $44,950 and the 4Runner SR5 for $42,270. That's a $2,680 gap, but it isn't quite like for like. Every Passport has all-wheel drive, while this 4Runner drives only its rear wheels. If you'd add 4WD to the Toyota anyway, compare the final prices."
+   ],
+   [
+    "Honda spends the space on people",
+    "Rear legroom is 40.9 inches in the Passport and 34.8 in the 4Runner. Six inches is the difference between a relaxed trip and knees against the seat. The Toyota answers behind that seat, with 48.4 cubic feet to Honda's 44. Fold everything and it's 90.2 against 83.8."
+   ],
+   [
+    "Turbo torque or a simple V6",
+    "Honda's 3.5L V6 has the edge in horsepower, 285 to 278. Toyota's turbo has a lot more torque, 317 lb-ft to 262, which helps when you tow or climb. Tow ratings follow that pattern: 6,000 lb for the 4Runner line and 5,000 lb for the Passport. Gas mileage is close, at 22 and 21 mpg combined."
+   ],
+   [
+    "Ground clearance and stars",
+    "You sit at about the same height over the trail, with 8.3 inches under the Honda and 8.1 under the Toyota. NHTSA gives the Passport five stars overall and the 4Runner four."
+   ]
+  ]
+ },
+ {
+  "a": "honda-ridgeline",
+  "b": "toyota-tacoma",
+  "summary": "The Ridgeline is the easier truck to live with, thanks to its back seat and standard all-wheel drive. The Tacoma costs less, tows more and uses less gas.",
+  "pickA": [
+   "Your truck is also the family car",
+   "You need traction in snow and rain, not a rock crawler",
+   "Government crash ratings weigh a lot in your choice"
+  ],
+  "pickB": [
+   "You tow more than 5,000 lb",
+   "You want to spend less at the dealer and at the pump",
+   "You want cab, bed and hybrid choices"
+  ],
+  "text": [
+   [
+    "A back seat that adults can use",
+    "The Ridgeline gives rear passengers 36.7 inches of legroom, 3 inches more than the Tacoma Double Cab. It also has a lockable trunk under the bed floor, a good place for groceries or tools you don't want on display."
+   ],
+   [
+    "The Tacoma does heavier work",
+    "Toyota rates its line at up to 6,500 lb of towing, and Honda stops at 5,000 lb. The engines explain part of it. Horsepower is almost equal, 280 to 278, but Toyota's turbo makes 317 lb-ft of torque against 262 from Honda's V6. Payload is closer: 1,583 lb for the Ridgeline Sport and up to 1,705 lb in the Tacoma line."
+   ],
+   [
+    "Count the driven wheels before the dollars",
+    "A Ridgeline Sport lists for $40,795 and a Tacoma SR5 for $37,705. The Honda price includes all-wheel drive, and this Tacoma has rear-wheel drive only. The Toyota gets 23 mpg combined to Honda's 21, so the Honda also costs more to run. You're paying $3,090 for the extra traction and the roomier cab."
+   ],
+   [
+    "Bed length and safety scores",
+    "Honda's bed is 64 inches long and this Tacoma's is 60.3, though Toyota also sells a 6 ft one. In government crash tests the Ridgeline earned five stars overall and the Tacoma four. The front crash score is the big difference, with five stars against three."
+   ]
+  ]
+ },
+ {
+  "a": "hyundai-ioniq-9",
+  "b": "hyundai-palisade",
+  "summary": "Same length, same maker, two ways to power it. The Ioniq 9 S goes 335 miles on a charge. The Palisade SE costs $19,570 less and seats eight.",
+  "pickA": [
+   "You have a charger, or a place to put one",
+   "You want five stars in every NHTSA rating",
+   "You carry cargo with all three rows in use"
+  ],
+  "pickB": [
+   "Price comes first",
+   "You travel where fast chargers are rare",
+   "You need room for eight people"
+  ],
+  "text": [
+   [
+    "One size, two very different bills",
+    "Park them side by side and the tape measure says 199.2 inches for both. The price tags don't match at all. The Ioniq 9 S is $60,605 with destination, and the Palisade SE $41,035.\n\nThe Palisade's V6 gets 21 mpg combined, so the electric one saves money on every mile you charge at home. It would take a very long time to save $19,570."
+   ],
+   [
+    "Is 335 miles enough?",
+    "For daily driving it's plenty, and you'd plug in once or twice a week. On a long trip, Hyundai quotes 24 minutes to go from 10 to 80% at a 350 kW charger. At a Tesla V3 Supercharger it's 40.\n\nThe Palisade fills up in a few minutes anywhere. If your holidays go through empty country, that counts for more than any range figure."
+   ],
+   [
+    "Seats, stars and trailers",
+    "The Ioniq 9 S has seven seats and the Palisade SE eight. With every row up, the electric SUV keeps 21.9 cubic feet for bags and the gas one 19.1. Legroom in the second row is within 0.2 inches.\n\nNHTSA gave the Ioniq 9 five stars in every category. The Palisade also has five overall, with four for the front crash and rollover. To tow 5,000 lb with the Ioniq 9 you need an AWD version, since the S is limited to 3,500."
+   ]
+  ]
+ },
+ {
+  "a": "hyundai-santa-cruz",
+  "b": "ford-maverick",
+  "summary": "The Santa Cruz SE costs $1,140 less and pulls more in base form. The Maverick hybrid gets 38 mpg combined against 25 and carries a bit more.",
+  "pickA": [
+   "You tow a small trailer with the base truck",
+   "You want the lower price and longer warranty",
+   "You need more than 4,000 lb of towing"
+  ],
+  "pickB": [
+   "You drive many miles, mostly in town",
+   "You load the bed near its limit",
+   "You want a hybrid pickup"
+  ],
+  "text": [
+   [
+    "Thirteen miles per gallon apart",
+    "The Maverick XLT here is a hybrid, rated at 38 mpg combined. The Hyundai's regular 2.5L engine gets 25. Around town it's 42 against 22, and that's where many small trucks live.\n\nThe Santa Cruz starts lower, at $31,350 with destination to the Ford's $32,490. Drive a lot and fuel will eat that $1,140 before long."
+   ],
+   [
+    "Which one pulls the trailer",
+    "In the versions compared here, the Hyundai wins easily. It's rated for 3,500 lb with trailer brakes, and the front-wheel-drive Maverick hybrid for 2,000.\n\nAt the top of each line, a turbo Santa Cruz reaches 5,000 lb and an all-wheel-drive Maverick with the tow package 4,000. If your trailer weighs more than that, you need a bigger truck."
+   ],
+   [
+    "Short beds, small differences",
+    "Neither bed is long. Ford's is 54.4 inches and Hyundai's 52.1, so long boards ride with the tailgate down in both. The Ford is also rated for 89 lb more payload.\n\nPeople in the back seat get 36.5 inches of legroom in the Santa Cruz and 35.9 in the Maverick. Hyundai's powertrain warranty lasts 10 years or 100,000 miles. Ford stops at 5 years or 60,000."
+   ]
+  ]
+ },
+ {
+  "a": "hyundai-venue",
+  "b": "chevrolet-trax",
+  "summary": "The Venue SE is $1,295 cheaper with destination and has the longer warranty. The Trax gives you far more space, more power and a fifth star.",
+  "pickA": [
+   "You want the lowest price",
+   "You park on tight city streets",
+   "You plan to keep it past five years"
+  ],
+  "pickB": [
+   "Adults will ride in back",
+   "You carry bulky things",
+   "You spend a lot of time on the highway"
+  ],
+  "text": [
+   [
+    "Nineteen inches decide most of it",
+    "The Venue is 159.1 inches long and the Trax 178.6. In a crowded city, a car 19.5 inches shorter fits spots the Chevrolet has to pass by.\n\nYou give up room for that. The Hyundai has 34.3 inches of rear legroom against 38.7 in the Trax, so tall friends will feel it on the first ride."
+   ],
+   [
+    "Bikes, boxes and big shopping trips",
+    "With the seats up, the Trax holds 25.6 cubic feet and the Venue 18.7. Fold them and it's 54.1 to 31.9. For one or two people the Hyundai is enough. A family with a stroller will want the Chevrolet."
+   ],
+   [
+    "Power, stars and years of cover",
+    "The Venue's 1.6L engine makes 121 hp and 113 lb-ft. The Trax has 137 hp and 162 lb-ft, which you'll feel most when you merge. Gas is no tiebreaker, at 31 mpg combined for the Hyundai and 30 for the Chevrolet.\n\nIn government crash tests, the Trax earned five stars overall and the Venue four. Hyundai's answer is its powertrain warranty: 10 years or 100,000 miles, twice as long as Chevrolet's. With destination, it's $22,200 against $23,495."
+   ]
+  ]
+ },
+ {
+  "a": "jeep-cherokee",
+  "b": "toyota-rav4",
+  "summary": "Two hybrids with no gas-only version. The RAV4 LE costs less and gets 43 mpg; the Cherokee is longer, and all-wheel drive is standard.",
+  "pickA": [
+   "You want all-wheel drive without paying for a higher grade",
+   "You often drive on snow or dirt",
+   "You want a little more legroom in back"
+  ],
+  "pickB": [
+   "Your budget is tight",
+   "You want the fewest stops for gas",
+   "You load the area behind the back seat to the top"
+  ],
+  "text": [
+   [
+    "The price gap is partly about drive wheels",
+    "A base Cherokee is $36,995 once destination is added. A RAV4 LE is $33,495, or $3,500 less. The Jeep drives all four wheels as standard, and the LE drives only the front pair.\n\nSo in a dry, warm state the Toyota's lower price is a real saving. If you need all-wheel drive, price a RAV4 that has it and compare again."
+   ],
+   [
+    "Six miles per gallon apart",
+    "The Jeep's 37 mpg combined is good for an SUV of 4,295 lb. The Toyota weighs 701 lb less and manages 43. In town the distance grows, 47 mpg to 39, so city drivers gain the most from the RAV4.\n\nPower won't settle it: 226 hp for the Toyota, 210 for the Jeep."
+   ],
+   [
+    "Bigger outside, not in the trunk",
+    "At 188.1 inches the Cherokee is 7.1 inches longer, which you'll notice in a tight garage. Yet the RAV4 holds more behind the second row, 37.8 cubic feet to 33.6. Back-seat riders get slightly more legroom in the Jeep, 38.5 inches to 37.8."
+   ],
+   [
+    "The small print on towing",
+    "Each one is listed at 3,500 lb, with conditions. The Cherokee needs the Trailer Tow Group, so ask the dealer whether the base trim can be ordered with it. A RAV4 LE stops at 1,750 lb, and only higher AWD grades reach the full figure."
+   ]
+  ]
+ },
+ {
+  "a": "jeep-compass",
+  "b": "subaru-crosstrek",
+  "summary": "Both send power to all four wheels at the base price. The Crosstrek costs less and uses less gas; the Compass is stronger and has a bigger trunk.",
+  "pickA": [
+   "You often fill the trunk with five seats in use",
+   "You want stronger pull at low speed",
+   "Taller passengers sit in the second row"
+  ],
+  "pickB": [
+   "A lower price and a smaller gas bill come first for you",
+   "Crash scores are high on your list",
+   "You drive on rutted roads or deep snow"
+  ],
+  "text": [
+   [
+    "Paying more for the Jeep",
+    "The Compass Latitude comes to $31,545 with destination. The Crosstrek Base comes to $28,415, so the Subaru leaves $3,130 in your pocket before you talk about discounts.\n\nWhat the extra money buys is mostly muscle: 200 hp and 221 lb-ft in the Jeep, 180 hp and 178 lb-ft in the Subaru. The Compass also shifts through a regular 8-speed automatic, while the Crosstrek has a CVT."
+   ],
+   [
+    "A shorter car with the larger trunk",
+    "The Compass is 3 inches shorter bumper to bumper, yet it takes 27.2 cubic feet of luggage behind the back seat. The Crosstrek takes 19.9. If you travel with a stroller or big suitcases, that gap matters more than the length.\n\nFold the seat and the Jeep still leads, 59.8 to 54.7. Its second row has 1.8 inches more legroom too."
+   ],
+   [
+    "Where the Subaru pulls ahead",
+    "Gas is the clearest one: 29 mpg combined for the Crosstrek, 26 for the Compass. NHTSA gives the Subaru five stars overall and the Jeep four.\n\nDon't assume the Jeep badge means more clearance. The Latitude has 8.1 inches under it and the Crosstrek 8.7. For a trailer, the Compass is rated for up to 2,000 lb when properly equipped, and the base Crosstrek for 1,500 lb."
+   ]
+  ]
+ },
+ {
+  "a": "jeep-gladiator",
+  "b": "toyota-tacoma",
+  "summary": "The Gladiator has standard four-wheel drive, a roomier back seat and the higher tow limit. The Tacoma costs less and goes farther on a gallon.",
+  "pickA": [
+   "You need four-wheel drive anyway",
+   "Grown-ups will use the back seat",
+   "You like a truck whose roof and doors come off"
+  ],
+  "pickB": [
+   "Most of your miles are on pavement",
+   "You want more torque from the base engine",
+   "You might move up to a hybrid later"
+  ],
+  "text": [
+   [
+    "Compare them with the same wheels driven",
+    "At first glance the Toyota is cheaper by $2,365, destination included: $39,450 for the SR5 against $41,815 for the Sport. But that Tacoma drives only its rear wheels, and every Gladiator is a 4x4.\n\nIf you'd add four-wheel drive to the Tacoma, get that quote before calling it the cheaper truck."
+   ],
+   [
+    "Older V6, newer turbo",
+    "The Jeep's 3.6L V6 makes 285 hp, a touch more than the Toyota's 278. Torque goes the other way, 260 lb-ft to 317, and that's what you feel leaving a light with a loaded bed.\n\nThe turbo also drinks less. EPA ratings are 23 mpg combined for this Tacoma and 19 for the Gladiator, which weighs 430 lb more."
+   ],
+   [
+    "What fits in the cab and behind it",
+    "Rear legroom is the Jeep's quiet advantage: 38.3 inches, against 33.7 in the Double Cab. The beds are the same length at 60.3 inches.\n\nThe Gladiator line tops out at 7,700 lb of towing and the Tacoma line at 6,500 lb. Neither number belongs to a basic truck. A Sport without the Max Trailer Tow Group carries just 1,025 lb, people included, so read the door label of the one you're buying."
+   ]
+  ]
+ },
+ {
+  "a": "kia-carnival",
+  "b": "toyota-sienna",
+  "summary": "The Carnival LX costs $3,980 less with destination and holds more. The hybrid Sienna returns 36 mpg combined against 21.",
+  "pickA": [
+   "You want to spend less up front",
+   "You fill the space behind the third row",
+   "You prefer a V6 with a regular automatic"
+  ],
+  "pickB": [
+   "You drive a lot and want smaller fuel bills",
+   "You need all-wheel drive",
+   "You need eight seats on the entry trim"
+  ],
+  "text": [
+   [
+    "Fuel is the real price difference",
+    "The Carnival LX comes to $38,935 with destination and the Sienna LE to $42,915. That lead shrinks every time you fill up. Kia's 3.5L V6 is rated at 21 mpg combined, while the Toyota hybrid manages 36.\n\nIn city traffic the gap is wider still, 18 mpg to 36. If your week is school runs and errands, work out your own miles before you pick the cheaper van."
+   ],
+   [
+    "Where the Kia has more room",
+    "Behind the third row, the Carnival has 40.2 cubic feet and the Sienna 33.5. That's where the stroller and the groceries go when every seat is taken. Kia lists 145.1 cubic feet at most, against 101 for Toyota.\n\nPassengers won't notice much. Second-row legroom is 40.5 inches in the Kia and 39.9 in the Toyota."
+   ],
+   [
+    "Eight seats, snow and trailers",
+    "The LX has seven seats, so a family of eight has to move up to the LXS at $39,390. The Sienna LE in this table already seats eight. Toyota also sells the Sienna with all-wheel drive, which Kia doesn't offer on this van.\n\nBoth are rated to tow 3,500 lb, and their NHTSA stars are identical."
+   ]
+  ]
+ },
+ {
+  "a": "kia-ev9",
+  "b": "kia-telluride",
+  "summary": "Two Kias with three rows. The electric EV9 costs $15,810 more and goes 230 miles on a charge. The Telluride seats eight and fills up anywhere.",
+  "pickA": [
+   "You can charge at home every night",
+   "Most of your trips are local",
+   "You want to stop buying gas"
+  ],
+  "pickB": [
+   "You take long family road trips",
+   "You need an eighth seat",
+   "You want to spend a lot less"
+  ],
+  "text": [
+   [
+    "What going electric costs here",
+    "With destination, the EV9 Light is $56,545 and the Telluride LX $40,735. The gas SUV is rated at 22 mpg combined, so fuel adds up, but $15,810 pays for years of it.\n\nThe EV9 makes its case at home. If you can plug in overnight at a fair electricity rate, you start each morning full and skip the gas station."
+   ],
+   [
+    "Range on a family trip",
+    "The EV9 Light is rated for 230 miles, and highway speed, cold and a full load all cut into that. On a 350 kW charger, Kia says a fast charge takes about 20 minutes. You still have to find one.\n\nThere's a longer-range Light with 305 miles for $57,900 before destination. If you leave town often, that's the EV9 to look at first."
+   ],
+   [
+    "Inside, they are closer than you think",
+    "Second-row legroom is 42.8 inches in the EV9 and 43 in the Telluride. Behind the third row you get 20.2 cubic feet or 22.3, and with the rows folded 81.7 or 89.3.\n\nCount your passengers, though. This EV9 has seven seats and the Telluride eight. Check the trailer rating too. Kia lists up to 5,000 lb for both model lines, but this EV9 Light stops at 2,000."
+   ]
+  ]
+ },
+ {
+  "a": "kia-k5",
+  "b": "hyundai-sonata",
+  "summary": "Same 191 hp engine and only $40 between them. The Sonata goes farther on a gallon and has a hybrid. The K5 adds AWD on the GT-Line.",
+  "pickA": [
+   "You like the way it looks",
+   "You want all-wheel drive on the sporty GT-Line trim",
+   "You want a touch more legroom in back"
+  ],
+  "pickB": [
+   "You want the better mileage of the two",
+   "You may want a hybrid",
+   "You compare rollover ratings"
+  ],
+  "text": [
+   [
+    "Two badges on much the same car",
+    "Kia and Hyundai are sister companies, and it shows. Both sedans use a 2.5L four-cylinder with 191 hp and an 8-speed automatic. Trunk space is 15.6 cubic feet in each, and the lengths differ by 0.2 inches.\n\nWith destination, the K5 LXS is $28,735 and the Sonata SE is $28,695. A dealer discount on either one will matter more than that."
+   ],
+   [
+    "Small gains for the Sonata",
+    "Hyundai's sedan is rated at 32 mpg combined and Kia's at 30. In the city it's 28 against 26. You'd save a little on gas each year, not a fortune.\n\nIf mileage is the point, look at the Sonata Hybrid. Kia has no hybrid K5 to answer it. NHTSA gives both five stars overall, but the Sonata earns five for rollover and the K5 four."
+   ],
+   [
+    "What would tip it to the K5",
+    "The rear seat has 35.2 inches of legroom, compared with 34.8 in the Hyundai. That's a finger's width, and neither car is generous for a tall adult.\n\nAll-wheel drive is the clearer reason. Kia sells it on the GT-Line from $30,090 before destination. Hyundai keeps it for the SEL Sport. The warranties are the same, so sit in both and choose the one that fits you."
+   ]
+  ]
+ },
+ {
+  "a": "kia-niro",
+  "b": "toyota-prius",
+  "summary": "The Niro LX is $960 cheaper with destination and much roomier in back. The Prius is quicker, thriftier at 57 mpg combined and rated safer.",
+  "pickA": [
+   "Grown-ups or car seats go in the back",
+   "You like to sit higher",
+   "You want the longer warranty"
+  ],
+  "pickB": [
+   "You want the best mileage you can get",
+   "You want more power for the highway",
+   "You need all-wheel drive in a hybrid"
+  ],
+  "text": [
+   [
+    "Both sip gas, one sips less",
+    "The Prius LE is rated at 57 mpg combined and the Niro LX at 53. Four miles per gallon sounds like a lot, but at this level it's a small amount of money over a year.\n\nSo don't choose on fuel alone. The Kia comes to $28,885 with destination and the Toyota to $29,845, and the way each one fits your life is a bigger deal."
+   ],
+   [
+    "The back seat makes the Niro's case",
+    "Rear legroom is 39.8 inches in the Kia and 34.8 in the Toyota. Five inches is the difference between knees against the seat and a comfortable ride. The Niro is also 4.9 inches taller, so you bend less to buckle a child.\n\nCargo is nearly even with the seats up: 22.8 cubic feet for the Niro and 23.8 for the Prius."
+   ],
+   [
+    "Pace, grip and crash tests",
+    "Toyota's hybrid makes 194 hp and Kia's 139. You'll notice it on a short on-ramp or a long hill. The Prius can also be had with all-wheel drive, and the Niro can't.\n\nIn NHTSA testing the Prius earned five stars overall and the Niro four. Kia's reply is time: 10 years or 100,000 miles on the powertrain, against 5 years or 60,000 from Toyota."
+   ]
+  ]
+ },
+ {
+  "a": "mazda-cx-30",
+  "b": "subaru-crosstrek",
+  "summary": "Two small AWD SUVs $445 apart. The Crosstrek holds more, sits higher and uses less gas; the CX-30 has a bit more power and a regular automatic.",
+  "pickA": [
+   "You dislike the feel of a CVT",
+   "A shorter car helps where you park",
+   "You may want a turbo engine later"
+  ],
+  "pickB": [
+   "You fold the back seat often",
+   "Your road has ruts or deep snow",
+   "You want more miles from each tank of gas"
+  ],
+  "text": [
+   [
+    "AWD comes with either one",
+    "You don't pay extra for all-wheel drive here. With destination included, the CX-30 2.5 S is $27,970 and the Crosstrek Base is $28,415. That $445 is small enough for a dealer discount to erase, so compare real quotes.\n\nNHTSA gave them identical scores: five stars overall and four for rollover."
+   ],
+   [
+    "Cargo looks equal until the seat folds",
+    "Seats up, it's 20.2 cubic feet in the Mazda and 19.9 in the Subaru, which you'd never notice. Fold the back row and the Crosstrek opens up to 54.7 cubic feet, while the CX-30 stops at 45.2. A bike or a dresser makes that difference obvious. Neither one has a generous back seat: 36.3 inches of legroom against 36.5."
+   ],
+   [
+    "How each one gets down the road",
+    "Mazda pairs its 186 hp engine with a 6-speed automatic that shifts through real gears. Subaru uses a CVT and 180 hp, and gets 29 mpg combined to the Mazda's 27. The Crosstrek also rides 8.7 inches off the ground, against 8, and there's a hybrid version. Mazda's step up is a turbo with 227 hp on regular gas."
+   ]
+  ]
+ },
+ {
+  "a": "mazda-cx-70",
+  "b": "jeep-grand-cherokee",
+  "summary": "The Grand Cherokee costs less and tows more. The CX-70 includes AWD, uses less gas and has a larger cargo area behind two roomy rows.",
+  "pickA": [
+   "You want AWD without adding an option",
+   "Your weekends involve a lot of gear and no trailer",
+   "You'd rather have torque low in the rev range"
+  ],
+  "pickB": [
+   "You have a boat or a heavy trailer to pull",
+   "You want to spend less up front",
+   "A shorter SUV fits your garage better"
+  ],
+  "text": [
+   [
+    "Why the price gap is smaller than it looks",
+    "Delivered, a Grand Cherokee Laredo 4x2 is $40,915 and a CX-70 3.3 Turbo Preferred is $44,395. That's $3,480 in the Jeep's favor, but the Jeep drives only its rear wheels. Adding 4x4 costs $2,000, which uses up more than half of the difference.\n\nMazda also puts heated leather seats in this trim, so compare equipment lists before you judge the price."
+   ],
+   [
+    "Trailers belong behind the Jeep",
+    "Jeep rates the Grand Cherokee for as much as 6,200 lb with the right equipment. The CX-70 tops out at 5,000 lb, and the Preferred is held to 3,500. A small boat on its trailer can pass that lower limit, so weigh yours first."
+   ],
+   [
+    "Long body, big trunk",
+    "At 200.8 inches the Mazda is 7.3 inches longer than the Jeep. You get some of that back as storage: 39.6 cubic feet behind the seat against 37.7, and 75.3 against 70.8 with it folded. Rear passengers have 39.4 inches of legroom, compared with 38.2."
+   ],
+   [
+    "Fuel and crash scores",
+    "EPA numbers are 25 mpg combined for the CX-70 and 22 for the Laredo. The Mazda has less horsepower, 280 to 293, but 332 lb-ft of torque to the V6's 260. NHTSA awarded each one five stars overall. The Jeep did better in the frontal crash, with five stars to four, and the CX-70 has no published side score."
+   ]
+  ]
+ },
+ {
+  "a": "mazda-cx-90",
+  "b": "hyundai-palisade",
+  "summary": "Nearly the same price with destination. The CX-90 includes AWD and burns less gas; the Palisade has far more room and a longer warranty.",
+  "pickA": [
+   "You need all-wheel drive at the entry price",
+   "Low-speed pull matters more to you than peak power",
+   "The third row will mostly stay folded"
+  ],
+  "pickB": [
+   "Teenagers or adults ride in back",
+   "You load strollers or luggage with all seats in use",
+   "You plan to keep the car past the usual warranty"
+  ],
+  "text": [
+   [
+    "$90 apart, but not the same deal",
+    "The CX-90 3.3 Turbo Select costs $40,945 delivered and the Palisade SE costs $41,035. Look at the wheels being driven, though. Mazda includes all-wheel drive in that figure, and the Hyundai at this price is front-wheel drive. If you live with snow, the CX-90 is the cheaper answer."
+   ],
+   [
+    "Room is where the Hyundai pulls away",
+    "Behind the third row you get 19.1 cubic feet in the Palisade and 14.9 in the CX-90, so a few grocery bags fewer. Fold everything and it's 86.7 against 74.2. Second-row legroom follows the same pattern, 43 inches to 39.4. Mazda lists only 30.4 inches for its third row, so try it with the people who'll sit there."
+   ],
+   [
+    "A six-cylinder that drinks less",
+    "The Mazda's turbo six is helped by a small electric motor. It's rated at 25 mpg combined and the Palisade's V6 at 21, even though the Hyundai drives only two wheels. Torque favors the CX-90 as well, 332 lb-ft to 260, so it needs less effort to pull a full load uphill.\n\nFor towing, read the trim sheet. The CX-90 Select is limited to 3,500 lb, and 5,000 lb takes a Premium Sport."
+   ],
+   [
+    "What happens after five years",
+    "If you buy new, Hyundai's engine and transmission coverage lasts a decade or 100,000 miles. Mazda's stops at 5 years or 60,000. Crash scores won't settle it, since both have five stars overall and four in the frontal rating."
+   ]
+  ]
+ },
+ {
+  "a": "mazda-mx-5-miata",
+  "b": "mazda-mazda3",
+  "summary": "Similar power from one brand, opposite uses. The Miata is a light two-seat convertible; the Mazda3 seats five, costs less and carries real luggage.",
+  "pickA": [
+   "You have another car for errands and family",
+   "Open-air driving is the whole point",
+   "You enjoy a manual gearbox"
+  ],
+  "pickB": [
+   "This will be your only car",
+   "You carry more than one passenger",
+   "You want a car with published crash ratings"
+  ],
+  "text": [
+   [
+    "Weight tells the story",
+    "On paper the engines look alike: 181 hp in the Miata and 186 in the Mazda3. But the Miata weighs 2,366 lb, which is 745 less, and sends its power to the rear wheels. It's also 29.4 inches shorter. A light, small car responds faster to everything you do, and that's what you're paying for."
+   ],
+   [
+    "Two seats and 4.6 cubic feet",
+    "A couple of soft bags will fill the Miata's trunk. The Mazda3 sedan has 13.2 cubic feet and a back seat, so it can handle a Costco run or an airport pickup. Its own back seat is small for the class, but the Miata has none. If you don't have a second car, think through an ordinary week before choosing the convertible."
+   ],
+   [
+    "What the fun costs",
+    "The Miata Sport is $32,295 with destination, $6,330 more than the Mazda3 2.5 S at $25,965. You don't give up much gas mileage, with 29 mpg combined against 30, though Mazda recommends premium for the roadster.\n\nThe entry Miata has a manual gearbox. An automatic means the Grand Touring, at $37,300."
+   ],
+   [
+    "Safety information",
+    "NHTSA gives the Mazda3 five stars overall. We found no government rating for the Miata. That doesn't make it unsafe, only harder to compare."
+   ]
+  ]
+ },
+ {
+  "a": "nissan-frontier",
+  "b": "toyota-tacoma",
+  "summary": "The Frontier costs less and has a stronger V6 for towing. The Tacoma uses less gas and offers a hybrid.",
+  "pickA": [
+   "You want the cheaper crew cab",
+   "You tow close to the limit of a midsize truck",
+   "You like a V6 without a turbo"
+  ],
+  "pickB": [
+   "You drive a lot and watch your fuel bill",
+   "You might want a hybrid",
+   "You prefer strong torque from a turbo"
+  ],
+  "text": [
+   [
+    "A V6 on one side, a turbo on the other",
+    "Nissan fits a 3.8L V6 in every Frontier, good for 310 hp and 281 lb-ft. The Tacoma SR5 has a 2.4L turbo four with 278 hp, but more torque: 317 lb-ft.\n\nTorque is what you feel when you pull away with a load. The Toyota is also the only one of the two with a hybrid."
+   ],
+   [
+    "The Nissan is thousands cheaper",
+    "A Frontier S Crew Cab costs $35,325 with destination. The Tacoma SR5 Double Cab comes to $39,450, which is $4,125 more. Bear in mind that the S is Nissan's basic trim, so compare equipment before you call it a bargain."
+   ],
+   [
+    "Heavy trailers and heavy loads",
+    "Frontier towing goes up to 7,150 lb and Tacoma towing up to 6,500 lb. Both figures belong to particular versions. The Crew Cab S here is rated for 7,040 lb.\n\nFor weight in the bed, Toyota is ahead, with a top payload of 1,705 lb against 1,590 lb."
+   ],
+   [
+    "Gas money and tight streets",
+    "The Tacoma returns 23 mpg combined and the Frontier 21. Over years of commuting, that chips away at the lower price of the Nissan.\n\nWidth favors the Frontier in a narrow garage: 73 inches, against 76.9 for the Toyota. Back seats are equally snug, with 33.2 and 33.7 inches of legroom."
+   ]
+  ]
+ },
+ {
+  "a": "nissan-kicks",
+  "b": "chevrolet-trax",
+  "summary": "The Trax costs less and has far more rear legroom. The Kicks offers AWD, sits higher and is shorter to park.",
+  "pickA": [
+   "You need all-wheel drive",
+   "Your road has ruts, snow or steep driveways",
+   "Your parking spot is short"
+  ],
+  "pickB": [
+   "Adults ride in back often",
+   "You want the smaller bill at the dealer",
+   "You care most about the crash score"
+  ],
+  "text": [
+   [
+    "Snow may settle it",
+    "Chevrolet sells the Trax with front-wheel drive and nothing else. Nissan lets you add AWD to the Kicks S, which then starts at $24,230.\n\nThe Kicks also rides higher, with 8.4 inches under the body against 7.3. That extra inch helps on a rutted driveway or an unplowed street."
+   ],
+   [
+    "Who sits behind the driver",
+    "Rear legroom is 38.7 inches in the Trax and 34.5 in the Kicks. A tall passenger will notice a gap of 4.2 inches on any long drive.\n\nLuggage tips the other way. With front-wheel drive, the Kicks S takes 30 cubic feet behind the back seat and the Trax 25.6. AWD drops the Kicks to 23.9, so its cargo lead goes away."
+   ],
+   [
+    "What you pay, and what you burn",
+    "With destination, the Trax LS comes to $23,495 and the Kicks S to $24,305. That leaves $810 between them.\n\nThe Nissan gets 35 mpg on the highway and the Chevy 32. In town they tie at 28, so only long commutes will show a difference at the pump."
+   ],
+   [
+    "Stars from the government",
+    "NHTSA gives the Trax five stars overall and the Kicks four. The gap comes from the front crash score, where the Chevy has four stars and the Nissan three. Side and rollover scores are equal."
+   ]
+  ]
+ },
+ {
+  "a": "nissan-pathfinder",
+  "b": "honda-pilot",
+  "summary": "The Pathfinder costs less and can tow more once equipped. The Pilot has much more second-row legroom and more cargo space.",
+  "pickA": [
+   "You want to spend less on a three-row SUV",
+   "You pull a camper or a boat",
+   "You want towing strength without paying for all-wheel drive"
+  ],
+  "pickB": [
+   "Teenagers or adults use the second row",
+   "You carry bags with every seat taken",
+   "You often fold the seats to haul big things"
+  ],
+  "text": [
+   [
+    "Two V6 engines, one horsepower apart",
+    "Neither one uses a turbo. The Pilot makes 285 hp from its 3.5L V6 and the Pathfinder 284 from an engine of the same size. Torque is nearly identical too, at 262 lb-ft and 259.\n\nFuel use is close as well: 23 mpg combined for the Nissan, 22 for the Honda. You can leave the engine out of this decision."
+   ],
+   [
+    "Legroom is where the Honda pulls ahead",
+    "Second-row passengers get 40.8 inches in the Pilot and 35.5 in the Pathfinder. If your kids are tall, or still ride in bulky rear-facing seats, try both in person.\n\nThe Pilot also holds 18.6 cubic feet behind the third row, against 16.6. Fold everything and it reaches 87 cubic feet to the Nissan's 80.5."
+   ],
+   [
+    "Check the hitch before you sign",
+    "A Pathfinder SV tows 3,500 lb as it leaves the factory. Add the $2,250 SV Premium Package and the limit becomes 6,000 lb, even with front-wheel drive.\n\nHonda tops out at 5,000 lb, and only with AWD. A front-drive Pilot stops at 3,500 lb."
+   ],
+   [
+    "The bill with destination",
+    "Nissan asks $41,565 for the SV with front-wheel drive. The Pilot Sport comes to $43,990, or $2,425 more. Their crash scores from NHTSA are the same, with five stars overall, so safety ratings won't break the tie."
+   ]
+  ]
+ },
+ {
+  "a": "ram-2500",
+  "b": "ram-1500",
+  "summary": "These two land within $645 of each other. The 2500 is for heavy trailers and loads. The 1500 has more rear legroom, an EPA rating and an easier size.",
+  "pickA": [
+   "You pull a heavy trailer most weeks",
+   "You load the bed with stone, tools or a camper",
+   "You want the option of a Cummins diesel"
+  ],
+  "pickB": [
+   "Your truck is also the family car",
+   "You drive long distances with an empty bed",
+   "You want to know the mileage before you buy"
+  ],
+  "text": [
+   [
+    "The heavier truck barely costs more",
+    "A Tradesman 2500 is $50,475 and a Big Horn 1500 is $50,030. Destination makes it $53,270 against $52,625. The catch is equipment: Tradesman is the work trim, with a vinyl bench, while Big Horn sits a step up in its line."
+   ],
+   [
+    "When the 2500 earns its keep",
+    "The 6.4L V8 makes 405 hp and 429 lb-ft, against 305 hp and 269 lb-ft from the V6 in the 1500. This crew cab is rated to tow 15,320 lb. No 1500 goes past 11,610 lb.\n\nFor weight in the bed, this 2500 takes up to 3,607 lb, and the 1500 line tops out at 2,360. If your loads stay below that, you're paying for strength you won't use."
+   ],
+   [
+    "No official mpg to go by",
+    "The 1500 with this V6 is rated at 22 mpg combined. The government doesn't rate trucks as heavy as the 2500, so its window sticker has no number to compare. Plan on a bigger fuel bill and ask owners with a similar load."
+   ],
+   [
+    "Living with the size",
+    "Passengers get 45.2 inches of rear legroom in the 1500 and 40.2 in the 2500. The bigger truck is 5.9 inches longer, though part of that goes to the bed: 76.3 inches, against 67.4. Measure your garage first.\n\nCrash ratings are the same, four stars overall."
+   ]
+  ]
+ },
+ {
+  "a": "subaru-ascent",
+  "b": "honda-pilot",
+  "summary": "The Ascent includes AWD, costs less and tows 5,000 lb in any trim. The Pilot has more legroom, more cargo space and a stronger V6.",
+  "pickA": [
+   "You deal with snow and steep driveways",
+   "You'll tow with the entry trim",
+   "You want the higher front crash rating"
+  ],
+  "pickB": [
+   "Tall passengers use the second row",
+   "You often fold both back rows for big loads",
+   "You prefer a V6 and a regular automatic"
+  ],
+  "text": [
+   [
+    "Add AWD and the gap widens",
+    "The Ascent Premium is $42,245 with destination. A Pilot Sport with front-wheel drive is $43,990, so you're already $1,745 ahead with the Subaru. Honda charges another $2,100 for all-wheel drive on that trim, and every Ascent has it."
+   ],
+   [
+    "Towing without climbing the price list",
+    "Both reach 5,000 lb. In the Honda you need all-wheel drive to get there, because the front-drive version is held to 3,500 lb. The cheapest Ascent carries the full rating. It also has 8.7 inches of ground clearance to the Pilot's 7.3, useful at a boat ramp or on a rutted campsite road."
+   ],
+   [
+    "Honda built the bigger cabin",
+    "Second-row riders get 40.8 inches of legroom in the Pilot and 38.6 in the Ascent. With all eight seats up the trunks are close, 18.6 cubic feet to 17.8. Lay every seat flat and the Pilot holds 87 cubic feet, while the Ascent holds 75.6. For moving a kid into a dorm, the Honda might save you a second trip."
+   ],
+   [
+    "Engines, gas and safety",
+    "Subaru's turbo four makes 260 hp and 277 lb-ft. Honda's V6 answers with 285 hp and 262 lb-ft. Neither wins at the pump, since the EPA gives both 22 mpg combined. For a frontal crash, NHTSA gives the Ascent five stars and the Pilot four."
+   ]
+  ]
+ },
+ {
+  "a": "subaru-impreza",
+  "b": "subaru-crosstrek",
+  "summary": "Much of the same car at two heights. The Crosstrek costs $625 more and adds power and clearance; the Impreza is lower and holds slightly more.",
+  "pickA": [
+   "Your driving is all pavement",
+   "Loading a roof rack should be easy",
+   "Rollover rating matters to you"
+  ],
+  "pickB": [
+   "You drive on dirt roads or unplowed streets",
+   "You want the stronger engine",
+   "You need to tow something light"
+  ],
+  "text": [
+   [
+    "What $625 gets you",
+    "Delivered prices are $27,790 for the Impreza Sport and $28,415 for the Crosstrek Base. The extra money buys a larger engine: 180 hp and 178 lb-ft, instead of 152 and 145. You'll feel that on a highway ramp. It costs nothing at the pump, as both are rated at 29 mpg combined."
+   ],
+   [
+    "The height is the real choice",
+    "A Crosstrek clears the ground by 8.7 inches and an Impreza by 5.1. If your street gets plowed and your trips are on asphalt, you may never use the difference. The lower car stands 58.3 inches tall, 4.5 less than the Crosstrek, so reaching the roof is simpler. It also has five stars for rollover, where the taller one has four."
+   ],
+   [
+    "Inside, they're twins",
+    "Wheelbase and rear legroom match at 105.1 and 36.5 inches. Cargo space nearly does: 20.4 cubic feet in the Impreza, 19.9 in the Crosstrek, and 56 against 54.7 with the seat down.\n\nBefore you sign, ask about the 2027 Impreza. Its Base trim starts at $24,595 and already has the 180 hp engine."
+   ]
+  ]
+ },
+ {
+  "a": "subaru-impreza",
+  "b": "honda-civic",
+  "summary": "The Impreza gives you AWD and a hatchback. The Civic LX costs $1,900 less, uses much less gas and has a little more rear legroom.",
+  "pickA": [
+   "Winter roads are part of your commute",
+   "You carry bulky things and want a hatch",
+   "You want five stars for frontal crashes"
+  ],
+  "pickB": [
+   "You drive a lot and gas adds up",
+   "You want the lowest price of the two",
+   "People often ride behind you"
+  ],
+  "text": [
+   [
+    "Do you need four driven wheels?",
+    "That question decides most of this. The Impreza sends power to all four, and Honda doesn't sell a Civic that does. You pay for it twice. The Sport costs $27,790 with destination and the Civic LX $25,890, and the Subaru then gets 29 mpg combined where the Honda gets 36."
+   ],
+   [
+    "A hatch in place of a trunk",
+    "The Impreza has 20.4 cubic feet behind the seat and 56 when it's folded. The Civic sedan has a 14.8 cubic foot trunk, and the LX seatback folds in one piece. Yet the Subaru is the shorter car by 8.6 inches. The Civic returns the favor with rear legroom, 37.4 inches to 36.5."
+   ],
+   [
+    "Close on power and safety",
+    "Expect calm acceleration from either: 152 hp in the Subaru, 150 in the Honda, both through a CVT. They share a five-star overall rating. The Impreza has the better frontal score, five stars to four. Blind-spot monitoring isn't standard on these trims, so check the window sticker if you want it."
+   ]
+  ]
+ },
+ {
+  "a": "subaru-wrx",
+  "b": "mazda-mazda3",
+  "summary": "The WRX has 85 more hp, AWD and a manual gearbox. The Mazda3 costs $7,725 less, goes much farther on a gallon and suits a daily commute.",
+  "pickA": [
+   "You want to shift gears yourself",
+   "Strong acceleration is the reason you're shopping",
+   "You need AWD without moving up a trim"
+  ],
+  "pickB": [
+   "You sit in traffic every day",
+   "Lower monthly costs come first",
+   "You'd like to leave the shifting to the car"
+  ],
+  "text": [
+   [
+    "A sports sedan against a nice commuter",
+    "These two are nearly the same length, yet they do different jobs. The WRX makes 271 hp and 258 lb-ft from a turbo engine and drives all four wheels. The Mazda3 2.5 S makes 186 of each and drives the front pair. Its automatic is standard, while the entry WRX comes only with a clutch pedal."
+   ],
+   [
+    "The bill keeps running after you buy",
+    "With destination it's $33,690 for the Subaru and $25,965 for the Mazda. Then comes gas. The WRX is rated at 22 mpg combined and requires 91 octane, and the Mazda3 gets 30. Its summer tires aren't meant for cold weather either, so budget for a winter set where it snows."
+   ],
+   [
+    "Living with them",
+    "Rear legroom is 36.5 inches in the WRX and 35.1 in the Mazda3, so adults will want short trips in both. Trunks are small too, at 12.5 and 13.2 cubic feet. NHTSA gave both cars five stars in every category.\n\nIf you like the Mazda but want more push, there's a turbo version with AWD and 227 hp. It still has less power than the Subaru."
+   ]
+  ]
+ },
+ {
+  "a": "tesla-cybertruck",
+  "b": "ford-f-150",
+  "summary": "The Cybertruck costs far more, but it's much stronger and never needs gas. The F-150 XLT has the higher tow limit in its line and a roomier back seat.",
+  "pickA": [
+   "You can charge at home and want to skip gas stations",
+   "You want strong acceleration even with a load",
+   "You want a bed that closes and locks from the factory"
+  ],
+  "pickB": [
+   "You want a full-size truck for less than half the price",
+   "You tow far from home and need quick fuel stops",
+   "You want a choice of engines and versions"
+  ],
+  "text": [
+   [
+    "A gap of $67,135",
+    "The Cyberbeast is $114,990 and the F-150 XLT is $47,055. With destination they come to $116,985 and $49,850. That difference would pay for a second F-150, so the Tesla has to win you over with more than fuel savings.\n\nIt also has an end date. Tesla plans to stop building it in 2027, while Ford still offers the F-150 with several engines."
+   ],
+   [
+    "What 845 hp does for a truck",
+    "The Cyberbeast has three motors with 845 hp and 863 lb-ft. The F-150 here has 325 hp and 400 lb-ft from its 2.7L V6. You feel that when you merge or climb with weight behind you.\n\nTesla says up to 11,000 lb of towing. Ford goes to 13,500 lb, but only with the bigger V6, 4x4 and the tow package."
+   ],
+   [
+    "Range on one side, mpg on the other",
+    "Tesla estimates 320 miles on a charge, and that isn't an EPA rating. The F-150 has one: 21 mpg combined. A trailer cuts the distance either truck can go, and a gas station fixes that faster than a charger does."
+   ],
+   [
+    "Bed, cabin and driveway",
+    "The Tesla's bed is 71.8 inches long and the Ford's is 67.1. Rear legroom goes the other way, 40.9 inches to 43.6. The Cybertruck is 8.3 inches shorter overall, which helps in a garage, yet it weighs 6,863 lb."
+   ]
+  ]
+ },
+ {
+  "a": "toyota-bz",
+  "b": "hyundai-ioniq-5",
+  "summary": "Price and range are nearly the same. The bZ uses less electricity and sits higher. The Ioniq 5 has a much bigger back seat and a longer warranty.",
+  "pickA": [
+   "You want the lower electric bill",
+   "You drive on snow or rutted roads and want more ground clearance",
+   "The back seat is mostly for kids"
+  ],
+  "pickB": [
+   "Tall people ride behind you",
+   "You take road trips and stop at fast chargers",
+   "You plan to keep the car for many years"
+  ],
+  "text": [
+   [
+    "Four miles and $400 apart",
+    "The bZ XLE FWD Plus lists for $37,900 and goes 314 miles on a charge. The Ioniq 5 SE lists for $37,500 and goes 318. Nobody should choose between them on those numbers. Both brands also sell a cheaper version with a smaller battery: 236 miles for $34,900 at Toyota, 245 miles for $35,000 at Hyundai."
+   ],
+   [
+    "Less electricity in the Toyota",
+    "The bZ is rated at 131 MPGe combined and the Hyundai at 114. MPGe measures how far a car goes on the energy in a gallon of gas, so higher means a smaller charging bill. If you charge at home and drive a lot, that adds up in the bZ's favor."
+   ],
+   [
+    "Four inches of legroom",
+    "The Ioniq 5 has 39.4 inches of rear legroom and the bZ 35.3. An adult will notice that right away. The trunks are close, 27.7 cubic feet in the Toyota and 26.3 in the Hyundai. With the seats folded, the Hyundai holds slightly more, 58.5 to 56.9."
+   ],
+   [
+    "Charging stops and coverage",
+    "On a strong fast charger, the Hyundai goes from 10% to 80% in about 20 minutes and the Toyota in about 30. Hyundai's basic warranty runs 5 years or 60,000 miles, against 3 years or 36,000 at Toyota. The bZ sits higher off the road, with 8.1 inches of clearance to 6.1."
+   ]
+  ]
+ },
+ {
+  "a": "toyota-land-cruiser",
+  "b": "toyota-4runner",
+  "summary": "The Land Cruiser includes a hybrid engine and full-time 4WD. The 4Runner SR5 costs $15,330 less, holds more cargo and offers the same hybrid as an option.",
+  "pickA": [
+   "You want full-time 4WD and lockers without choosing options",
+   "Rear passengers need the extra legroom",
+   "You want a hybrid in every version, even the cheapest"
+  ],
+  "pickB": [
+   "You want a rugged Toyota for far less money",
+   "You carry bulky gear more often than people",
+   "You may need a third row"
+  ],
+  "text": [
+   [
+    "Where the extra $15,330 goes",
+    "The Land Cruiser 1958 lists for $57,600 and the 4Runner SR5 for $42,270. The bigger price buys a hybrid engine and four-wheel drive that works all the time. This 4Runner has a gas engine and rear-wheel drive. You can add 4WD to it, so start by asking how often you'd use what the Land Cruiser includes."
+   ],
+   [
+    "Same hybrid, two badges",
+    "The Land Cruiser makes 326 hp and 465 lb-ft. The SR5's gas engine makes 278 hp and 317 lb-ft. Here's the catch: Toyota sells the 326 hp hybrid in the 4Runner too, on other versions. If the engine is what tempts you, price that truck before you decide. Fuel savings won't settle it, at 23 mpg combined against 22."
+   ],
+   [
+    "Which one fits your stuff",
+    "The 4Runner is the better hauler, with 48.4 cubic feet behind the second row and 90.2 with it folded. The Land Cruiser has 46.2 and 82.1. In return, its back seat has 36.7 inches of legroom, almost 2 more than the 4Runner's 34.8. Both lines tow up to 6,000 lb."
+   ],
+   [
+    "Weight and rollover rating",
+    "The Land Cruiser weighs 5,360 lb, 905 lb more than the 4Runner. Each earned four stars overall from NHTSA. In the rollover rating the Land Cruiser gets three stars and the 4Runner four, so take corners gently in either one."
+   ]
+  ]
+ },
+ {
+  "a": "toyota-tundra",
+  "b": "ford-f-150",
+  "summary": "Similar prices, two ways to build a full-size truck. The Tundra makes more power as standard. The F-150 uses less gas and has higher tow and payload limits.",
+  "pickA": [
+   "You want strong power without paying for an engine upgrade",
+   "You need a crew cab that tows up to 11,400 lb with the standard engine",
+   "You want a short engine list and an easy choice"
+  ],
+  "pickB": [
+   "Three adults ride in the back often",
+   "You want the better gas mileage",
+   "You need the highest tow or payload rating of the two"
+  ],
+  "text": [
+   [
+    "The standard V6 is where they split",
+    "Both trucks use a twin-turbo V6. Toyota's 3.4L makes 389 hp and 479 lb-ft in the SR5. Ford's 2.7L makes 325 hp and 400 lb-ft in the XLT. You feel that gap most with a loaded bed or a trailer behind you. Ford also sells a V8, a bigger EcoBoost V6 and a hybrid, so more power is there if you pay for it."
+   ],
+   [
+    "What each one can pull",
+    "The F-150 has the bigger headline number, 13,500 lb against 12,000 lb. Look at the trucks on this page, though, and the order flips: this Tundra is rated up to 11,400 lb and this F-150 up to 8,400 lb. Ford needs the 3.5L V6 and a tow package to reach its maximum. Payload peaks at 2,440 lb for Ford and 1,850 lb for Toyota."
+   ],
+   [
+    "Gas, back seat and window sticker",
+    "The Ford gets 21 mpg combined and the Toyota 20, so fuel won't decide it. Rear legroom might: 43.6 inches in the F-150 and 41.6 in the Tundra. With destination, the SR5 comes to $50,705 and the XLT to $49,850. Both earned five stars overall from NHTSA."
+   ]
+  ]
+ },
+ {
+  "a": "volkswagen-jetta",
+  "b": "honda-civic",
+  "summary": "The Jetta costs less, has far more torque and watches your blind spot. The Civic uses less gas and has a slightly larger trunk.",
+  "pickA": [
+   "You want a blind-spot monitor without moving up a trim",
+   "You like strong pull at low speed",
+   "You prefer gears you can feel to a CVT"
+  ],
+  "pickB": [
+   "Most of your driving is in the city",
+   "A hybrid version is on your list",
+   "You want the engine covered for five years"
+  ],
+  "text": [
+   [
+    "Torque is the big gap",
+    "Horsepower is close, 158 in the Jetta and 150 in the Civic. Torque is not: the small turbo in the Volkswagen makes 184 lb-ft, and the Honda 133. You feel that when you pull away from a light or climb a hill with passengers.\n\nThe Jetta S also has an 8-speed automatic where the Civic LX has a CVT."
+   ],
+   [
+    "What you pay and what comes with it",
+    "The Jetta S starts at $23,995 and the Civic LX at $24,695. After destination that is $25,270 and $25,890, so the Volkswagen saves you $620. It also includes a blind-spot monitor and rear traffic alert, two things missing from the LX."
+   ],
+   [
+    "The Honda goes easier on gas",
+    "In town the Civic is rated at 32 mpg and the Jetta at 29. The highway figures nearly meet, at 41 and 40. Combined, it is 36 against 34, so the Honda makes the most sense if you sit in traffic every day. Its hybrid version reaches 49."
+   ],
+   [
+    "Back seat, trunk and coverage",
+    "Rear legroom is identical at 37.4 inches. The Civic trunk holds 14.8 cubic feet and the Jetta 14.1, but the rear seat of the LX folds in one piece.\n\nVolkswagen covers everything for 4 years or 50,000 miles. Honda gives 3 years or 36,000 miles, though its powertrain coverage runs longer, 5 years or 60,000."
+   ]
+  ]
+ },
+ {
+  "a": "volkswagen-taos",
+  "b": "honda-hr-v",
+  "summary": "The Taos has more power, better mileage and more cargo space for about the same money. The HR-V earned better crash ratings from NHTSA.",
+  "pickA": [
+   "You load bikes, boxes or furniture",
+   "You want to spend less on fuel",
+   "You drive hills or fast highways"
+  ],
+  "pickB": [
+   "Crash ratings come first for you",
+   "You want a little more ground clearance",
+   "You prefer a simple engine with no turbo"
+  ],
+  "text": [
+   [
+    "A few hundred dollars apart",
+    "Before destination, the Taos S costs $26,500 and the HR-V LX $26,200. The final figures are $27,975 and $27,595, a difference of $380. All-wheel drive is an extra on either one.\n\nThe Volkswagen turns that money into power: 174 hp and 184 lb-ft, compared with 158 hp and 138 lb-ft."
+   ],
+   [
+    "More power, yet less fuel",
+    "You would expect the quicker engine to drink more. EPA figures say otherwise: 31 mpg combined for the Taos and 28 for the HR-V. The gap is widest on the highway, 36 against 32. The Honda has a CVT, and the Volkswagen an 8-speed automatic."
+   ],
+   [
+    "Shorter outside, bigger inside",
+    "The Taos is 175.9 inches long, 3.9 less than the HR-V, so it fits a tighter spot. It still carries more: 27.9 cubic feet to 24.4 with the seat up, and 65.9 to 55.1 with it down. Those Volkswagen figures are for front-wheel drive, since all-wheel drive cuts them to 24.9 and 60.2. Rear legroom is a draw, 37.9 inches and 37.7."
+   ],
+   [
+    "Where Honda scores higher",
+    "NHTSA gives the HR-V five stars overall and five in the front crash rating. The Taos gets four in each. Both have five for side impact.\n\nThe Taos has the longer basic coverage, 4 years or 50,000 miles against 3 years or 36,000. For the engine and transmission, Honda lasts longer, at 5 years or 60,000 miles."
+   ]
+  ]
+ },
+ {
+  "a": "volkswagen-tiguan",
+  "b": "honda-cr-v",
+  "summary": "With destination they cost almost the same. The Tiguan has more power and a longer basic warranty; the CR-V has more room and a longer engine warranty.",
+  "pickA": [
+   "You want the stronger engine and a regular automatic",
+   "You want the whole car covered for four years",
+   "Highway trips make up most of your driving"
+  ],
+  "pickB": [
+   "You fill the cargo area often",
+   "You need the tallest ground clearance of the two",
+   "You plan to keep the car past 50,000 miles"
+  ],
+  "text": [
+   [
+    "Price will not settle it",
+    "The Tiguan S is $30,805 and the CR-V LX is $30,920. Volkswagen charges more for destination, so the totals come to $32,280 and $32,315. That leaves $35 between them before any discount.\n\nBoth have front-wheel drive at that price, and both sell all-wheel drive as an option."
+   ],
+   [
+    "How each one gets up to speed",
+    "You get 201 hp and 207 lb-ft in the Volkswagen, against 190 hp and 179 lb-ft in the Honda. The extra torque helps when you merge with a full car. The Tiguan uses an 8-speed automatic and the CR-V a CVT, so drive both and see which you like.\n\nAt the pump the Honda is slightly ahead, at 30 mpg combined to 29. On the highway it flips: 34 for the Tiguan and 33 for the CR-V."
+   ],
+   [
+    "Room for people and boxes",
+    "The CR-V takes 39.3 cubic feet behind the back seat, and the Tiguan 33.8. Fold the seats and it is 76.5 against 69.8. You will notice that with a stroller or a big dog. In the back seat they are close, with 41 inches of legroom in the Honda and 40.2 in the Volkswagen."
+   ],
+   [
+    "Two ways to split a warranty",
+    "Volkswagen covers the whole car for 4 years or 50,000 miles. Honda stops at 3 years or 36,000 miles for most parts, then keeps the engine and transmission covered to 5 years or 60,000. NHTSA scored the two the same, with five stars overall."
+   ]
+  ]
  }
 ]
