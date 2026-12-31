@@ -42,4 +42,4 @@ The gas 2027 Seltos starts at $24,990, so the cheapest hybrid costs $3,400 more.
 
 The 2026 Toyota RAV4 LE is also a hybrid rated at 43 mpg combined, and it starts at $31,900. The Seltos Hybrid costs $3,510 less. The RAV4 is a larger SUV, so the choice comes down to how much space you need.
 
-Our [Seltos page](/cars/kia-seltos/) still covers the 2026 gas model.
+Our [Seltos page](/cars/kia-seltos/) has the full numbers for the 2027 gas model.

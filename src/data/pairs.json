@@ -657,29 +657,29 @@
  {
   "a": "hyundai-kona",
   "b": "kia-seltos",
-  "summary": "Same engine, mileage and warranty in both. The Seltos starts lower and has the better NHTSA crash rating.",
+  "summary": "Same 147 hp engine and warranty. The redesigned Seltos costs a little less and has more room. The Kona uses slightly less gas and has a crash rating.",
   "pickA": [
-   "You want the larger standard screen",
+   "You want a crash rating before you buy",
    "You may want an electric version",
-   "You want a bit more room with the seats folded"
+   "You park in tight spots and prefer the shorter car"
   ],
   "pickB": [
    "You want the lower price",
-   "You want the better crash rating",
-   "You want slightly more ground clearance"
+   "Back seat room matters to you",
+   "You want a hybrid as an option"
   ],
   "text": [
    [
-    "Nearly the same on paper",
-    "Both use a 147 hp four-cylinder and are rated at 31 mpg combined. Both have a powertrain warranty of 10 years or 100,000 miles for the first owner. Rear legroom is 38.2 inches in the Kona and 38.0 in the Seltos."
+    "What they share",
+    "Both have a 2.0-liter engine with 147 hp. The warranties match as well, with 100,000 miles or 10 years on the powertrain if you buy the car new. The entry versions each come with a 12.3-inch touchscreen. Mileage is close too: 31 mpg combined for the Kona and 30 for the Seltos."
    ],
    [
-    "Where the Seltos leads",
-    "The Seltos LX starts at $23,790 and the Kona SE at $25,500. NHTSA gives the Seltos five stars overall and the Kona four. The Kia also lists 26.6 cubic feet of cargo space, against 25.5."
+    "What the new Seltos adds",
+    "Kia redesigned the Seltos for 2027. The LX starts at $24,990, which is $510 less than the Kona SE. It has 39.0 inches of rear legroom, against 38.2, and 27.8 cubic feet behind the back seat, against 25.5. It also sits higher, with 7.5 inches of ground clearance to the Kona's 6.7."
    ],
    [
-    "Where the Kona leads",
-    "The Kona SE has a 12.3-inch touchscreen and the Seltos LX an 8-inch one.\n\nKia has a redesigned 2027 Seltos on its website. If you are looking at a 2026, use that to negotiate."
+    "Why you might still pick the Kona",
+    "NHTSA gives the Kona four stars overall. It has not rated the redesigned Seltos yet, so there is no government score to compare.\n\nThe Kona is 3.1 inches shorter, which helps in a small garage. The other choice is under the hood: Hyundai sells an electric Kona, while Kia offers the Seltos as a hybrid."
    ]
   ]
  },

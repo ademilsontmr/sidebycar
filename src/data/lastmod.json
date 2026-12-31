@@ -76,8 +76,8 @@
   "date": "2026-12-30"
  },
  "/cars/hyundai-kona/": {
-  "hash": "4dc43dfe3f8f",
-  "date": "2026-12-30"
+  "hash": "48567efd37d1",
+  "date": "2026-12-31"
  },
  "/cars/hyundai-palisade/": {
   "hash": "0ee3ee01b2be",
@@ -96,8 +96,8 @@
   "date": "2026-12-30"
  },
  "/cars/": {
-  "hash": "77206dfab0e4",
-  "date": "2026-12-30"
+  "hash": "8f0fb57de301",
+  "date": "2026-12-31"
  },
  "/cars/jeep-grand-cherokee/": {
   "hash": "d774fe0fbe72",
@@ -112,7 +112,7 @@
   "date": "2026-12-30"
  },
  "/cars/kia-seltos/": {
-  "hash": "c69672101fb6",
+  "hash": "ea05080b00b9",
   "date": "2026-12-31"
  },
  "/cars/kia-sorento/": {
@@ -240,12 +240,12 @@
   "date": "2026-12-30"
  },
  "/compare/honda-cr-v-vs-toyota-rav4/": {
-  "hash": "d82815131571",
-  "date": "2026-12-30"
+  "hash": "c00c7d7fb47c",
+  "date": "2026-12-31"
  },
  "/compare/honda-hr-v-vs-toyota-corolla-cross/": {
-  "hash": "7f83d025269c",
-  "date": "2026-12-30"
+  "hash": "c1ff37b949cb",
+  "date": "2026-12-31"
  },
  "/compare/honda-odyssey-vs-toyota-sienna/": {
   "hash": "ebd7389a260b",
@@ -260,19 +260,19 @@
   "date": "2026-12-30"
  },
  "/compare/hyundai-kona-vs-kia-seltos/": {
-  "hash": "b168514e1dad",
-  "date": "2026-12-30"
+  "hash": "dde1c8a7ad07",
+  "date": "2026-12-31"
  },
  "/compare/hyundai-santa-fe-vs-kia-sorento/": {
   "hash": "299de50ccf5c",
   "date": "2026-12-30"
  },
  "/compare/hyundai-tucson-vs-kia-sportage/": {
-  "hash": "c131136a26e4",
-  "date": "2026-12-30"
+  "hash": "70e5524ef3bc",
+  "date": "2026-12-31"
  },
  "/compare/": {
-  "hash": "e0604dc3a9be",
+  "hash": "f0f4f54a1965",
   "date": "2026-12-31"
  },
  "/compare/jeep-wrangler-vs-ford-bronco/": {
@@ -296,8 +296,8 @@
   "date": "2026-12-31"
  },
  "/compare/nissan-rogue-vs-toyota-rav4/": {
-  "hash": "907d9618cb0c",
-  "date": "2026-12-30"
+  "hash": "9bdb676e9884",
+  "date": "2026-12-31"
  },
  "/compare/subaru-forester-vs-honda-cr-v/": {
   "hash": "343d2bcb74ec",
@@ -376,7 +376,7 @@
   "date": "2026-12-31"
  },
  "/hyundai/": {
-  "hash": "aa5e4f16cd6f",
+  "hash": "f95b4b968316",
   "date": "2026-12-31"
  },
  "/": {
@@ -388,7 +388,7 @@
   "date": "2026-12-31"
  },
  "/kia/": {
-  "hash": "17443b307597",
+  "hash": "f0d3a1d612f0",
   "date": "2026-12-31"
  },
  "/mazda/": {
@@ -408,7 +408,7 @@
   "date": "2026-12-31"
  },
  "/news/2027-kia-seltos-hybrid-price/": {
-  "hash": "369dca46e97d",
+  "hash": "a5c2386bcc7c",
   "date": "2026-12-31"
  },
  "/news/2027-subaru-outback-price-cut/": {
@@ -448,8 +448,8 @@
   "date": "2026-12-31"
  },
  "/suvs/": {
-  "hash": "2112866a89ef",
-  "date": "2026-12-30"
+  "hash": "99679b3789b1",
+  "date": "2026-12-31"
  },
  "/terms/": {
   "hash": "accbc49b3d50",
