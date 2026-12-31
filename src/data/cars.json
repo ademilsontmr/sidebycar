@@ -3020,5 +3020,67 @@
    0.884,
    2.326
   ]
+ },
+ {
+  "id": "mazda-cx-50",
+  "year": 2026,
+  "make": "Mazda",
+  "model": "CX-50",
+  "version": "2.5 S Select AWD",
+  "group": "Small SUVs",
+  "powertrain": "gas",
+  "msrp": 29900,
+  "destination": 1595,
+  "hp": 187,
+  "torque": 185,
+  "engine": "2.5L 4-cylinder",
+  "transmission": "6-speed automatic",
+  "drive": "AWD",
+  "awd": "standard",
+  "mpgCity": 24,
+  "mpgHwy": 30,
+  "mpgCombined": 26,
+  "evRange": null,
+  "epaId": 50011,
+  "seats": 5,
+  "cargo": 31.4,
+  "cargoMax": 56.3,
+  "legroomRear": 39.8,
+  "groundClearance": 8.3,
+  "towing": 3500,
+  "length": 185.8,
+  "width": 75.6,
+  "height": 63.5,
+  "wheelbase": 110.8,
+  "curbWeight": 3741,
+  "otherPowertrains": null,
+  "warrantyBasic": "3 yr / 36,000 mi",
+  "warrantyPowertrain": "5 yr / 60,000 mi",
+  "nhtsaId": 21114,
+  "safety": {
+   "overall": 5,
+   "front": 5,
+   "side": 5,
+   "rollover": 4
+  },
+  "notes": [
+   "The 2.5 S Select is rated to tow 2,000 lb. The 3,500 lb figure belongs to the turbo models.",
+   "The 2027 version of this trim starts at $29,990 and adds heated front seats."
+  ],
+  "photo": "https://www.mazdausa.com/content/dam/musa/vehicle-assets/siteassets/vehicles/2025/cx-50/08-btv/34-jellies/2-5-s-select/2025-mazda-cx-50-2.5-s-select.png",
+  "photoYear": 2025,
+  "sources": {
+   "price": "https://news.mazdausa.com/2025-09-16-2026-Mazda-CX-50-Pricing-and-Packaging",
+   "specs": "https://news.mazdausa.com/download/2026+Mazda+CX-50+Spec+Deck.pdf",
+   "mpg": "https://news.mazdausa.com/download/2026+Mazda+CX-50+Spec+Deck.pdf",
+   "safety": "https://www.nhtsa.gov/ratings"
+  },
+  "photoBox": [
+   0.09,
+   0.152,
+   0.932,
+   0.917,
+   1.739
+  ]
  }
 ]

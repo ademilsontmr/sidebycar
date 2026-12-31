@@ -1,1 +1,22 @@
-[]
+[
+ {
+  "t": "2026-12-31T03:45:28.004Z",
+  "date": "2026-12-30",
+  "kind": "car",
+  "path": "/cars/mazda-cx-50/",
+  "title": "2026 Mazda CX-50",
+  "new": true,
+  "changed": true,
+  "facts": 19,
+  "what": [
+   "2.5 S Select AWD, comparado com Mazda CX-5 e Subaru Forester"
+  ],
+  "sources": [
+   "https://news.mazdausa.com/2025-09-16-2026-Mazda-CX-50-Pricing-and-Packaging",
+   "https://www.mazdausa.com/vehicles/cx-50",
+   "https://news.mazdausa.com/download/2026+Mazda+CX-50+Spec+Deck.pdf",
+   "https://www.mazdausa.com/owners/warranty",
+   "https://news.mazdausa.com/2026-12-08-2027-Mazda-CX-50-Pricing-and-Packaging"
+  ]
+ }
+]

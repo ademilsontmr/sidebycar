@@ -682,5 +682,63 @@
     "The Kona SE has a 12.3-inch touchscreen and the Seltos LX an 8-inch one.\n\nKia has a redesigned 2027 Seltos on its website. If you are looking at a 2026, use that to negotiate."
    ]
   ]
+ },
+ {
+  "a": "mazda-cx-50",
+  "b": "mazda-cx-5",
+  "summary": "Same power and fuel economy from two Mazdas. The CX-5 holds much more cargo; the CX-50 is lower, wider and rated for more towing.",
+  "pickA": [
+   "You want a lower roof and a wider body",
+   "You plan to move up to a turbo engine for towing",
+   "You like a little more ground clearance"
+  ],
+  "pickB": [
+   "Cargo space comes first",
+   "You want the taller cabin shape",
+   "You want the all-new 2026 design"
+  ],
+  "text": [
+   [
+    "Two Mazdas, nearly one drivetrain",
+    "Each has a 2.5L four-cylinder with 187 hp, a 6-speed automatic and standard AWD. Torque is 185 lb-ft in the CX-50 and 186 in the CX-5, and both are rated at 24 mpg city, 30 highway and 26 combined. On paper, neither has an edge worth paying for.\n\nWith destination, the CX-50 is $31,495 and the CX-5 is $31,585, only $90 apart."
+   ],
+   [
+    "Where the shape matters",
+    "The CX-5 is 3.2 inches taller. Behind the back seat it holds 33.7 cubic feet against 31.4, and with the seat folded the gap grows to 10.2 cubic feet: 66.5 against 56.3. If you carry dogs, strollers or flat-pack boxes, load them in both.\n\nRear legroom is practically equal, 39.9 inches in the CX-5 and 39.8 in the CX-50."
+   ],
+   [
+    "Towing needs a second look",
+    "The CX-50 figure of 3,500 lb in our table is for turbo versions. The 2.5 S Select here is rated at 2,000 lb, still above the CX-5's 1,500 lb. That is enough to separate them if you pull a small utility trailer. The CX-50 also sits 0.3 inches higher off the ground."
+   ]
+  ]
+ },
+ {
+  "a": "mazda-cx-50",
+  "b": "subaru-forester",
+  "summary": "AWD is standard on both. The Forester uses less gas and holds more with the seat folded; the CX-50 has more power.",
+  "pickA": [
+   "You want the extra horsepower and torque",
+   "You prefer a low, wide shape",
+   "Fuel economy matters less on your short trips"
+  ],
+  "pickB": [
+   "You drive many highway miles",
+   "You need the larger space with the seat folded",
+   "Clearance on rough roads matters to you"
+  ],
+  "text": [
+   [
+    "Almost the same money",
+    "Including destination, the Forester Base costs $31,445 and the CX-50 2.5 S Select $31,495. A $50 difference should not decide this one, so look at what each does with fuel and space.\n\nBoth earned five stars overall from NHTSA."
+   ],
+   [
+    "The Subaru goes farther on a gallon",
+    "EPA figures favor the Forester: 29 mpg overall and 33 on the highway, versus 26 and 30 for the Mazda. The CX-50 answers with 187 hp and 185 lb-ft, compared with 180 hp and 178 lb-ft, through a 6-speed automatic where the Subaru uses a CVT."
+   ],
+   [
+    "Low and wide or tall and upright",
+    "The Forester stands 68.1 inches against 63.5 and has 8.7 inches of ground clearance against 8.3. Its cargo area is smaller with five seats up, 29.6 cubic feet against 31.4, but far larger once folded: 74.4 against 56.3. Passengers in back get 39.8 inches of legroom in the Mazda and 39.4 in the Subaru."
+   ]
+  ]
  }
 ]
