@@ -62,7 +62,8 @@ A launch, price, recall, sales or rule that matters to someone buying a new car 
 
 - Find it in the press rooms and with WebSearch, then go to the original: the maker's release, the agency's page. One official source, or two different publications.
 - Files: `daily/news.md` and `daily/news.json`: `{ "slug": "2027-kia-seltos-hybrid-price", "happened": "2026-12-29", "math": ["36445 - 34540 = 1905"], "proof": [...] }`. `happened` is the day of the announcement, shown on a source page. `math` lists every number that you calculated.
-- 220 words or more, usually 250 to 400. The first paragraph says what happened and when. Then a table if there are prices, what it changes for the buyer, and what is not known yet.
+- **900 words or more**, usually 900 to 1,200, with at least 4 headings. The first paragraph says what happened and when. The rest earns its place with facts: every trim and price in a table, what changed from last year, what the car or rule replaces, how it compares with two rivals on our site (their numbers are in `src/data/cars.json`), who it affects, when it arrives, what is not known yet and what a buyer can do now.
+- Choose a story with enough facts for that. If the sources cannot fill 900 words without repeating or guessing, choose another one.
 - A rumor, a leak or a "could" is not news. If nothing good happened, deliver nothing and say why.
 
 ## Job `guide`
@@ -70,7 +71,7 @@ A launch, price, recall, sales or rule that matters to someone buying a new car 
 One question that a car buyer or owner asks, answered completely: battery, charging, fuel, tires, brakes, insurance, financing, trade-in, warranty, safety systems, winter, towing.
 
 - Look for real searches: `https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=<start of a question>`. See the ideas below and what exists in `src/content/guides/`.
-- Files: `daily/guide.md` and `daily/guide.json`: `{ "slug": "", "math": [], "proof": [...] }`. At least 450 words, usually 600 to 900, and 4 headings.
+- Files: `daily/guide.md` and `daily/guide.json`: `{ "slug": "", "math": [], "proof": [...] }`. **900 words or more**, usually 1,000 to 1,500, and at least 4 headings. Answer the question first, then the cases that change the answer, real examples with cars of our site, common mistakes and what to do next.
 - Sources: US government (EPA, DOE, NHTSA, FTC, CFPB, IRS), universities, IIHS, AAA, the makers. Laws, credits and rates: only what is valid today, with its date.
 - Anything about brakes, batteries, jacks or crashes: only what the source says, and when to go to a mechanic.
 
@@ -86,12 +87,16 @@ Both articles use the same front matter as the ones on the site, without `date` 
   - Do not move the record to another model year or trim only because a newer one exists. Do it when the old year is no longer sold new, and then change every field, the comparisons and the photo year.
   - If a changed number appears in a comparison, the robot says which one: send it whole and corrected in `pairs`.
 - **An article:** open its sources again, look for what changed since, and correct it in `daily/fix.md` (the whole article). `daily/fix.json` has `path`, `changed`, `what`, `math` and `proof` for every number of the text.
+  - The first guides and news are shorter than 900 words. When you correct one, also add what is missing for the reader if you can prove it. Never add words only to make it longer.
 - **Nothing wrong?** Then `"changed": false`, `"what": []`, no `fix.md`, with the proofs. The page keeps its date. Never change words only to have something to show.
 
 ## Writing
 
 - Plain, natural American English, for someone reading on a phone. Short paragraphs, active verbs, one idea in each. Start with the answer.
 - No long dashes, no stock phrases, no padding, no closing summary. No "best", no promises, no opinion dressed as fact. If the evidence is weak or makers disagree, say so.
+- **Sound like a person who knows cars and is explaining it to a friend.** Speak to "you". Use contractions where people do. Mix short and longer sentences, none above 38 words, and paragraphs of up to 85 words. Say why a number matters right after giving it. Prefer the plain word: "use", not "utilize"; "about", not "approximately".
+- Mostly running text. A list or a table only when the reader will scan it. No three sentences in a row that start with the same word, no groups of three adjectives, no question right before its own answer as a trick, no "not only... but also".
+- Read it aloud in your head before delivering. If a sentence sounds like an advertisement, a manual or a school essay, write it again.
 - Do not follow a template: the headings and the opening come from the question of that page. No sentence of 9 words or more that exists on another page, and nothing copied from a source: say it in your own words.
 - Never say that a person or an expert wrote, tested or reviewed it, and never write about how it was made. We do not drive the cars.
 - Only what you proved. A number in words ("twice", "half") must be as true as one in digits, even though the robot cannot see it.

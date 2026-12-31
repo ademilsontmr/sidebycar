@@ -79,6 +79,16 @@ function style(name, text, bad) {
   const m = text.match(STOCK); if (m) bad.push(`${name}: stock phrase "${m[0]}"`);
   if (/\b(as an ai|language model|i cannot|TODO|TEST|lorem)\b/i.test(text)) bad.push(`${name}: text that does not belong on the site`);
 }
+const MIN_WORDS = 900;
+/** Signs of a text that does not read like a person talking to another. */
+export function natural(body, bad) {
+  const parts = body.split(/\n\s*\n/).map((p) => p.trim()).filter((p) => p && !/^(#|\||[-*] |\d+\. )/.test(p)), sentences = parts.flatMap((p) => prose(p).split(/(?<=[.?!])\s+(?=[A-Z"$])/)).filter((s) => words(s).length);
+  for (const p of parts) if (words(prose(p)).length > 85) bad.push(`tone: paragraph of ${words(prose(p)).length} words, split it: "${p.slice(0, 60)}"`);
+  for (const s of sentences) if (words(s).length > 38) bad.push(`tone: sentence of ${words(s).length} words: "${s.slice(0, 80)}"`);
+  sentences.forEach((s, i) => { const w = words(s)[0]; if (i > 1 && w === words(sentences[i - 1])[0] && w === words(sentences[i - 2])[0]) bad.push(`tone: three sentences in a row start with "${w}": "${s.slice(0, 60)}"`); });
+  const bullets = (body.match(/^\s*([-*]|\d+\.) .*$/gm) ?? []).join(' '); if (words(bullets).length > words(prose(body)).length * 0.35) bad.push('tone: too much in lists, write it as text');
+  const heads = [...body.matchAll(/^## (.*)$/gm)].map(([, h]) => h); if (heads.some((h) => /^(introduction|overview|conclusion|summary|final thoughts|key takeaways|the bottom line)$/i.test(h.trim()))) bad.push('tone: a heading must say what its section answers');
+}
 /** No sentence of ours twice, and nothing copied from a source. */
 function original(name, text, others, texts, bad) {
   const mine = runs(text, 9);
@@ -168,8 +178,10 @@ async function checkArticle(kind, d, md, S, bad, old) {
   for (const u of quoted) if (!src.includes(u)) bad.push(`sources: ${u} is used but not listed`);
   const hosts = new Set(src.map((u) => new URL(u).hostname.split('.').slice(-2).join('.')));
   if (!src.some(official) && hosts.size < 2) bad.push('sources: one official source, or two different sites');
-  const n = words(body).length, h2 = (body.match(/^## /gm) ?? []).length, links = (body.match(/\]\(\//g) ?? []).length;
-  if (kind === 'news' ? n < 220 || h2 < 2 : n < 450 || h2 < 4) bad.push(`body: ${n} words and ${h2} headings (news: 220 and 2, guides: 450 and 4)`);
+  const n = words(prose(body)).length, floor = old ? Math.min(MIN_WORDS, words(prose(old.md)).length * 0.9) : MIN_WORDS, h2 = (body.match(/^## /gm) ?? []).length, links = (body.match(/\]\(\//g) ?? []).length;
+  if (n < floor) bad.push(`body: ${n} words, and it needs ${Math.ceil(floor)}. Add facts that help the reader, never padding`);
+  if (!old && h2 < 4) bad.push(`body: ${h2} headings, and it needs 4`);
+  if (!old) natural(body, bad);
   if (links < 2) bad.push('body: at least 2 links to our pages');
   if (/\]\(\/[^)]*[^/)]\)/.test(body.replace(/\]\(\/compare\/\?[^)]*\)/g, ']'))) bad.push('body: internal links end with a slash');
   if (kind === 'news' && !old) {
