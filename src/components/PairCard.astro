@@ -1,6 +1,9 @@
 ---
+// A written comparison (p), or two cars that open in the comparison tool (two, with a line made from their numbers).
 import Photo from './Photo.astro';
 import { byId, slug, title } from '../lib/data.ts';
-const { p } = Astro.props;
+import { name, versus, type Car } from '../lib/specs.ts';
+const { p, two } = Astro.props as { p?: Parameters<typeof slug>[0] & { summary: string }; two?: [Car, Car] };
+const [a, b] = two ?? [byId(p!.a), byId(p!.b)];
 ---
-<a class="card pair" href={`/compare/${slug(p)}/`}><span class="two"><Photo car={byId(p.a)} /><Photo car={byId(p.b)} /><span class="vs" aria-hidden="true">VS</span></span><h3>{title(p)}</h3><p>{p.summary}</p></a>
+<a class="card pair" href={p ? `/compare/${slug(p)}/` : `/compare/?cars=${a.id},${b.id}`} rel={p ? undefined : 'nofollow'}><span class="two"><Photo car={a} /><Photo car={b} /><span class="vs" aria-hidden="true">VS</span></span><h3>{p ? title(p) : `${name(a)} vs ${name(b)}`}</h3><p>{p ? p.summary : versus(a, b)}</p></a>

@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Share from '../../components/Share.astro';
 import Photo from '../../components/Photo.astro';
 import MakeLogo from '../../components/MakeLogo.astro';
+import CarCard from '../../components/CarCard.astro';
 import PairCard from '../../components/PairCard.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import Own from '../../components/Own.astro';
@@ -10,7 +11,7 @@ import Recalls from '../../components/Recalls.astro';
 import { OWN_DEFAULTS, owning } from '../../lib/own.ts';
 import { recallsOf } from '../../lib/recalls.ts';
 import Reads from '../../components/Reads.astro';
-import { list, PHONE_NEWS } from '../../lib/articles.ts';
+import { list, PHONE_NEWS, some } from '../../lib/articles.ts';
 import Table from '../../components/Table.astro';
 import { byId, cars, GROUPS, makeSlug, pairs, slug, typeOf, unbroken } from '../../lib/data.ts';
 import { mpgUnit, name, usd, type Car } from '../../lib/specs.ts';
@@ -21,6 +22,10 @@ const t = typeOf(c);
 const news = (await list('news')).filter((a) => a.data.cars[0] === c.id).slice(0, 3);
 const mine = pairs.filter((p) => p.a === c.id || p.b === c.id);
 const rivals = cars.filter((x) => x.group === c.group && x.id !== c.id && !mine.some((p) => p.a === x.id || p.b === x.id)).slice(0, 8);
+// The maker's other cars: the same type first, then the closest in price.
+const family = cars.filter((x) => x.make === c.make && x !== c).sort((x, y) => +(typeOf(x) !== t) - +(typeOf(y) !== t) || Math.abs(x.msrp! - c.msrp!) - Math.abs(y.msrp! - c.msrp!)).slice(0, 3);
+// Rivals without a written comparison, closest in price first.
+const versusCards = some([...rivals].sort((x, y) => Math.abs(x.msrp! - c.msrp!) - Math.abs(y.msrp! - c.msrp!)));
 const near = [...mine.map((p) => byId(p.a === c.id ? p.b : p.a)), ...rivals];
 const close = near.length ? near : cars.filter((x) => x !== c && typeOf(x) === typeOf(c));
 const page = (r: Car) => { const p = pairs.find((x) => [x.a, x.b].includes(c.id) && [x.a, x.b].includes(r.id)); return p && `/compare/${slug(p)}/`; };
@@ -38,10 +43,10 @@ const labels: Record<string, string> = { price: 'Price', specs: 'Specs', mpg: 'F
   {mine.length > 0 && <section class="block"><h2>{c.model} against its rivals</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
   {news.length > 0 && <section class="block"><div class="sec-h"><h2>{c.model} news</h2><a href="/news/">All news</a></div><div class={`grid rail phone-${PHONE_NEWS}`}>{news.map((a) => <ArticleCard a={a} />)}</div></section>}
   {owning(c, { ...OWN_DEFAULTS, insurance: [null] }) && <section class="block" id="cost"><h2>What the {c.model} costs to own for five years</h2><p>An estimate you can change to match your driving, your insurance quote and your loan.</p><Own cars={[c]} /></section>}
-  {recallsOf(c.id) && <section class="block" id="recalls"><h2>{c.model} recalls</h2><Recalls car={c} /></section>}
   <section class="block"><h2>Specs</h2><Table cars={[c]} /></section>
-  {rivals.length > 0 && <section class="block"><h2>Compare the {c.model} with</h2><div class="sort" style="margin:0">{rivals.map((r) => <a class="chip" href={`/compare/?cars=${c.id},${r.id}`} rel="nofollow">{name(r)}</a>)}</div></section>}
-  <p class="all-make"><a href={`/${makeSlug(c.make)}/`}>All {c.make} models</a></p>
+  {versusCards.length > 0 && <section class="block"><h2>Compare the {c.model} with</h2><div class="grid rail">{versusCards.map((r) => <PairCard two={[c, r]} />)}</div></section>}
+  {family.length > 0 ? <section class="block"><div class="sec-h"><h2>More {c.make} models</h2><a href={`/${makeSlug(c.make)}/`}>All {c.make} models</a></div><div class="cars same-make">{family.map((x) => <CarCard c={x} />)}</div></section> : <p class="all-make"><a href={`/${makeSlug(c.make)}/`}>All {c.make} models</a></p>}
+  {recallsOf(c.id) && <section class="block" id="recalls"><h2>{c.model} recalls</h2><Recalls car={c} /></section>}
   <section class="block"><h2>Sources</h2><ul class="src">{Object.entries(c.sources).map(([k, u]) => <li>{labels[k] ?? k}: <a href={u} rel="nofollow noopener">{new URL(u).hostname.replace('www.', '')}</a></li>)}</ul></section>
   </div>
   <Reads cars={[c]} skip={news} />

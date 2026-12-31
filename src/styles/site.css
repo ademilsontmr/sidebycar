@@ -209,3 +209,12 @@ main:has(>.sec.tint:last-child)+footer{margin-top:0;border-top:0}@media(min-widt
 
 /* articles: at most three on a phone */
 @media(max-width:47.99rem){.phone-1>:nth-child(n+2),.phone-2>:nth-child(n+3),.phone-3>:nth-child(n+4){display:none!important}.sec-h:has(span.wide){flex-wrap:wrap;gap:.25rem 1rem}.sec-h span.wide{display:flex}.sec-h span.wide a{padding:.4rem 0}}
+
+/* the note under the home rankings: one quiet line, shorter on a phone */
+.credit.rank-note{max-width:none;margin-top:.75rem;font-size:.75rem;color:#66728a;white-space:nowrap}.rank-note .brief{display:none}@media(max-width:47.99rem){.rank-note .full{display:none}.rank-note .brief{display:inline}}
+
+/* the brand's logo in the corner of every car photo; the home picker and the top of a car page have a larger one */
+.ph .corner{left:2%;top:3%;width:clamp(.75rem,10%,2.25rem);height:auto;aspect-ratio:1;object-fit:contain;opacity:.8}.duel .corner,.car-top .corner{display:none}
+
+/* the maker's other cars on a car page: two on a phone, three on a computer */
+@media(max-width:47.99rem){.same-make>.carcard~.carcard~.carcard{display:none}.sec-h:has(+.same-make){flex-wrap:wrap;gap:.25rem 1rem}}@media(min-width:48rem){.same-make{grid-template-columns:repeat(3,minmax(0,1fr))}}

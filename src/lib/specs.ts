@@ -98,11 +98,14 @@ function sizes(url: string): string {
   return ` srcset="${esc(small)} 400w, ${esc(url)} 800w" sizes="(min-width:48rem) 340px, 48vw"`;
 }
 
+/** The brand's small logo in the top left corner of every car photo. A brand without a file in public/makes/ shows none. */
+const cornerHtml = (make: string) => `<img class="corner" src="/makes/${make.toLowerCase().replace(/[^a-z0-9]+/g, '-')}.svg" alt="" width="32" height="32" loading="lazy" decoding="async" onerror="this.remove()">`;
+
 /** The maker's studio photo. If it stops loading, a plain label takes its place. */
 export function photoHtml(c: Pick<Car, 'photo' | 'photoBox' | 'make' | 'model'>, eager = false): string {
   const blank = '<span class="nophoto">Photo not available</span>';
   if (!c.photo) return `<span class="ph">${blank}</span>`;
-  return `<span class="ph"><img src="${esc(c.photo)}"${eager ? '' : sizes(c.photo)} alt="${esc(`${c.make} ${c.model}`)}" style="${fit(c.photoBox)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML='<span class=&quot;nophoto&quot;>Photo not available</span>'"></span>`;
+  return `<span class="ph"><img src="${esc(c.photo)}"${eager ? '' : sizes(c.photo)} alt="${esc(`${c.make} ${c.model}`)}" style="${fit(c.photoBox)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML='<span class=&quot;nophoto&quot;>Photo not available</span>'">${cornerHtml(c.make)}</span>`;
 }
 
 /** The brand's logo for the corner of a photo. The name of the car is always beside it, so it says nothing to a screen reader. */
@@ -165,4 +168,14 @@ export function duelFacts(a: Car, b: Car): [string, string] {
     const win = mine != null && other != null && (low ? mine < other : mine > other);
     return `<div${win ? ' class="win"' : ''}><dt>${label}</dt><dd>${show(c)}${win ? '<span class="sr"> (better)</span>' : ''}</dd></div>`;
   }).join('')) as [string, string];
+}
+
+/** One or two sentences on how two cars differ in price and in fuel or power, only from their records. */
+export function versus(a: Car, b: Car): string {
+  const [low, high] = a.msrp! <= b.msrp! ? [a, b] : [b, a], gap = high.msrp! - low.msrp!;
+  const price = gap ? `The ${low.model} starts ${usd(gap)} lower.` : `Both start at ${usd(a.msrp!)}.`;
+  const by = (get: (c: Car) => number, unit: string, verb: string, both: string) => { const [x, y] = get(a) >= get(b) ? [a, b] : [b, a]; return get(x) === get(y) ? `Both ${both} ${get(x)} ${unit}.` : `${gap && x === low ? 'It' : `The ${x.model}`} ${verb} ${get(x)} ${unit}, against ${get(y)}.`; };
+  if (a.evRange && b.evRange) return `${price} ${by((c) => c.evRange!, 'miles on a charge', 'goes', 'go')}`;
+  if (a.mpgCombined && b.mpgCombined && mpgUnit(a) === mpgUnit(b)) return `${price} ${by((c) => c.mpgCombined!, `${mpgUnit(a)} combined`, 'is rated at', 'are rated at')}`;
+  return `${price} ${by((c) => c.hp!, 'hp', 'makes', 'make')}`;
 }

@@ -9,7 +9,7 @@ const truck = c.group === 'Pickup trucks';
 <button type="button" class="add" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/><path d="m5 12.500 4.500 4.500L19 7.500"/></svg>Compare<span class="sr"> the {name(c)}</span></button></div>
 <script>
 // Cars picked on any list wait in a tray at the bottom of the screen, up to four, until the visitor compares them.
-interface Pick { id: string; name: string; src: string; style: string; }
+interface Pick { id: string; name: string; src: string; style: string; logo?: string; }
 const KEY = 'picked', MAX = 4;
 const read = (): Pick[] => { try { const l = JSON.parse(sessionStorage.getItem(KEY) ?? '[]'); return Array.isArray(l) ? l.slice(0, MAX) : []; } catch { return []; } };
 let picked = read();
@@ -23,6 +23,7 @@ function draw() {
   list.replaceChildren(...picked.map((p) => {
     const li = document.createElement('li'), x = document.createElement('button'), n = document.createElement('span'), ph = document.createElement('span');
     ph.className = 'ph'; if (p.src) { const i = new Image(); i.referrerPolicy = 'no-referrer'; i.alt = ''; i.style.cssText = p.style; i.src = p.src; ph.append(i); }
+    if (p.logo) { const m = new Image(); m.className = 'corner'; m.alt = ''; m.src = p.logo; ph.append(m); }
     n.textContent = p.name; x.type = 'button'; x.setAttribute('aria-label', `Remove ${p.name}`); x.textContent = '×'; x.onclick = () => set(picked.filter((y) => y.id !== p.id), `${p.name} removed`);
     li.append(ph, n, x); return li;
   }));
@@ -32,9 +33,9 @@ function draw() {
 }
 function set(next: Pick[], words: string) { picked = next; try { sessionStorage.setItem(KEY, JSON.stringify(picked)); } catch {} draw(); say.textContent = `${words}. ${picked.length} of ${MAX} chosen.`; }
 cards.forEach((c) => c.querySelector('.add')!.addEventListener('click', () => {
-  const { id = '', name = '' } = c.dataset, img = c.querySelector('img');
+  const { id = '', name = '' } = c.dataset, img = c.querySelector<HTMLImageElement>('.ph img:not(.corner)');
   if (picked.some((p) => p.id === id)) set(picked.filter((p) => p.id !== id), `${name} removed`);
-  else if (picked.length < MAX) set([...picked, { id, name, src: img?.currentSrc || img?.src || '', style: img?.style.cssText ?? '' }], `${name} added`);
+  else if (picked.length < MAX) set([...picked, { id, name, src: img?.currentSrc || img?.src || '', style: img?.style.cssText ?? '', logo: c.querySelector<HTMLImageElement>('.corner')?.src }], `${name} added`);
 }));
 clear.onclick = () => set([], 'List cleared');
 addEventListener('pageshow', (e) => { if (e.persisted) { picked = read(); draw(); } });
