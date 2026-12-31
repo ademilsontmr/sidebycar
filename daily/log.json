@@ -18,5 +18,23 @@
    "https://www.mazdausa.com/owners/warranty",
    "https://news.mazdausa.com/2026-12-08-2027-Mazda-CX-50-Pricing-and-Packaging"
   ]
+ },
+ {
+  "t": "2026-12-31T11:33:56.204Z",
+  "date": "2026-12-31",
+  "kind": "car",
+  "path": "/cars/kia-ev6/",
+  "title": "2027 Kia EV6",
+  "new": true,
+  "changed": true,
+  "facts": 19,
+  "what": [
+   "Light RWD, comparado com Hyundai Ioniq 5"
+  ],
+  "sources": [
+   "https://www.kiamedia.com/us/en/models/ev6/2027/pricing",
+   "https://www.kiamedia.com/us/en/models/ev6/2027/specifications",
+   "https://www.kia.com/us/en/ev6/specs-compare"
+  ]
  }
 ]

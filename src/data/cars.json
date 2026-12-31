@@ -5465,5 +5465,66 @@
    0.905,
    2
   ]
+ },
+ {
+  "id": "kia-ev6",
+  "year": 2027,
+  "make": "Kia",
+  "model": "EV6",
+  "version": "Light RWD",
+  "group": "Electric cars",
+  "powertrain": "electric",
+  "msrp": 37900,
+  "destination": 1545,
+  "hp": 167,
+  "torque": 258,
+  "engine": "single electric motor",
+  "transmission": "single-speed",
+  "drive": "RWD",
+  "awd": "optional",
+  "mpgCity": 128,
+  "mpgHwy": 103,
+  "mpgCombined": 115,
+  "evRange": 237,
+  "seats": 5,
+  "cargo": 24.4,
+  "cargoMax": 46.7,
+  "legroomRear": 39,
+  "groundClearance": 6.1,
+  "towing": 2700,
+  "length": 184.8,
+  "width": 74,
+  "height": 60.8,
+  "wheelbase": 114.2,
+  "curbWeight": 4132,
+  "otherPowertrains": "Long Range RWD, 225 hp, 319 mi; dual-motor AWD, 320 hp, up to 295 mi",
+  "warrantyBasic": "5 yr / 60,000 mi",
+  "warrantyPowertrain": "10 yr / 100,000 mi",
+  "nhtsaId": 22993,
+  "safety": {
+   "overall": 5,
+   "front": 5,
+   "side": 5,
+   "rollover": 5
+  },
+  "notes": [
+   "The Light Long Range RWD costs $41,200 before destination and is rated at 319 miles.",
+   "The 2,700 lb braked towing figure is not listed for this Light version with the smaller battery."
+  ],
+  "photo": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/ev6/2027/trims/light-rwd/exterior/616161/360/01.png",
+  "photoYear": 2027,
+  "sources": {
+   "price": "https://www.kiamedia.com/us/en/models/ev6/2027/pricing",
+   "specs": "https://www.kiamedia.com/us/en/models/ev6/2027/specifications",
+   "mpg": "https://www.kiamedia.com/us/en/models/ev6/2027/specifications",
+   "safety": "https://www.nhtsa.gov/ratings"
+  },
+  "photoBox": [
+   0.158,
+   0.311,
+   0.79,
+   0.876,
+   2.26
+  ]
  }
 ]
