@@ -5,6 +5,7 @@ import MakeLogo from '../components/MakeLogo.astro';
 import Share from '../components/Share.astro';
 import PairCard from '../components/PairCard.astro';
 import ArticleCard from '../components/ArticleCard.astro';
+import Reads from '../components/Reads.astro';
 import { list as articles } from '../lib/articles.ts';
 import { byId, MAKES, pairs, TYPES, typeOf, unbroken, type Make } from '../lib/data.ts';
 import { listSchema } from '../lib/schema.ts';
@@ -35,4 +36,5 @@ const facts = ([
   {news.length > 0 && <section class="block"><h2>{make} news</h2><div class="grid rail">{news.map((a) => <ArticleCard a={a} />)}</div></section>}
   <section class="block"><h2>Compare with other brands</h2><div class="sort" style="margin:0">{types.map((t) => <a class="chip" href={t.path}>All {t.name === 'SUVs' ? 'SUVs' : t.name.toLowerCase()}</a>)}<a class="chip" href="/compare/">Compare any cars</a></div></section>
   <p class="credit" style="margin-top:1.5rem">Photos: manufacturers. The version pictured can differ from the one compared. SideByCar is not affiliated with {make}.</p></div>
+  <Reads cars={cars} skip={news} />
 </Base>

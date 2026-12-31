@@ -5,6 +5,7 @@ import Photo from '../../components/Photo.astro';
 import MakeLogo from '../../components/MakeLogo.astro';
 import PairCard from '../../components/PairCard.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
+import Reads from '../../components/Reads.astro';
 import { list } from '../../lib/articles.ts';
 import Table from '../../components/Table.astro';
 import { byId, cars, GROUPS, makeSlug, pairs, slug, typeOf, unbroken } from '../../lib/data.ts';
@@ -37,6 +38,7 @@ const labels: Record<string, string> = { price: 'Price', specs: 'Specs', mpg: 'F
   <p class="all-make"><a href={`/${makeSlug(c.make)}/`}>All {c.make} models</a></p>
   <section class="block"><h2>Sources</h2><ul class="src">{Object.entries(c.sources).map(([k, u]) => <li>{labels[k] ?? k}: <a href={u} rel="nofollow noopener">{new URL(u).hostname.replace('www.', '')}</a></li>)}</ul></section>
   </div>
+  <Reads cars={[c]} skip={news} />
 </Base>
 <script>
 // Pairs with a written comparison open that page. The rest open the tool with both cars chosen.
