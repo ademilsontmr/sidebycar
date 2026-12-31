@@ -90,11 +90,19 @@ export function winners(r: Row, cars: Car[]): number[] {
 
 export const esc = (s: string) => s.replace(/[&<>"]/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[m]!);
 
+/** A 400px file for small frames, from the image hosts that resize by address. */
+function sizes(url: string): string {
+  const small = url.replace(/([?&](?:wid|width|imwidth)=)(?:800|1200)(?=&|$)/, '$1400');
+  // These two keep a fixed height, so a narrower file would come out stretched.
+  if (small === url || /mediaserver|:Browse/.test(url)) return '';
+  return ` srcset="${esc(small)} 400w, ${esc(url)} 800w" sizes="(min-width:48rem) 340px, 48vw"`;
+}
+
 /** The maker's studio photo. If it stops loading, a plain label takes its place. */
 export function photoHtml(c: Pick<Car, 'photo' | 'photoBox' | 'make' | 'model'>, eager = false): string {
   const blank = '<span class="nophoto">Photo not available</span>';
   if (!c.photo) return `<span class="ph">${blank}</span>`;
-  return `<span class="ph"><img src="${esc(c.photo)}" alt="${esc(`${c.make} ${c.model}`)}" style="${fit(c.photoBox)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML='<span class=&quot;nophoto&quot;>Photo not available</span>'"></span>`;
+  return `<span class="ph"><img src="${esc(c.photo)}"${eager ? '' : sizes(c.photo)} alt="${esc(`${c.make} ${c.model}`)}" style="${fit(c.photoBox)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" onerror="this.outerHTML='<span class=&quot;nophoto&quot;>Photo not available</span>'"></span>`;
 }
 
 /** Places the photo in a 2:1 frame so every car has the same size and stands on the same line. */

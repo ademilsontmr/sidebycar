@@ -3,13 +3,15 @@ import Base from '../layouts/Base.astro';
 import CarCard from './CarCard.astro';
 import PairCard from './PairCard.astro';
 import { byId, cars, pairs, type Type } from '../lib/data.ts';
+import { listSchema } from '../lib/schema.ts';
+import { name } from '../lib/specs.ts';
 const { t } = Astro.props as { t: Type };
 const list = cars.filter((c) => t.groups.includes(c.group));
 const mine = pairs.filter((p) => t.groups.includes(byId(p.a).group));
 const truck = t.path === '/trucks/', ev = t.path === '/electric/';
 const sorts = [['price', 'Lowest price'], ['mpg', ev ? 'Longest range' : 'Best mpg'], truck ? ['tow', 'Most towing'] : ['cargo', 'Most cargo'], ['hp', 'Most power']];
 ---
-<Base title={t.title} description={`${t.intro} ${list.length} popular models with prices, specs and photos.`} image={byId(t.face).photo} crumbs={[[t.name, t.path]]}>
+<Base title={t.title} description={`${t.intro} ${list.length} popular models with prices, specs and photos.`} image={byId(t.face).photo} page={{ '@type': 'CollectionPage', mainEntity: listSchema(t.name, list.map((c) => [name(c), `/cars/${c.id}/`])) }} crumbs={[[t.name, t.path]]}>
   <div class="wrap"><h1 style="margin-top:1rem">{t.name}</h1><p class="lead">{t.intro}</p>
   <div class="sort" role="group" aria-label="Sort cars">{sorts.map(([k, l]) => <button class="chip" type="button" data-sort={k} aria-pressed="false">{l}</button>)}</div>
   {t.groups.map((g) => <section class="block" style={t.groups.length < 2 ? 'padding-top:.25rem' : 'padding-top:1.25rem'}>{t.groups.length > 1 && <h2>{g}</h2>}<div class="cars">{list.filter((c) => c.group === g).map((c) => <CarCard c={c} />)}</div></section>)}

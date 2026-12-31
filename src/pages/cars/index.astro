@@ -2,8 +2,10 @@
 import Base from '../../layouts/Base.astro';
 import CarCard from '../../components/CarCard.astro';
 import { cars, GROUPS } from '../../lib/data.ts';
+import { listSchema } from '../../lib/schema.ts';
+import { name } from '../../lib/specs.ts';
 ---
-<Base title={`${cars.length} Popular New Cars, SUVs and Trucks: Specs and Prices`} description={`Photos, starting prices, fuel economy and specs for ${cars.length} popular new cars, SUVs, trucks and minivans sold in the United States.`} crumbs={[['All cars', '/cars/']]}>
+<Base title={`${cars.length} Popular New Cars, SUVs and Trucks: Specs and Prices`} description={`Photos, starting prices, fuel economy and specs for ${cars.length} popular new cars, SUVs, trucks and minivans sold in the United States.`} page={{ '@type': 'CollectionPage', mainEntity: listSchema('All cars', GROUPS.flatMap((g) => cars.filter((c) => c.group === g)).map((c) => [name(c), `/cars/${c.id}/`])) }} crumbs={[['All cars', '/cars/']]}>
   <div class="wrap"><h1 style="margin-top:1rem">All cars</h1><p class="lead">{cars.length} popular models, with the starting price of the version we compare.</p>
   {GROUPS.map((g) => <section class="block"><h2>{g}</h2><div class="cars">{cars.filter((c) => c.group === g).map((c) => <CarCard c={c} />)}</div></section>)}
   <p class="credit" style="margin-top:1.5rem">Photos: manufacturers. The version pictured can differ from the one compared.</p></div>

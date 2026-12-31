@@ -28,7 +28,8 @@ function render(save: boolean) {
   box.hidden = !list.length;
   box.querySelector('.scroll')!.innerHTML = list.length ? tableHtml(list) : '';
   const p = list.length === 2 && pairs.find((x) => list.every((c) => c.id === x.a || c.id === x.b));
-  full.hidden = !p;
+  full.hidden = !p && list.length !== 1;
+  if (list.length === 1) full.textContent = 'Choose a second car to see them side by side.';
   if (p) { const a = document.createElement('a'); a.href = `/compare/${slug(p)}/`; a.textContent = `Read the full ${title(p)} comparison`; full.replaceChildren(a); }
   if (save) history.replaceState(null, '', list.length ? `?cars=${list.map((c) => c.id).join(',')}` : location.pathname);
 }
