@@ -48,7 +48,7 @@ const labels: Record<string, string> = { price: 'Price', specs: 'Specs', mpg: 'F
   {versusCards.length > 0 && <section class="block"><h2>Compare the {c.model} with</h2><div class="grid rail">{versusCards.map((r) => <PairCard two={[c, r]} />)}</div></section>}
   {family.length > 0 ? <section class="block"><div class="sec-h"><h2>More {c.make} models</h2><a href={`/${makeSlug(c.make)}/`}>All {c.make} models</a></div><div class="cars same-make">{family.map((x) => <CarCard c={x} />)}</div></section> : <p class="all-make"><a href={`/${makeSlug(c.make)}/`}>All {c.make} models</a></p>}
   {recallsOf(c.id) && <section class="block" id="recalls"><h2>{c.model} recalls</h2><Recalls car={c} /></section>}
-  <section class="block"><h2>Sources</h2><ul class="src">{Object.entries(c.sources).map(([k, u]) => <li>{labels[k] ?? k}: <a href={u} rel="nofollow noopener">{new URL(u).hostname.replace('www.', '')}</a></li>)}</ul></section>
+  <section class="block"><h2>Sources</h2><ul class="src">{Object.entries(c.sources).map(([k, u]) => <li>{labels[k] ?? k}: <a href={u} target="_blank" rel="nofollow noopener">{new URL(u).hostname.replace('www.', '')}</a></li>)}</ul></section>
   </div>
   <Reads cars={[c]} />
 <script>
