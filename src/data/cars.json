@@ -1061,7 +1061,7 @@
   "height": 73.6,
   "wheelbase": 118.4,
   "curbWeight": 4251,
-  "otherPowertrains": "2.0L turbo, 270 hp; 6.4L V8 (Moab 392)",
+  "otherPowertrains": "2.0L turbo, 270 hp; 6.4L V8 (Moab 392 and Willys 392)",
   "warrantyBasic": "3 yr / 36,000 mi",
   "warrantyPowertrain": "5 yr / 60,000 mi",
   "sources": {
@@ -1092,7 +1092,8 @@
    0.895,
    1.818
   ],
-  "nhtsaId": 20936
+  "nhtsaId": 20936,
+  "epaId": 49856
  },
  {
   "id": "ford-bronco",

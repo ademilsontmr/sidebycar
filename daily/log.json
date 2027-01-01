@@ -194,5 +194,28 @@
    "https://service.tesla.com/docs/Public/diy/modely/en_us/GUID-3567D5F4-A5F4-4323-8BE0-023D5438FFC6.html",
    "https://service.tesla.com/docs/Public/diy/model3/en_us/GUID-3567D5F4-A5F4-4323-8BE0-023D5438FFC6.html"
   ]
+ },
+ {
+  "t": "2027-01-01T15:26:17.620Z",
+  "date": "2027-01-01",
+  "kind": "fix",
+  "path": "/cars/jeep-wrangler/",
+  "title": "2026 Jeep Wrangler",
+  "new": false,
+  "changed": true,
+  "facts": 22,
+  "what": [
+   "O motor V8 6.4 também é vendido na versão Willys 392, não só na Moab 392",
+   "otherPowertrains: 2.0L turbo, 270 hp; 6.4L V8 (Moab 392) → 2.0L turbo, 270 hp; 6.4L V8 (Moab 392 and Willys 392)"
+  ],
+  "sources": [
+   "https://www.iseecars.com/car/2026-jeep-wrangler-price",
+   "https://autofinder.com/cars/jeep/wrangler/2026",
+   "https://media.stellantisnorthamerica.com/newsrelease.do?id=27402",
+   "https://media.stellantisnorthamerica.com/newsrelease.do?id=27385",
+   "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2026_JP_Wrangler_SPl4u58u77eeicb0t51n2lc8s5fg.pdf",
+   "https://www.kbb.com/jeep/wrangler-4-door/2026/sport/",
+   "https://media.stellantisnorthamerica.com/newsrelease.do?id=27448"
+  ]
  }
 ]

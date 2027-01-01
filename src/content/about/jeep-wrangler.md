@@ -21,7 +21,7 @@ In money, 12,000 miles come to $2,053 with the first and $1,950 with the second,
 
 ### Engines
 
-The V6 makes 285 hp and 260 lb-ft. Jeep also sells a 2.0-liter turbo with 270 hp and, in the Moab 392, a 6.4-liter V8. The Bronco's turbo four has 300 hp and 325 lb-ft, or 65 lb-ft more than the V6.
+The V6 makes 285 hp and 260 lb-ft. Jeep also sells a 2.0-liter turbo with 270 hp and a 6.4-liter V8 in the Moab 392 and Willys 392. The Bronco's turbo four has 300 hp and 325 lb-ft, or 65 lb-ft more than the V6.
 
 ### 3,500 pounds for most, 5,000 for one
 
