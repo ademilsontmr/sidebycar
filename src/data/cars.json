@@ -11769,5 +11769,67 @@
    0.871,
    2.353
   ]
+ },
+ {
+  "id": "nissan-altima",
+  "year": 2027,
+  "make": "Nissan",
+  "model": "Altima",
+  "version": "SV FWD",
+  "group": "Sedans and hatchbacks",
+  "powertrain": "gas",
+  "msrp": 27790,
+  "destination": 1275,
+  "hp": 188,
+  "torque": 180,
+  "engine": "2.5L 4-cylinder",
+  "transmission": "CVT",
+  "drive": "FWD",
+  "awd": "optional",
+  "mpgCity": 26,
+  "mpgHwy": 36,
+  "mpgCombined": 30,
+  "evRange": null,
+  "epaId": 50914,
+  "seats": 5,
+  "cargo": 15.4,
+  "cargoMax": null,
+  "legroomRear": 35.2,
+  "groundClearance": null,
+  "towing": null,
+  "length": 192.9,
+  "width": 72.9,
+  "height": 56.8,
+  "wheelbase": 111.2,
+  "curbWeight": 3325,
+  "otherPowertrains": "AWD on the SR only, 182 hp, 28 mpg combined",
+  "warrantyBasic": "3 yr / 36,000 mi",
+  "warrantyPowertrain": "5 yr / 60,000 mi",
+  "nhtsaId": 22608,
+  "safety": {
+   "overall": 5,
+   "front": 4,
+   "side": 5,
+   "rollover": 5
+  },
+  "notes": [
+   "AWD is sold only on the SR grade, from $30,690 before destination.",
+   "ProPILOT Assist on the SV requires the $3,000 SV Premium Package."
+  ],
+  "photo": "https://www.nissanusa.com/content/dam/Nissan/us/assets/2026/altima/2026-nissan-altima-13216-exterior-kh3.png",
+  "photoYear": 2026,
+  "sources": {
+   "price": "https://usa.nissannews.com/en-US/releases/2027-nissan-altima-priced-from-27790",
+   "specs": "https://usa.nissannews.com/en-US/releases/2027-nissan-altima-press-kit",
+   "mpg": "https://www.fueleconomy.gov/",
+   "safety": "https://www.nhtsa.gov/ratings"
+  },
+  "photoBox": [
+   0.135,
+   0.24,
+   0.887,
+   0.649,
+   1.778
+  ]
  }
 ]

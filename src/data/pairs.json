@@ -6006,5 +6006,63 @@
     "Trunks differ by a tenth of a cubic foot, 15.1 in the Camry and 15.2 in the Crown. Rear legroom is 38 inches and 38.9. Outside, the Crown is 2.6 inches longer with the same 72.4-inch width, so a narrow garage treats them alike while a short one may not."
    ]
   ]
+ },
+ {
+  "a": "nissan-altima",
+  "b": "toyota-camry",
+  "summary": "The Altima SV lists $1,810 less and has a 15.4 cu ft trunk. The Camry LE is a hybrid rated at 51 mpg combined against 30, with 225 hp.",
+  "pickA": [
+   "Lists at $27,790, which is $1,810 under the Camry",
+   "Trunk holds 15.4 cu ft, 0.3 more",
+   "Weighs 3,325 pounds, 125 fewer"
+  ],
+  "pickB": [
+   "Rated at 51 mpg combined, 21 above the Nissan",
+   "Makes 225 hp, or 37 more",
+   "Rear legroom measures 38 inches, 2.8 more"
+  ],
+  "text": [
+   [
+    "Gas engine on one side, hybrid on the other",
+    "Nissan's SV runs on a 2.5-liter gas engine and a continuously variable transmission. Toyota's LE adds electric drive to an engine of the same size. You never plug either one in.\n\nFor city commuting the gap is widest: 26 mpg for the Nissan and 52 for the Toyota. On the highway it narrows to 36 against 49."
+   ],
+   [
+    "What the $1,830 delivered gap buys",
+    "With destination, you'd pay $29,065 for the Altima and $30,895 for the Camry. The extra $1,830 gets you a hybrid drivetrain and a 21 mpg higher combined rating.\n\nWhether fuel savings repay it depends on how far you drive and what gas costs where you live. Long commutes shorten the wait."
+   ],
+   [
+    "Back seat, traction and crash stars",
+    "The Toyota offers all-wheel drive on the LE. Nissan keeps it for the SR, so an SV buyer who wants it has to move up a grade.\n\nBoth cars have five stars overall from NHTSA. For the frontal crash score the Camry has five and the Altima four."
+   ]
+  ]
+ },
+ {
+  "a": "nissan-altima",
+  "b": "hyundai-sonata",
+  "summary": "The Sonata SE lists $340 lower, is rated at 32 mpg combined against 30 and has longer warranties. The Altima SV gives 35.2 inches of rear legroom.",
+  "pickA": [
+   "Rear legroom is 35.2 inches, 0.4 more",
+   "Runs 0.4 inch shorter and 0.3 narrower",
+   "Rear automatic braking is standard on the SV"
+  ],
+  "pickB": [
+   "Costs $340 less at list price",
+   "Returns 2 mpg more on the combined rating",
+   "Powertrain warranty lasts 10 years or 100,000 miles"
+  ],
+  "text": [
+   [
+    "Nearly the same engine output",
+    "On paper these two are close. The Nissan makes 188 hp and 180 lb-ft, and the Hyundai 191 and 181. The difference is in how power reaches the wheels: a continuously variable transmission in the Altima and an eight-speed automatic in the Sonata.\n\nDrive both on the same route, since you'll notice the gearbox more than three horsepower."
+   ],
+   [
+    "Coverage after the third year",
+    "Nissan's basic warranty ends at three years or 36,000 miles, Hyundai's at five years or 60,000. Powertrain coverage stops at five years for the Altima and ten for the Sonata.\n\nAsk each dealer what a second owner keeps if you may sell early."
+   ],
+   [
+    "Delivered price and gas",
+    "The SV reaches $29,065 with destination and the SE $28,695. The combined ratings are 30 and 32 mpg, so your fuel bills will land close together.\n\nBoth limit all-wheel drive to a higher trim, the SR at Nissan and the SEL Sport at Hyundai."
+   ]
+  ]
  }
 ]

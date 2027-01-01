@@ -133,5 +133,24 @@
    "https://www.kbb.com/toyota/crown/2027/specs/",
    "https://www.cargurus.com/research/articles/2027-toyota-crown-pricing-specs-release-date"
   ]
+ },
+ {
+  "t": "2027-01-01T12:26:17.326Z",
+  "date": "2027-01-01",
+  "kind": "car",
+  "path": "/cars/nissan-altima/",
+  "title": "2027 Nissan Altima",
+  "new": true,
+  "changed": true,
+  "facts": 19,
+  "what": [
+   "SV FWD, comparado com Toyota Camry e Hyundai Sonata"
+  ],
+  "sources": [
+   "https://usa.nissannews.com/en-US/releases/2027-nissan-altima-priced-from-27790",
+   "https://usa.nissannews.com/en-US/releases/2027-nissan-altima-press-kit",
+   "https://www.iseecars.com/car/nissan-altima-specs",
+   "https://www.nissanusa.com/owners/warranty-and-protection.html"
+  ]
  }
 ]
