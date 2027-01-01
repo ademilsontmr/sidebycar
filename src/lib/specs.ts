@@ -122,13 +122,17 @@ export function fit(box: number[] | null): string {
   return `width:${pct(width)};height:${pct(height)};left:${pct(0.5 - width * ((x0 + x1) / 2))};top:${pct(0.94 - height * y1)}`;
 }
 
+/** A number and its unit stay on the same line. */
+export const tight = (s: string) => s.replace(/(\d) (cu ft|lb-ft|MPGe|mpg|kWh|gal|hp|in|mi|lb)(?![a-z])/g, '$1\u00a0$2');
+/** A short model name, such as MT-07 or CR-V, never breaks at its hyphen. */
+export const whole = (s: string) => esc(s).replace(/\b\w{1,4}-\w{1,5}\b/g, '<span class="nw">$&</span>');
 /** The names bar that stays in view above a long table. */
-export const namesHtml = (cars: Car[]) => `<div class="row"><div class="cols c${cars.length}"><span></span>${cars.map((c) => `<span>${photoHtml(c)}<b>${esc(name(c))}</b></span>`).join('')}</div></div>`;
+export const namesHtml = (cars: Car[]) => `<div class="row"><div class="cols c${cars.length}"><span></span>${cars.map((c) => `<span>${photoHtml(c)}<b>${whole(name(c))}</b></span>`).join('')}</div></div>`;
 
 const starsHtml = (n: number) => `<span class="stars" aria-hidden="true">${'★'.repeat(n)}<i>${'★'.repeat(5 - n)}</i></span><span class="sr">${stars(n)}</span>`;
 
 export function tableHtml(cars: Car[], link = true): string {
-  const head = cars.map((c, i) => `<th scope="col" class="c${i}">${cars.length > 1 ? photoHtml(c) : ''}${link ? `<a href="/cars/${c.id}/">${esc(name(c))}</a>` : esc(name(c))}<small>${c.year} ${esc(c.version)}</small></th>`).join('');
+  const head = cars.map((c, i) => `<th scope="col" class="c${i}">${cars.length > 1 ? photoHtml(c) : ''}${link ? `<a href="/cars/${c.id}/">${whole(name(c))}</a>` : esc(name(c))}<small>${c.year} ${esc(c.version)}</small></th>`).join('');
   const body = SECTIONS.map((s) => {
     const rows = s.rows.map((r) => {
       const t = cars.map((c) => text(r, c));

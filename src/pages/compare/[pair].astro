@@ -12,7 +12,7 @@ import { carRef } from '../../lib/schema.ts';
 import { faq } from '../../lib/faq.ts';
 import { OWN_DEFAULTS, owning } from '../../lib/own.ts';
 import { CHECKED, day, many, recallsOf } from '../../lib/recalls.ts';
-import { mpgUnit, name, SECTIONS, text, usd, winners } from '../../lib/specs.ts';
+import { mpgUnit, name, SECTIONS, text, usd, winners, tight } from '../../lib/specs.ts';
 export const getStaticPaths = () => pairs.map((p) => ({ params: { pair: slug(p) }, props: { p } }));
 const { p } = Astro.props;
 const a = byId(p.a), b = byId(p.b), two = [a, b], t = title(p);
@@ -29,7 +29,7 @@ const photoNote = two.filter((c) => c.photoYear && c.photoYear !== c.year).map((
 ---
 <Base title={head} description={p.summary} image={a.photo} share={slug(p)} schema={[faqSchema]} page={{ about: two.map(carRef) }} crumbs={[['Compare', '/compare/'], [t, `/compare/${slug(p)}/`]]}>
   <div class="wrap">
-  <h1 style="margin-top:1rem" set:html={unbroken(yearTitle(p))} /><p class="lead">{p.summary}</p>
+  <h1 style="margin-top:1rem" set:html={unbroken(yearTitle(p))} /><p class="lead">{tight(p.summary)}</p>
   <Share title={yearTitle(p)} />
   <div class="board"><div class="versus">{two.map((c) => <div class="card"><Photo car={c} eager /><h2><a href={`/cars/${c.id}/`}>{name(c)}</a></h2><small>{c.year} {c.version}</small><p class="price">{usd(c.msrp!)}</p><small>{[`${c.hp} hp`, c.evRange ? `${c.evRange} mi range` : c.mpgCombined ? `${c.mpgCombined} ${mpgUnit(c)} combined` : 'no EPA mpg'].join(', ')}</small><Swap car={c} keep={[c === a ? b : a]} first={a.id} label={`Change the ${name(c)} for another car`} /></div>)}<span class="vs" aria-hidden="true">VS</span></div><div class="third"><span aria-hidden="true">+</span><Swap keep={two} label="Add a third car to this comparison" /></div></div>
   <p class="credit">Photos: {a.make === b.make ? a.make : `${a.make}, ${b.make}`}.{photoNote && ` ${photoNote}.`} Trim and color can differ.</p>
