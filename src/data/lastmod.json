@@ -1664,8 +1664,8 @@
   "date": "2027-01-01"
  },
  "/": {
-  "hash": "62ade275a981",
-  "date": "2026-12-31"
+  "hash": "c54d6f8ed5b7",
+  "date": "2027-01-01"
  },
  "/infiniti/": {
   "hash": "4772da3df1bb",
@@ -1736,19 +1736,23 @@
   "date": "2026-12-31"
  },
  "/news/": {
-  "hash": "399088f8ed48",
-  "date": "2026-12-31"
+  "hash": "5ba58d2e7a29",
+  "date": "2027-01-01"
  },
  "/news/new-car-inventory-november-2026/": {
   "hash": "abc93ba0ac65",
   "date": "2026-12-31"
+ },
+ "/news/nissan-sentra-kicks-rearview-camera-recall/": {
+  "hash": "27f5a63adfb4",
+  "date": "2027-01-01"
  },
  "/news/toyota-tundra-sequoia-hybrid-engine-recall/": {
   "hash": "bf1b6528577a",
   "date": "2026-12-31"
  },
  "/nissan/": {
-  "hash": "9ed6a6502779",
+  "hash": "db95a6c63cd5",
   "date": "2027-01-01"
  },
  "/porsche/": {

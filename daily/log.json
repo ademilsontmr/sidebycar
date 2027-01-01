@@ -152,5 +152,25 @@
    "https://www.iseecars.com/car/nissan-altima-specs",
    "https://www.nissanusa.com/owners/warranty-and-protection.html"
   ]
+ },
+ {
+  "t": "2027-01-01T13:31:47.710Z",
+  "date": "2027-01-01",
+  "kind": "news",
+  "path": "/news/nissan-sentra-kicks-rearview-camera-recall/",
+  "title": "Nissan Recalls 196,617 Sentras and Kicks Over Rear Camera",
+  "new": true,
+  "changed": true,
+  "facts": 22,
+  "what": [],
+  "sources": [
+   "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=26V833000",
+   "https://autos.yahoo.com/safety-and-recalls/articles/nissan-recalls-197-000-vehicles-142749894.html",
+   "https://www.latintimes.com/nissan-recalls-sentra-kicks-backup-camera-failure-603610",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=nissan&model=sentra&modelYear=2026",
+   "https://api.nhtsa.gov/recalls/recallsByVehicle?make=nissan&model=kicks&modelYear=2026",
+   "https://www.law.cornell.edu/cfr/text/49/571.111",
+   "https://www.law.cornell.edu/uscode/text/49/30120"
+  ]
  }
 ]
