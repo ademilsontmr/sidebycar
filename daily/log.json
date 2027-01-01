@@ -172,5 +172,27 @@
    "https://www.law.cornell.edu/cfr/text/49/571.111",
    "https://www.law.cornell.edu/uscode/text/49/30120"
   ]
+ },
+ {
+  "t": "2027-01-01T14:14:06.965Z",
+  "date": "2027-01-01",
+  "kind": "guide",
+  "path": "/guides/how-to-jump-start-a-car/",
+  "title": "How to Jump-Start a Car: Cable Order and Safety",
+  "new": true,
+  "changed": true,
+  "facts": 28,
+  "what": [],
+  "sources": [
+   "https://www.aaa.com/autorepair/articles/how-to-jump-a-battery-and-get-yourself-back-on-the-road",
+   "https://cluballiance.aaa.com/the-extra-mile/advice/car/how-to-use-jumper-cables",
+   "https://cluballiance.aaa.com/the-extra-mile/advice/car/a-beginners-guide-to-understanding-your-car-battery",
+   "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT542525IOM/enu/details/131266047-15743.html",
+   "https://ownersmanual.kia.com/full_webhelp/MQ4A/2026/en_US/topics/t00756.html",
+   "https://ownersmanual.kia.com/full_webhelp/MQ4KH/2027/en_US/topics/t00795.html",
+   "https://ownersmanual.hyundai.com/full_webhelp/NX4PHEV/2026/en_US/id9832c9d49a8.html",
+   "https://service.tesla.com/docs/Public/diy/modely/en_us/GUID-3567D5F4-A5F4-4323-8BE0-023D5438FFC6.html",
+   "https://service.tesla.com/docs/Public/diy/model3/en_us/GUID-3567D5F4-A5F4-4323-8BE0-023D5438FFC6.html"
+  ]
  }
 ]

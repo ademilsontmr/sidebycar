@@ -1608,8 +1608,8 @@
   "date": "2026-12-31"
  },
  "/electric/": {
-  "hash": "7f5b4722c7d3",
-  "date": "2026-12-31"
+  "hash": "c2dea4477fc3",
+  "date": "2027-01-01"
  },
  "/ford/": {
   "hash": "7824081f90f1",
@@ -1631,6 +1631,10 @@
   "hash": "5da50add2daf",
   "date": "2026-12-31"
  },
+ "/guides/how-to-jump-start-a-car/": {
+  "hash": "6b81a42c4df4",
+  "date": "2027-01-01"
+ },
  "/guides/hybrid-vs-plug-in-vs-electric/": {
   "hash": "3ae581895700",
   "date": "2026-12-31"
@@ -1640,8 +1644,8 @@
   "date": "2026-12-31"
  },
  "/guides/": {
-  "hash": "7352dcf39bc3",
-  "date": "2026-12-31"
+  "hash": "1980ca7c86eb",
+  "date": "2027-01-01"
  },
  "/guides/make-ev-battery-last-longer/": {
   "hash": "920386beeb01",
@@ -1664,7 +1668,7 @@
   "date": "2027-01-01"
  },
  "/": {
-  "hash": "c54d6f8ed5b7",
+  "hash": "c09e1e8ae239",
   "date": "2027-01-01"
  },
  "/infiniti/": {
@@ -1772,7 +1776,7 @@
   "date": "2026-12-31"
  },
  "/sedans/": {
-  "hash": "a56d962b5279",
+  "hash": "0ec683287f49",
   "date": "2027-01-01"
  },
  "/subaru/": {
