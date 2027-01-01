@@ -1,7 +1,7 @@
 {
  "/about/": {
-  "hash": "97c71eefc2d4",
-  "date": "2026-12-31"
+  "hash": "5563d57c170c",
+  "date": "2027-01-01"
  },
  "/acura/": {
   "hash": "ab76d18eca07",
@@ -380,8 +380,8 @@
   "date": "2026-12-31"
  },
  "/cars/": {
-  "hash": "cb76994ddd5c",
-  "date": "2026-12-31"
+  "hash": "3aa07006090c",
+  "date": "2027-01-01"
  },
  "/cars/infiniti-qx60/": {
   "hash": "0770ed1af897",
@@ -728,20 +728,24 @@
   "date": "2026-12-31"
  },
  "/cars/toyota-bz/": {
-  "hash": "bdda40284624",
-  "date": "2026-12-31"
+  "hash": "08ec35ce2aa0",
+  "date": "2027-01-01"
  },
  "/cars/toyota-camry/": {
-  "hash": "e0ec4db56545",
-  "date": "2026-12-31"
+  "hash": "29c63ccab76a",
+  "date": "2027-01-01"
  },
  "/cars/toyota-corolla-cross/": {
   "hash": "097eff9000e0",
   "date": "2026-12-31"
  },
  "/cars/toyota-corolla/": {
-  "hash": "c512b47955d4",
-  "date": "2026-12-31"
+  "hash": "1413424f6173",
+  "date": "2027-01-01"
+ },
+ "/cars/toyota-crown/": {
+  "hash": "ebcd3a20a9ec",
+  "date": "2027-01-01"
  },
  "/cars/toyota-grand-highlander/": {
   "hash": "f41cf0508d3f",
@@ -756,8 +760,8 @@
   "date": "2026-12-31"
  },
  "/cars/toyota-prius/": {
-  "hash": "701340ae5d1f",
-  "date": "2026-12-31"
+  "hash": "64a56bb0ccb9",
+  "date": "2027-01-01"
  },
  "/cars/toyota-rav4/": {
   "hash": "cbe87e8bdde6",
@@ -768,8 +772,8 @@
   "date": "2026-12-31"
  },
  "/cars/toyota-sienna/": {
-  "hash": "95371028b965",
-  "date": "2026-12-31"
+  "hash": "35ae9c8b4491",
+  "date": "2027-01-01"
  },
  "/cars/toyota-tacoma/": {
   "hash": "25f1e086f652",
@@ -868,8 +872,8 @@
   "date": "2026-12-31"
  },
  "/compare/audi-a6-vs-toyota-camry/": {
-  "hash": "6de360428ca6",
-  "date": "2026-12-31"
+  "hash": "92a9a1efe030",
+  "date": "2027-01-01"
  },
  "/compare/audi-q3-vs-volkswagen-tiguan/": {
   "hash": "661df5d9be98",
@@ -1188,8 +1192,8 @@
   "date": "2026-12-31"
  },
  "/compare/": {
-  "hash": "fe2f13f9ad5d",
-  "date": "2026-12-31"
+  "hash": "b64d73a80653",
+  "date": "2027-01-01"
  },
  "/compare/infiniti-qx60-vs-nissan-pathfinder/": {
   "hash": "b89ef713e116",
@@ -1272,8 +1276,8 @@
   "date": "2026-12-31"
  },
  "/compare/lexus-es-vs-toyota-camry/": {
-  "hash": "d1dc50da8d96",
-  "date": "2026-12-31"
+  "hash": "265997f9437f",
+  "date": "2027-01-01"
  },
  "/compare/lexus-gx-vs-toyota-land-cruiser/": {
   "hash": "a383765ce13f",
@@ -1372,8 +1376,8 @@
   "date": "2026-12-31"
  },
  "/compare/mercedes-benz-e-class-vs-toyota-camry/": {
-  "hash": "fd7ec5cc1f91",
-  "date": "2026-12-31"
+  "hash": "241b408ecee9",
+  "date": "2027-01-01"
  },
  "/compare/mercedes-benz-gla-vs-mazda-cx-30/": {
   "hash": "f2655969233e",
@@ -1518,6 +1522,10 @@
  "/compare/toyota-bz-vs-hyundai-ioniq-5/": {
   "hash": "cd540a2fc485",
   "date": "2026-12-31"
+ },
+ "/compare/toyota-camry-vs-toyota-crown/": {
+  "hash": "52545608a7e2",
+  "date": "2027-01-01"
  },
  "/compare/toyota-highlander-vs-toyota-grand-highlander/": {
   "hash": "6582fc615e37",
@@ -1748,8 +1756,8 @@
   "date": "2026-12-31"
  },
  "/sedans/": {
-  "hash": "e3b49b20ed79",
-  "date": "2026-12-31"
+  "hash": "1f055987b22c",
+  "date": "2027-01-01"
  },
  "/subaru/": {
   "hash": "4aa82d67a77b",
@@ -1768,8 +1776,8 @@
   "date": "2026-12-31"
  },
  "/toyota/": {
-  "hash": "16df24e1fa39",
-  "date": "2026-12-31"
+  "hash": "cd210ca899dc",
+  "date": "2027-01-01"
  },
  "/trucks/": {
   "hash": "fbb16be5992e",

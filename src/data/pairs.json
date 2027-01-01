@@ -5977,5 +5977,34 @@
     "With destination, the Sequoia SR5 is $72,095 and the Tahoe LS is $63,495. The Toyota includes four-wheel drive, while this Tahoe drives the rear wheels.\n\nThe mpg estimates are 20 combined for the Sequoia and 17 for the Tahoe. A 3 mpg difference takes many years to repay $8,600 in fuel. NHTSA gives the Tahoe five stars overall and has no rating yet for the 2027 Sequoia."
    ]
   ]
+ },
+ {
+  "a": "toyota-camry",
+  "b": "toyota-crown",
+  "summary": "The Crown XLE has standard AWD and 5.8 in of clearance from $41,640. The Camry LE starts $12,040 lower and is rated at 51 mpg combined, against 40.",
+  "pickA": [
+   "Starts at $29,600, or $12,040 less",
+   "Rated at 51 mpg combined, against 40",
+   "Weighs 3,450 pounds, 530 fewer"
+  ],
+  "pickB": [
+   "All-wheel drive is standard",
+   "Ground clearance is 5.8 inches, against 5.4",
+   "Makes 236 hp, 11 more than the Camry LE"
+  ],
+  "text": [
+   [
+    "What the extra $12,040 changes",
+    "Both are Toyota hybrid sedans with five seats, and both pay a $1,295 destination fee. Delivered, the Camry LE comes to $30,895 and the Crown XLE to $42,935.\n\nThe larger price buys a taller body with power to all four wheels. The Crown stands 60.6 inches high against 56.9, which changes how far you drop into the seat."
+   ],
+   [
+    "Eleven miles per gallon apart",
+    "EPA combined ratings are 51 for the front-wheel-drive Camry and 40 for the Crown. In town the figures are 52 and 42, on the highway 49 and 38.\n\nA Camry ordered with all-wheel drive has its own fuel label, so read that one if traction matters to you. Its hybrid system makes 232 hp."
+   ],
+   [
+    "Room inside and in the trunk",
+    "Trunks differ by a tenth of a cubic foot, 15.1 in the Camry and 15.2 in the Crown. Rear legroom is 38 inches and 38.9. Outside, the Crown is 2.6 inches longer with the same 72.4-inch width, so a narrow garage treats them alike while a short one may not."
+   ]
+  ]
  }
 ]

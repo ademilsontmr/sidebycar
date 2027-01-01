@@ -113,5 +113,25 @@
    "https://autos.yahoo.com/new-vehicles-and-reviews/articles/2026-chevrolet-equinox-190709898.html",
    "https://www.kbb.com/chevrolet/equinox/2026/lt-sport-utility-4d/"
   ]
+ },
+ {
+  "t": "2027-01-01T11:19:56.735Z",
+  "date": "2027-01-01",
+  "kind": "car",
+  "path": "/cars/toyota-crown/",
+  "title": "2027 Toyota Crown",
+  "new": true,
+  "changed": true,
+  "facts": 16,
+  "what": [
+   "XLE AWD, comparado com Toyota Camry"
+  ],
+  "sources": [
+   "https://pressroom.toyota.com/leveling-up-luxury-2027-toyota-crown-adds-next-gen-hybrid-power-and-bold-styling/",
+   "https://www.carwhere.com/cars/toyota/crown/2027",
+   "https://www.kbb.com/toyota/crown/2027/xle/",
+   "https://www.kbb.com/toyota/crown/2027/specs/",
+   "https://www.cargurus.com/research/articles/2027-toyota-crown-pricing-specs-release-date"
+  ]
  }
 ]

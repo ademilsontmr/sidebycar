@@ -11713,5 +11713,61 @@
    0.871,
    2.353
   ]
+ },
+ {
+  "id": "toyota-crown",
+  "year": 2027,
+  "make": "Toyota",
+  "model": "Crown",
+  "version": "XLE AWD",
+  "group": "Sedans and hatchbacks",
+  "powertrain": "hybrid",
+  "msrp": 41640,
+  "destination": 1295,
+  "hp": 236,
+  "torque": 163,
+  "engine": "2.5L 4-cylinder hybrid",
+  "transmission": "eCVT",
+  "drive": "AWD",
+  "awd": "standard",
+  "mpgCity": 42,
+  "mpgHwy": 38,
+  "mpgCombined": 40,
+  "evRange": null,
+  "epaId": 50920,
+  "seats": 5,
+  "cargo": 15.2,
+  "cargoMax": null,
+  "legroomRear": 38.9,
+  "groundClearance": 5.8,
+  "towing": null,
+  "length": 196.1,
+  "width": 72.4,
+  "height": 60.6,
+  "wheelbase": 112.2,
+  "curbWeight": 3980,
+  "otherPowertrains": "Platinum: 2.4L turbo Hybrid MAX, 340 hp, 400 lb-ft, 30 mpg combined (AWD)",
+  "warrantyBasic": "3 yr / 36,000 mi",
+  "warrantyPowertrain": "5 yr / 60,000 mi",
+  "safety": null,
+  "notes": [
+   "The hybrid battery is covered for 10 years or 150,000 miles.",
+   "Other hybrid parts are covered for 8 years or 100,000 miles.",
+   "The Platinum starts at $55,190 before destination."
+  ],
+  "photo": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:eb819813-89c3-41f1-ac51-09df4263fa69/as/MY27_Crown_US_LIMITED-Hybrid-AWD_4020_01L5_02_6K.png?width=800",
+  "photoYear": 2027,
+  "sources": {
+   "price": "https://pressroom.toyota.com/leveling-up-luxury-2027-toyota-crown-adds-next-gen-hybrid-power-and-bold-styling/",
+   "specs": "https://www.kbb.com/toyota/crown/2027/specs/",
+   "mpg": "https://www.fueleconomy.gov/"
+  },
+  "photoBox": [
+   0.107,
+   0.106,
+   0.875,
+   0.871,
+   2.353
+  ]
  }
 ]
