@@ -1,6 +1,6 @@
 {
  "/about/": {
-  "hash": "820e336384f7",
+  "hash": "b6af5b19fd69",
   "date": "2027-01-02"
  },
  "/acura/": {
@@ -167,13 +167,17 @@
   "hash": "70ab3e87523b",
   "date": "2026-12-31"
  },
+ "/cars/chevrolet-bolt/": {
+  "hash": "11fa314007e5",
+  "date": "2027-01-02"
+ },
  "/cars/chevrolet-colorado/": {
   "hash": "7e722ca0d281",
   "date": "2026-12-31"
  },
  "/cars/chevrolet-equinox-ev/": {
-  "hash": "df67840b7c12",
-  "date": "2026-12-31"
+  "hash": "c835853511f5",
+  "date": "2027-01-02"
  },
  "/cars/chevrolet-equinox/": {
   "hash": "7493a5fd3b81",
@@ -380,7 +384,7 @@
   "date": "2026-12-31"
  },
  "/cars/": {
-  "hash": "21938fc81aa2",
+  "hash": "12826d0a13ba",
   "date": "2027-01-02"
  },
  "/cars/infiniti-qx60/": {
@@ -828,8 +832,8 @@
   "date": "2026-12-31"
  },
  "/chevrolet/": {
-  "hash": "705ca2766318",
-  "date": "2026-12-31"
+  "hash": "ae6fcfc7af97",
+  "date": "2027-01-02"
  },
  "/chrysler/": {
   "hash": "78969be3fbea",
@@ -1008,8 +1012,8 @@
   "date": "2026-12-31"
  },
  "/compare/cadillac-optiq-vs-chevrolet-equinox-ev/": {
-  "hash": "9f217e38ad13",
-  "date": "2026-12-31"
+  "hash": "9c414f51d5f3",
+  "date": "2027-01-02"
  },
  "/compare/cadillac-vistiq-vs-hyundai-ioniq-9/": {
   "hash": "076127acfba4",
@@ -1018,6 +1022,10 @@
  "/compare/cadillac-xt5-vs-mazda-cx-70/": {
   "hash": "af82b912a300",
   "date": "2026-12-31"
+ },
+ "/compare/chevrolet-bolt-vs-chevrolet-equinox-ev/": {
+  "hash": "d43351a673f9",
+  "date": "2027-01-02"
  },
  "/compare/chevrolet-colorado-vs-toyota-tacoma/": {
   "hash": "af21664f9688",
@@ -1200,7 +1208,7 @@
   "date": "2026-12-31"
  },
  "/compare/": {
-  "hash": "1f9e1e9d558c",
+  "hash": "7e2849cc5e35",
   "date": "2027-01-02"
  },
  "/compare/infiniti-qx60-vs-nissan-pathfinder/": {
@@ -1616,8 +1624,8 @@
   "date": "2026-12-31"
  },
  "/electric/": {
-  "hash": "c2dea4477fc3",
-  "date": "2027-01-01"
+  "hash": "5ebe432c2efb",
+  "date": "2027-01-02"
  },
  "/ford/": {
   "hash": "f6043ceda523",

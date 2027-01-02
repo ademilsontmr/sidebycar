@@ -11888,5 +11888,60 @@
    0.882,
    2.353
   ]
+ },
+ {
+  "id": "chevrolet-bolt",
+  "year": 2027,
+  "make": "Chevrolet",
+  "model": "Bolt",
+  "version": "LT FWD",
+  "group": "Electric cars",
+  "powertrain": "electric",
+  "msrp": 27600,
+  "destination": 1395,
+  "hp": 210,
+  "torque": 169,
+  "engine": "single electric motor, 65 kWh battery",
+  "transmission": "single-speed",
+  "drive": "FWD",
+  "awd": "no",
+  "mpgCity": 134,
+  "mpgHwy": 106,
+  "mpgCombined": 120,
+  "evRange": 262,
+  "epaId": 50372,
+  "seats": 5,
+  "cargo": 16.2,
+  "cargoMax": 56.3,
+  "legroomRear": 39.1,
+  "groundClearance": 5.6,
+  "towing": null,
+  "length": 169.6,
+  "width": 69.7,
+  "height": 63.9,
+  "wheelbase": 105.3,
+  "curbWeight": 3776,
+  "otherPowertrains": null,
+  "warrantyBasic": "3 yr / 36,000 mi",
+  "warrantyPowertrain": "5 yr / 60,000 mi",
+  "safety": null,
+  "notes": [
+   "DC fast charging peaks at 150 kW and goes from 10% to 80% in about 25 minutes.",
+   "GM's feature lists for the Bolt do not include Apple CarPlay or Android Auto."
+  ],
+  "photo": "https://www.chevrolet.com/content/dam/chevrolet/na/us/english/vdc-collections/2027/suvs/bolt-ev/nav/v2/2027-c121-bolt-2rs-gag-driver-front-3quarter-nav.jpg?imwidth=1200",
+  "photoYear": 2027,
+  "sources": {
+   "price": "https://www.cargurus.com/research/2027-Chevrolet-Bolt-c34528",
+   "specs": "https://theweeklydriver.com/2027-chevrolet-bolt-buyers-overview/",
+   "mpg": "https://www.fueleconomy.gov/"
+  },
+  "photoBox": [
+   0.165,
+   0.315,
+   0.792,
+   0.99,
+   2
+  ]
  }
 ]

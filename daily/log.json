@@ -239,5 +239,23 @@
    "https://www.iseecars.com/car/toyota-gr86-price",
    "https://www.kbb.com/toyota/gr86/2027/specs/"
   ]
+ },
+ {
+  "t": "2027-01-02T12:36:37.737Z",
+  "date": "2027-01-02",
+  "kind": "car",
+  "path": "/cars/chevrolet-bolt/",
+  "title": "2027 Chevrolet Bolt",
+  "new": true,
+  "changed": true,
+  "facts": 18,
+  "what": [
+   "LT FWD, comparado com Chevrolet Equinox EV"
+  ],
+  "sources": [
+   "https://theweeklydriver.com/2027-chevrolet-bolt-buyers-overview/",
+   "https://www.cargurus.com/research/2027-Chevrolet-Bolt-c34528",
+   "https://www.kbb.com/chevrolet/bolt/2027/lt"
+  ]
  }
 ]

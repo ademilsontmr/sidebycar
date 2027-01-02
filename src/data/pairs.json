@@ -6097,5 +6097,34 @@
     "The EPA rates the EcoBoost at 26 mpg combined and the manual GR86 at 22. Delivered, the Toyota is $32,795 and the Ford $34,990, before tax and registration."
    ]
   ]
+ },
+ {
+  "a": "chevrolet-bolt",
+  "b": "chevrolet-equinox-ev",
+  "summary": "The Bolt LT costs $7,800 less with delivery and is rated at 262 miles. The Equinox EV LT 1 goes 319 miles and holds more behind the rear seat.",
+  "pickA": [
+   "Costs $7,800 less with delivery",
+   "Measures 21 inches shorter for tight parking",
+   "Gives 39.1 inches of rear legroom, 1.1 more"
+  ],
+  "pickB": [
+   "Rated at 319 miles, 57 more than the Bolt",
+   "Holds 10.2 cubic feet more behind the rear seat",
+   "Has five stars overall from NHTSA"
+  ],
+  "text": [
+   [
+    "Battery size and range",
+    "Both send power to the front wheels in these versions. The Equinox EV carries an 85 kWh battery against 65 in the Bolt, and that buys 57 more miles of EPA range.\n\nThe smaller car uses less electricity per mile, rated at 120 MPGe combined against 108."
+   ],
+   [
+    "Footprint against cargo hold",
+    "The Bolt is 21 inches shorter and 7.2 inches narrower, so it fits spaces the larger car might not. With the rear seat up, the Equinox EV takes 26.4 cubic feet to the Bolt's 16.2.\n\nFold that seat and the two almost match, at 57.2 and 56.3."
+   ],
+   [
+    "Power, trailers and crash tests",
+    "Output is close, at 220 hp for the Equinox EV and 210 for the Bolt, though the bigger one has 243 lb-ft against 169. It also weighs 1,147 pounds more.\n\nOnly the Equinox EV has a tow rating here, 1,500 pounds, and only it has NHTSA scores. The agency hadn't rated the 2027 Bolt."
+   ]
+  ]
  }
 ]
