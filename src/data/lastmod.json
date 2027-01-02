@@ -1,7 +1,7 @@
 {
  "/about/": {
-  "hash": "aa506d4d87a7",
-  "date": "2027-01-01"
+  "hash": "820e336384f7",
+  "date": "2027-01-02"
  },
  "/acura/": {
   "hash": "ab76d18eca07",
@@ -244,8 +244,8 @@
   "date": "2026-12-31"
  },
  "/cars/ford-mustang/": {
-  "hash": "90e679769b49",
-  "date": "2026-12-31"
+  "hash": "ca795b5a7236",
+  "date": "2027-01-02"
  },
  "/cars/ford-ranger/": {
   "hash": "71ac41f93af2",
@@ -380,8 +380,8 @@
   "date": "2026-12-31"
  },
  "/cars/": {
-  "hash": "e5950bcb7e43",
-  "date": "2027-01-01"
+  "hash": "21938fc81aa2",
+  "date": "2027-01-02"
  },
  "/cars/infiniti-qx60/": {
   "hash": "0770ed1af897",
@@ -736,20 +736,24 @@
   "date": "2027-01-01"
  },
  "/cars/toyota-camry/": {
-  "hash": "2f35d0e44532",
-  "date": "2027-01-01"
+  "hash": "d00867a93444",
+  "date": "2027-01-02"
  },
  "/cars/toyota-corolla-cross/": {
   "hash": "097eff9000e0",
   "date": "2026-12-31"
  },
  "/cars/toyota-corolla/": {
-  "hash": "1413424f6173",
-  "date": "2027-01-01"
+  "hash": "ff98d47e1708",
+  "date": "2027-01-02"
  },
  "/cars/toyota-crown/": {
-  "hash": "ebcd3a20a9ec",
-  "date": "2027-01-01"
+  "hash": "c89df5399b88",
+  "date": "2027-01-02"
+ },
+ "/cars/toyota-gr86/": {
+  "hash": "af6c16c082a4",
+  "date": "2027-01-02"
  },
  "/cars/toyota-grand-highlander/": {
   "hash": "f41cf0508d3f",
@@ -764,8 +768,8 @@
   "date": "2026-12-31"
  },
  "/cars/toyota-prius/": {
-  "hash": "64a56bb0ccb9",
-  "date": "2027-01-01"
+  "hash": "c7446f3d5ed2",
+  "date": "2027-01-02"
  },
  "/cars/toyota-rav4/": {
   "hash": "cbe87e8bdde6",
@@ -916,8 +920,8 @@
   "date": "2026-12-31"
  },
  "/compare/bmw-4-series-vs-ford-mustang/": {
-  "hash": "d6f9e1984ea7",
-  "date": "2026-12-31"
+  "hash": "dfefd947407d",
+  "date": "2027-01-02"
  },
  "/compare/bmw-5-series-vs-honda-accord/": {
   "hash": "b8e3fb4c2b0b",
@@ -1040,8 +1044,8 @@
   "date": "2026-12-31"
  },
  "/compare/dodge-charger-vs-ford-mustang/": {
-  "hash": "372bfa70a226",
-  "date": "2026-12-31"
+  "hash": "ef5bd750e4ca",
+  "date": "2027-01-02"
  },
  "/compare/dodge-durango-vs-ford-explorer/": {
   "hash": "05561e02bbfa",
@@ -1196,8 +1200,8 @@
   "date": "2026-12-31"
  },
  "/compare/": {
-  "hash": "19636cc4dfb6",
-  "date": "2027-01-01"
+  "hash": "1f9e1e9d558c",
+  "date": "2027-01-02"
  },
  "/compare/infiniti-qx60-vs-nissan-pathfinder/": {
   "hash": "b89ef713e116",
@@ -1452,8 +1456,8 @@
   "date": "2026-12-31"
  },
  "/compare/porsche-911-vs-ford-mustang/": {
-  "hash": "eeb12fe7e021",
-  "date": "2026-12-31"
+  "hash": "582fc4d9722b",
+  "date": "2027-01-02"
  },
  "/compare/porsche-cayenne-vs-jeep-grand-cherokee/": {
   "hash": "b92a2c47dab0",
@@ -1468,8 +1472,8 @@
   "date": "2026-12-31"
  },
  "/compare/porsche-panamera-vs-ford-mustang/": {
-  "hash": "911d0f6d1328",
-  "date": "2026-12-31"
+  "hash": "c176f7d7a739",
+  "date": "2027-01-02"
  },
  "/compare/porsche-taycan-vs-tesla-model-3/": {
   "hash": "a2cf5caa262c",
@@ -1538,6 +1542,10 @@
  "/compare/toyota-camry-vs-toyota-crown/": {
   "hash": "bbb7cb1abbf6",
   "date": "2027-01-01"
+ },
+ "/compare/toyota-gr86-vs-ford-mustang/": {
+  "hash": "076b346b9f1d",
+  "date": "2027-01-02"
  },
  "/compare/toyota-highlander-vs-toyota-grand-highlander/": {
   "hash": "6582fc615e37",
@@ -1612,8 +1620,8 @@
   "date": "2027-01-01"
  },
  "/ford/": {
-  "hash": "7824081f90f1",
-  "date": "2026-12-31"
+  "hash": "f6043ceda523",
+  "date": "2027-01-02"
  },
  "/genesis/": {
   "hash": "873676988c30",
@@ -1776,8 +1784,8 @@
   "date": "2026-12-31"
  },
  "/sedans/": {
-  "hash": "0ec683287f49",
-  "date": "2027-01-01"
+  "hash": "e1c597dcbdb7",
+  "date": "2027-01-02"
  },
  "/subaru/": {
   "hash": "4aa82d67a77b",
@@ -1796,8 +1804,8 @@
   "date": "2026-12-31"
  },
  "/toyota/": {
-  "hash": "3bcd778e63e7",
-  "date": "2027-01-01"
+  "hash": "08a30126f3d6",
+  "date": "2027-01-02"
  },
  "/trucks/": {
   "hash": "fbb16be5992e",

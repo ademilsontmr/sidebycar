@@ -11832,5 +11832,61 @@
    0.649,
    1.778
   ]
+ },
+ {
+  "id": "toyota-gr86",
+  "year": 2027,
+  "make": "Toyota",
+  "model": "GR86",
+  "version": "Base manual",
+  "group": "Sedans and hatchbacks",
+  "powertrain": "gas",
+  "msrp": 31500,
+  "destination": 1295,
+  "hp": 228,
+  "torque": 184,
+  "engine": "2.4L flat-4",
+  "transmission": "6-speed manual",
+  "drive": "RWD",
+  "awd": "no",
+  "mpgCity": 20,
+  "mpgHwy": 26,
+  "mpgCombined": 22,
+  "evRange": null,
+  "epaId": 50715,
+  "seats": 4,
+  "cargo": 6.3,
+  "cargoMax": null,
+  "legroomRear": 29.9,
+  "groundClearance": 5.1,
+  "towing": null,
+  "length": 167.9,
+  "width": 69.9,
+  "height": 51.6,
+  "wheelbase": 101.4,
+  "curbWeight": 2811,
+  "otherPowertrains": null,
+  "warrantyBasic": "3 yr / 36,000 mi",
+  "warrantyPowertrain": "5 yr / 60,000 mi",
+  "safety": null,
+  "notes": [
+   "The automatic starts at $32,500 and is rated at 24 mpg combined, against 22 with the manual.",
+   "The Premium starts at $34,400 with the manual.",
+   "The EPA lists premium gas for this engine."
+  ],
+  "photo": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:1756ffeb-537e-475e-b62a-942388b93fde/as/MY27_GR86_US_Premium-RWD-MT_6255_0PBA_03_6K.png?width=800",
+  "photoYear": 2027,
+  "sources": {
+   "price": "https://www.toyota.com/vehicles/gr86/2027",
+   "specs": "https://pressroom.toyota.com/?generate_pdf=114902",
+   "mpg": "https://www.fueleconomy.gov/"
+  },
+  "photoBox": [
+   0.185,
+   0.282,
+   0.848,
+   0.882,
+   2.353
+  ]
  }
 ]

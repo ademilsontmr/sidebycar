@@ -217,5 +217,27 @@
    "https://www.kbb.com/jeep/wrangler-4-door/2026/sport/",
    "https://media.stellantisnorthamerica.com/newsrelease.do?id=27448"
   ]
+ },
+ {
+  "t": "2027-01-02T11:40:17.855Z",
+  "date": "2027-01-02",
+  "kind": "car",
+  "path": "/cars/toyota-gr86/",
+  "title": "2027 Toyota GR86",
+  "new": true,
+  "changed": true,
+  "facts": 16,
+  "what": [
+   "Base manual, comparado com Ford Mustang"
+  ],
+  "sources": [
+   "https://www.toyota.com/vehicles/gr86/2027",
+   "https://www.toyota.com/newengland/deals-incentives/financial-estimates-toyotacrownsignia/?vehicles=toyotacrownsignia",
+   "https://pressroom.toyota.com/?generate_pdf=114902",
+   "https://www.kbb.com/toyota/gr86/2027/base-style/",
+   "https://www.toyota.com/86/compare",
+   "https://www.iseecars.com/car/toyota-gr86-price",
+   "https://www.kbb.com/toyota/gr86/2027/specs/"
+  ]
  }
 ]

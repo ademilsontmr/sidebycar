@@ -6064,5 +6064,38 @@
     "The SV reaches $29,065 with destination and the SE $28,695. The combined ratings are 30 and 32 mpg, so your fuel bills will land close together.\n\nBoth limit all-wheel drive to a higher trim, the SR at Nissan and the SEL Sport at Hyundai."
    ]
   ]
+ },
+ {
+  "a": "toyota-gr86",
+  "b": "ford-mustang",
+  "summary": "The GR86 has a 6-speed manual and 228 hp. The Mustang EcoBoost has 315 hp and a 10-speed automatic, and costs $2,195 more with delivery.",
+  "pickA": [
+   "Costs $2,195 less with delivery",
+   "Has a 6-speed manual on the base grade",
+   "Weighs 2,811 pounds, 762 fewer"
+  ],
+  "pickB": [
+   "Makes 315 hp, 87 more than the GR86",
+   "Trunk holds 13.3 cubic feet, 7 more",
+   "Has five stars overall from NHTSA"
+  ],
+  "text": [
+   [
+    "Who does the shifting",
+    "Both coupes send power to the rear wheels and seat four. The base Toyota hands you a clutch pedal. The Ford EcoBoost comes only with an automatic, and a manual Mustang means moving up to a V8.\n\nToyota also sells the GR86 with an automatic, so you can pick either one without leaving the base grade."
+   ],
+   [
+    "Muscle or lightness",
+    "The Mustang's turbo engine makes 315 hp and 350 lb-ft, against 228 and 184 in the Toyota. It also weighs 3,573 pounds, which is 762 more. You'd feel the extra power when merging and the extra weight when braking or turning."
+   ],
+   [
+    "Size, trunk and stars",
+    "The Ford is 21.5 inches longer and 5.8 inches wider, so measure a tight garage. It gives you 13.3 cubic feet of trunk against 6.3. Rear legroom is short in both, at 29 inches in the Mustang and 29.9 in the GR86.\n\nNHTSA gave the Mustang five stars overall. The 2027 GR86 hasn't been rated."
+   ],
+   [
+    "Fuel and the delivered price",
+    "The EPA rates the EcoBoost at 26 mpg combined and the manual GR86 at 22. Delivered, the Toyota is $32,795 and the Ford $34,990, before tax and registration."
+   ]
+  ]
  }
 ]
